@@ -5,9 +5,30 @@
   <link>https://aedtpworld.com/wikiworld/</link>
   <description>A free, open World&apos;s Knowledge (Wiki) Encyclopedia, Works Similar to Wikipedia.org Wiki Pages, Discover And Connect. AEDTP WORLD AWFLUNIVERSE</description>
   <language>en</language>
-  <lastBuildDate>Wed, 25 Nov 2026 22:09:32 -0500</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 20:01:13 -0500</lastBuildDate>
   <atom:link href="https://aedtpworld.com/wikiworld/feed.xml" rel="self" type="application/rss+xml"/>
   <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
+  <item>
+    <title>MUSINLAB</title>
+    <link>https://aedtpworld.com/wikiworld/MUSINLAB</link>
+    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/MUSINLAB</guid>
+    <pubDate>Mon, 30 Nov 2026 20:01:13 -0500</pubDate>
+    <description>MUSINLAB is an open source audio editor for creators and artists to produce and improve their audio and sounds. It is an open source project from AEDTP WORLD, and its tagline is Cut. Bridge. Build. MU</description>
+  </item>
+  <item>
+    <title>Google Flow Music</title>
+    <link>https://aedtpworld.com/wikiworld/Google_Flow_Music</link>
+    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Google_Flow_Music</guid>
+    <pubDate>Sat, 28 Nov 2026 20:40:25 -0500</pubDate>
+    <description>Google Flow Music (formerly known as ProducerAI / Riffusion) is a Google Labs generative AI music studio for creating, remixing, and sharing original songs, lyrics, and music videos. Powered by Google</description>
+  </item>
+  <item>
+    <title>Open Beat</title>
+    <link>https://aedtpworld.com/wikiworld/Open_Beat</link>
+    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Open_Beat</guid>
+    <pubDate>Sat, 28 Nov 2026 05:34:34 -0500</pubDate>
+    <description>Open Beat Buddy DML - Open Beat Documentation is the official documentation for The Trenckid TM sound, created by Buddy DML . What Is Open Beat? Open Beat is a beat that leaves space for vocals. It do</description>
+  </item>
   <item>
     <title>AWFLSKY</title>
     <link>https://aedtpworld.com/wikiworld/AWFLSKY</link>
