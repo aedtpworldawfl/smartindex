@@ -22,3 +22,4 @@ Every item is a static page at https://aedtpworld.com/wikidata/Q{number}. Full s
 - [AMAIL (Q14)](https://aedtpworld.com/wikidata/Q14): All Mail Platforms by AEDTP WORLD
 - [AWFLSKY (Q15)](https://aedtpworld.com/wikidata/Q15): AWFLSKY is a sky full of portals
 - [Open Beat (Q16)](https://aedtpworld.com/wikidata/Q16): A beat that leaves space for vocals
+- [MUSINLAB (Q17)](https://aedtpworld.com/wikidata/Q17): an open source audio editor for creators and artists to produce and improve their audio and sounds

@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="en" id="cayla-about-html">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<!-- Static page: the values below mirror config.php ($MetaTitle, $MetaDescription, $Logo, $Server). Update both if config.php changes. -->
+<title>Cayla AI - About</title>
+<meta name="description" content="{Cayla Ai Description to be here}">
+<link rel="canonical" href="https://aedtpworld.com/ai/cayla/about.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cayla AI">
+<meta property="og:title" content="Cayla AI - About">
+<meta property="og:description" content="{Cayla Ai Description to be here}">
+<meta property="og:url" content="https://aedtpworld.com/ai/cayla/about.html">
+<meta property="og:image" content="https://aedtpworld.com/icons/caylaai.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Cayla AI - About">
+<meta name="twitter:description" content="{Cayla Ai Description to be here}">
+<meta name="twitter:image" content="https://aedtpworld.com/icons/caylaai.png">
+<meta itemprop="name" content="Cayla AI - About">
+<meta itemprop="description" content="{Cayla Ai Description to be here}">
+<meta itemprop="image" content="https://aedtpworld.com/icons/caylaai.png">
+<meta name="msapplication-TileImage" content="https://aedtpworld.com/icons/caylaai.png">
+<link rel="icon" href="https://aedtpworld.com/icons/caylaai.png">
+<link rel="shortcut icon" href="https://aedtpworld.com/icons/caylaai.png">
+<link rel="apple-touch-icon" href="https://aedtpworld.com/icons/caylaai.png">
+<link rel="apple-touch-icon-precomposed" href="https://aedtpworld.com/icons/caylaai.png">
+<link rel="image_src" href="https://aedtpworld.com/icons/caylaai.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;700&family=Hanken+Grotesk:wght@400;500;600;700&display=swap">
+<style id="cayla-about-style">
+:root{--font-display:"Bricolage Grotesque","Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;--font-body:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;--bg:#f5f6fb;--surface:#fff;--text:#161824;--muted:#686d84;--line:#e0e3ee;--accent:#2563eb}
+@media (prefers-color-scheme:dark){:root{--bg:#0e1017;--surface:#171a24;--text:#eceef6;--muted:#9299b0;--line:#2a2f40;--accent:#60a5fa}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font-body);line-height:1.6;font-size:16px}
+.wrap{max-width:900px;margin:0 auto;padding:20px 16px 60px}
+header.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:8px}
+.brand{font-family:var(--font-display);font-weight:700;font-size:20px;white-space:nowrap}
+nav.toc{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 24px}
+nav.toc a{font-size:13px;padding:5px 11px;border:1px solid var(--line);border-radius:99px;background:var(--surface);color:var(--muted);text-decoration:none}
+nav.toc a:hover{color:var(--accent);border-color:var(--accent)}
+h1{font-family:var(--font-display);font-size:clamp(30px,6vw,42px);line-height:1.1;margin:10px 0}
+h2{font-family:var(--font-display);font-size:24px;margin:0 0 10px}
+h3{font-size:16px;margin:18px 0 6px}
+section{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:20px;margin:16px 0}
+p{margin:8px 0}
+.lead{color:var(--muted);font-size:18px}
+code,pre{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px}
+code{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:1px 6px;overflow-wrap:anywhere}
+pre{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px;overflow-x:auto;margin:10px 0}
+table{width:100%;border-collapse:collapse;font-size:14px;display:block;overflow-x:auto}
+th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--muted);font-weight:600;white-space:nowrap}
+ul{padding-left:20px;margin:8px 0}li{margin:3px 0}
+.note{border-left:4px solid var(--accent);padding:6px 12px;background:var(--bg);border-radius:0 10px 10px 0}
+footer{text-align:center;color:var(--muted);font-size:12px;margin-top:30px}
+</style>
+</head>
+<body id="cayla-about-body">
+<div class="wrap" id="cayla-about">
+
+<header class="top"><span class="brand" id="cayla-about-brand">Cayla AI</span><a href="index.php" id="cayla-about-open-chat" style="color:var(--accent);font-weight:600;text-decoration:none">Open chat &rarr;</a></header>
+<h1 id="cayla-about-title">About Cayla AI</h1>
+<p class="lead">Cayla is a small, fast, self-hosted chat AI. You teach her question and answer pairs, she answers with the pair that has the highest count, and she can read your own JSON or TXT links live. No cloud AI service is needed.</p>
+
+<nav class="toc" id="cayla-about-toc">
+  <a href="#overview">Overview</a><a href="#files">Files</a><a href="#config">config.php</a><a href="#storage">Storage</a><a href="#ai">ai.php</a><a href="#read">read.php</a>
+  <a href="#training">Training</a><a href="#chat">Chat UI</a><a href="#voice">Voice</a><a href="#settings">Settings</a><a href="#time">Time</a>
+  <a href="#ids">ID registry</a><a href="#deploy">Deploy</a><a href="#db">Switch to DB</a><a href="#security">Security</a><a href="#faq">Troubleshooting</a>
+</nav>
+
+<section id="overview">
+<h2>Overview</h2>
+<ul>
+<li><b>Language:</b> PHP 7.4+ (tested on 8.3) and plain JavaScript. No framework, no build step.</li>
+<li><b>Brain:</b> training pairs (<code>input</code> + <code>output</code> + <code>count</code>). The answer with the highest count wins.</li>
+<li><b>Memory of users:</b> none. The server never receives a user's name or photo, and keeps no chat history.</li>
+<li><b>Live knowledge:</b> <code>read.php</code> reads the links listed in <code>links.json</code> at the moment of the chat, answers, and forgets.</li>
+<li><b>One config:</b> <code>config.php</code> is the master. Every other file requires it.</li>
+</ul>
+<p><b>How an answer is chosen</b> (<code>cayla_answer()</code> in <code>lib.php</code>):</p>
+<ol>
+<li>Exact match on a trained input (case, spacing and end punctuation ignored). Highest count wins; ties go to the lower ID.</li>
+<li>No exact match: read every link in <code>links.json</code> live and use the best match found.</li>
+<li>Nothing from links: use the closest trained input (similarity of at least 70%).</li>
+<li>Still nothing: the fallback sentence from <code>$FallbackAnswer</code>.</li>
+</ol>
+</section>
+
+<section id="files">
+<h2>File map</h2>
+<pre>cayla/
+  config.php            master config (everything else requires it)
+  lib.php               storage, matching, exports, admin login, meta tags
+  ai.php                API: text in, text out
+  read.php              live link reader (no storage, no crawling)
+  links.json            URLs only, no data
+  index.php             chat page
+  about.html            this page
+  .htaccess             blocks direct web access to config.php / lib.php
+  assets/app.css        styles (chat + admin)
+  assets/app.js         chat logic
+  storage/training.json the training data (blocked from the web by .htaccess)
+  training/index.php        TEACH
+  training/chat/index.php   LIVE TEST
+  training/data/index.php   SEE / EDIT / DELETE / multi-delete
+  training/bulk/index.php   paste JSON, import TXT, export JSON / TXT / SQL</pre>
+</section>
+
+<section id="config">
+<h2>config.php</h2>
+<table>
+<tr><th>Setting</th><th>Purpose</th></tr>
+<tr><td><code>$Sitename</code></td><td>Name shown in header, center, name gate and notifications.</td></tr>
+<tr><td><code>$MetaTitle</code></td><td>Used for <b>all</b> meta titles: title, og:title, twitter:title, itemprop. Admin pages append their section name.</td></tr>
+<tr><td><code>$MetaDescription</code></td><td>Used for <b>all</b> meta descriptions. Replace the placeholder text with your real description.</td></tr>
+<tr><td><code>$Server</code></td><td>The <b>only</b> source of site URLs. Use <code>http://localhost:8000/ai/cayla</code> for local testing.</td></tr>
+<tr><td><code>$Logo</code></td><td>Favicon, link icons for all devices, and OG / Twitter image. Never shown on screen.</td></tr>
+<tr><td><code>$LogoDay</code></td><td>Logo on screen in Light (Day) theme. Fill on the server.</td></tr>
+<tr><td><code>$LogoNight</code></td><td>Logo on screen in Dark (Night) theme. Fill on the server.</td></tr>
+<tr><td><code>$Username</code> / <code>$Password</code></td><td>Admin login for <code>/training/</code>. Change the password.</td></tr>
+<tr><td><code>$FooterText</code></td><td>Slim footer text ("Cayla Can Make Mistake").</td></tr>
+<tr><td><code>$FallbackAnswer</code></td><td>Reply when Cayla knows nothing.</td></tr>
+<tr><td><code>JSON_MAX_MB</code></td><td>Training JSON hard limit (1 MB). Writes are refused past it.</td></tr>
+<tr><td><code>USE_DB</code></td><td><code>false</code> = JSON. Flip to <code>true</code> by hand only.</td></tr>
+<tr><td><code>DB_*</code></td><td>Host, name, user, table. <code>DB_PASS</code> is filled on the server only, never in chat.</td></tr>
+</table>
+<h3>Logo rules</h3>
+<ul>
+<li>On screen (header, center, small avatar under Cayla's bubbles): <code>$LogoDay</code> in Light theme, <code>$LogoNight</code> in Dark theme. <code>$Logo</code> is never used on screen.</li>
+<li>Favicon, apple-touch icons, OG and Twitter image: <code>$Logo</code> only.</li>
+<li>Logos render small, full ratio, always in one line with the site name. If <code>$LogoDay</code> or <code>$LogoNight</code> is not yet a URL, the site name shows alone.</li>
+</ul>
+</section>
+
+<section id="storage">
+<h2>Storage</h2>
+<p>Storage is always JSON (<code>storage/training.json</code>) until you switch to the database by hand. TXT is only a way to carry data in and out; a .txt file is never saved on the server.</p>
+<pre>[
+  {"id":1,"input":"Hi","output":"Hello! I'm Cayla. How can I help you today?","count":1}
+]</pre>
+<table>
+<tr><th>JSON size</th><th>What happens</th></tr>
+<tr><td>up to 500 KB</td><td>Use JSON.</td></tr>
+<tr><td>700 KB</td><td>Warning on every admin page: start your SQL backup.</td></tr>
+<tr><td>900 KB</td><td>MUST switch to DB manually.</td></tr>
+<tr><td>1 MB (<code>JSON_MAX_MB</code>)</td><td>Saves are refused so data is never corrupted.</td></tr>
+</table>
+<p>There is <b>no auto-switch</b>. Cayla already contains both the JSON and the DB code, so switching needs no rebuild.</p>
+<p>Writes use a lock file and an atomic rename, so two admins saving at once cannot damage the data.</p>
+</section>
+
+<section id="ai">
+<h2>ai.php (API)</h2>
+<table>
+<tr><th>Request</th><th>Result</th></tr>
+<tr><td><code>ai.php</code></td><td>Redirects to <code>index.php</code>.</td></tr>
+<tr><td><code>ai.php?chat=Hi</code></td><td>Plain text answer only. No HTML, no design.</td></tr>
+</table>
+<pre>GET /ai/cayla/ai.php?chat=Hi
+Content-Type: text/plain; charset=utf-8
+
+Hello! I'm Cayla. How can I help you today?</pre>
+<p>ai.php only receives <b>text</b> and returns <b>text</b>. It sends <code>Access-Control-Allow-Origin: *</code> so other sites you own can call it. The chat page sends the first 1500 characters of a message, which keeps the URL within normal server limits; matching never needs more.</p>
+</section>
+
+<section id="read">
+<h2>read.php (live read only)</h2>
+<ul>
+<li>Not a crawler. Nothing is stored, cached, indexed or refreshed on a schedule.</li>
+<li>Each chat: read the links now, answer, forget. The next chat reads them again.</li>
+<li><code>links.json</code> holds <b>only URLs</b>: <code>{"links":["https://example.com/faq.json","https://example.com/notes.txt"]}</code></li>
+<li>The admin only adds JSON or TXT links. Supported content:
+  <ul>
+  <li>JSON lists of <code>{"input","output"}</code> (also <code>question/answer</code> or <code>q/a</code>), or key/value objects.</li>
+  <li>TXT lines like <code>question =&gt; answer</code>, <code>question | answer</code>, or <code>Q: ...</code> followed by <code>A: ...</code>.</li>
+  <li>Any other TXT: the line that shares the most meaningful words with the question is returned.</li>
+  </ul></li>
+<li>A link that is down, slow (5 s limit), too large (2 MB limit) or not HTTP/HTTPS is skipped. Cayla never crashes because of a link.</li>
+<li>Up to 10 links per chat. Links are only fetched when training has no exact match, which keeps common questions instant.</li>
+<li><code>read.php?chat=Hi</code> returns the live-read answer alone (useful for testing). <code>read.php</code> with no chat redirects to <code>index.php</code>.</li>
+</ul>
+</section>
+
+<section id="training">
+<h2>Training (admin)</h2>
+<p>All pages sit behind the admin login (<code>$Username</code> / <code>$Password</code>). Forms are protected with a session token.</p>
+<table>
+<tr><th>Page</th><th>Use</th></tr>
+<tr><td><code>/training/</code></td><td><b>TEACH.</b> Type input + output, Save. New pair: count = 1. Same pair again: count +1.</td></tr>
+<tr><td><code>/training/chat/</code></td><td><b>LIVE TEST.</b> Type input only; Cayla answers. <b>Correct</b> adds +1 to that entry. <b>Wrong</b> opens Teach with the input prefilled.</td></tr>
+<tr><td><code>/training/data/</code></td><td><b>SEE / EDIT / DELETE.</b> Search, edit typos, delete one entry, or tick several (or Select all on the page) and multi-delete.</td></tr>
+<tr><td><code>/training/bulk/</code></td><td><b>BULK.</b> Paste raw JSON, import a TXT/JSON file, and export <b>Download JSON</b>, <b>Download TXT</b>, <b>Download SQL</b>.</td></tr>
+</table>
+<h3>Exports</h3>
+<ul>
+<li><b>JSON / TXT:</b> the same data. TXT is just a carrier format.</li>
+<li><b>SQL:</b> MySQL-ready, <code>utf8mb4</code>, escaped, <code>CREATE TABLE IF NOT EXISTS</code>, rows in <b>id order</b> (not by count; count is only a number inside the row), safe to re-import.</li>
+<li><b>TXT import:</b> the file is read, then discarded. Data is saved as JSON. No .txt is kept.</li>
+</ul>
+</section>
+
+<section id="chat">
+<h2>Chat UI</h2>
+<ul>
+<li><b>Name first:</b> Cayla asks for your name before chatting (max 30 characters). The first letter becomes the initial in the profile circle.</li>
+<li><b>Greeting:</b> "Hey {full name} 👋" shows once, in the center only. The header shows only the avatar circle, no name.</li>
+<li><b>No hardcoded names:</b> every visitor types their own. Your bubble label is always "You".</li>
+<li><b>Layout:</b> Cayla's bubbles on the left, yours on the right, with a small logo / avatar, label and time below each bubble.</li>
+<li><b>Long text:</b> up to 6000 characters. Bubbles wrap, never exceed 80% width, and fold long text behind <b>Show more</b>. The layout never stretches sideways.</li>
+<li><b>Input:</b> a large rounded dark panel (text on top, mic and send below) with a thin scrollbar. Placeholder rotates between "Hi", "Hey" and "Ask Cayla….". Enter sends, Shift+Enter adds a new line.</li>
+<li><b>Header and center brand:</b> logo + site name in one line, never stacked.</li>
+<li><b>Footer:</b> one slim line from <code>$FooterText</code>.</li>
+<li><b>Profile photo:</b> stays in your browser only (resized to 160 px and kept in local storage). Add it and it replaces the letter; remove it and the letter returns.</li>
+<li><b>Theme:</b> Day / Night toggle swaps logos too. Stored in the browser until its cache is cleared.</li>
+<li><b>Notifications:</b> when Cayla replies, a short beep (generated by the browser, no sound file) and a desktop notification if the tab is in the background and permission was granted.</li>
+</ul>
+</section>
+
+<section id="voice">
+<h2>Voice</h2>
+<p>Voice is <b>not a page</b>. It is only another way to type.</p>
+<pre>mic -> browser speech recognition -> TEXT -> ai.php?chat=... -> TEXT -> browser speech synthesis -> Cayla speaks</pre>
+<p>ai.php never changes: it still receives text and returns text. The mic button hides itself on browsers without speech recognition (Chrome, Edge and Safari support it). "Cayla speaks her answers" can be turned off in Settings.</p>
+</section>
+
+<section id="settings">
+<h2>Settings</h2>
+<p>Open them by tapping the avatar circle.</p>
+<ul>
+<li><b>Your Name:</b> change it and the greeting and avatars update instantly everywhere.</li>
+<li><b>Time Zone:</b> shows UTC with an explanation.</li>
+<li><b>Show UTC label:</b> ON (default) shows "01:19 PM UTC"; OFF shows "01:19 PM".</li>
+<li><b>Appearance:</b> Light or Dark, plus a temporary accent colour (blue by default; six presets, a custom picker and Reset). Both live in this browser only until its cache is cleared.</li>
+<li><b>Alerts &amp; Voice:</b> notifications, reply sound, and spoken answers.</li>
+</ul>
+</section>
+
+<section id="time">
+<h2>Time</h2>
+<p>All times are real UTC. The server sends its current UTC time when the page loads and the browser keeps counting from that point, so a wrong device clock or time zone never changes what Cayla shows.</p>
+</section>
+
+<section id="ids">
+<h2>ID registry (find anything fast)</h2>
+<p>Every script, section and control has a stable <code>cayla-*</code> id. In the browser console, <code>window.Cayla</code> exposes <code>ids</code>, <code>storageKeys</code>, <code>config</code>, <code>state</code>, <code>send(text)</code> and <code>utcNow()</code>.</p>
+<h3>Script ids</h3>
+<table>
+<tr><th>ID</th><th>What it is</th></tr>
+<tr><td><code>cayla-theme-boot</code></td><td>Sets the theme before first paint (no flash).</td></tr>
+<tr><td><code>cayla-config-script</code></td><td>Injects <code>window.CAYLA_CONFIG</code> from config.php.</td></tr>
+<tr><td><code>cayla-app-script</code></td><td>Main chat logic (<code>assets/app.js</code>).</td></tr>
+<tr><td><code>cayla-test-script</code></td><td>Live Test page logic.</td></tr>
+<tr><td><code>cayla-data-script</code></td><td>Data page: select all, edit, delete.</td></tr>
+<tr><td><code>cayla-css</code></td><td>Main stylesheet link.</td></tr>
+</table>
+<h3>Chat page element ids</h3>
+<table>
+<tr><th>ID</th><th>Element</th></tr>
+<tr><td><code>cayla-app</code></td><td>Whole app shell</td></tr>
+<tr><td><code>cayla-header</code>, <code>cayla-header-brand</code></td><td>Header, and its logo + name</td></tr>
+<tr><td><code>cayla-theme-toggle</code>, <code>cayla-avatar</code></td><td>Day/Night button, profile circle (opens settings)</td></tr>
+<tr><td><code>cayla-chat</code>, <code>cayla-chat-inner</code>, <code>cayla-messages</code></td><td>Scroll area, content column, message list</td></tr>
+<tr><td><code>cayla-hero</code>, <code>cayla-center-brand</code>, <code>cayla-greeting</code></td><td>Center block, center logo + name, "Hey {name} 👋"</td></tr>
+<tr><td><code>cayla-composer</code>, <code>cayla-composer-box</code>, <code>cayla-input</code>, <code>cayla-mic</code>, <code>cayla-send</code>, <code>cayla-count</code></td><td>Input area</td></tr>
+<tr><td><code>cayla-footer</code></td><td>Slim footer</td></tr>
+<tr><td><code>cayla-name-gate</code>, <code>cayla-name-form</code>, <code>cayla-name-input</code>, <code>cayla-name-go</code></td><td>Name prompt</td></tr>
+<tr><td><code>cayla-settings</code>, <code>cayla-settings-close</code></td><td>Settings dialog</td></tr>
+<tr><td><code>cayla-set-name</code>, <code>cayla-set-name-input</code>, <code>cayla-set-name-save</code>, <code>cayla-set-avatar</code>, <code>cayla-photo-file</code>, <code>cayla-photo-remove</code></td><td>Name and photo</td></tr>
+<tr><td><code>cayla-set-time</code>, <code>cayla-set-clock</code>, <code>cayla-set-utc</code></td><td>Time zone and UTC label</td></tr>
+<tr><td><code>cayla-set-appearance</code>, <code>cayla-set-theme</code>, <code>cayla-theme-light</code>, <code>cayla-theme-dark</code></td><td>Appearance</td></tr>
+<tr><td><code>cayla-set-accent</code>, <code>cayla-accent-custom</code>, <code>cayla-accent-reset</code></td><td>Accent colour picker</td></tr>
+<tr><td><code>cayla-set-alerts</code>, <code>cayla-set-notify</code>, <code>cayla-set-sound</code>, <code>cayla-set-speak</code></td><td>Alerts and voice</td></tr>
+<tr><td><code>cayla-typing</code></td><td>Typing indicator (while waiting)</td></tr>
+</table>
+<h3>Admin page ids</h3>
+<table>
+<tr><th>ID</th><th>Element</th></tr>
+<tr><td><code>cayla-admin</code>, <code>cayla-admin-nav</code>, <code>cayla-nav-teach|test|data|bulk|site|logout</code></td><td>Layout and navigation</td></tr>
+<tr><td><code>cayla-login</code>, <code>cayla-login-user</code>, <code>cayla-login-pass</code></td><td>Login form</td></tr>
+<tr><td><code>cayla-size</code></td><td>Storage size meter and warning</td></tr>
+<tr><td><code>cayla-teach-form</code>, <code>cayla-teach-input</code>, <code>cayla-teach-output</code>, <code>cayla-teach-save</code></td><td>Teach form</td></tr>
+<tr><td><code>cayla-test-form</code>, <code>cayla-test-input</code>, <code>cayla-test-answer</code>, <code>cayla-test-correct</code>, <code>cayla-test-wrong</code></td><td>Live test</td></tr>
+<tr><td><code>cayla-data-table</code>, <code>cayla-select-all</code>, <code>cayla-data-multidelete</code></td><td>Data table, select all, multi-delete</td></tr>
+<tr><td><code>cayla-bulk-raw</code>, <code>cayla-bulk-add</code>, <code>cayla-bulk-file-input</code>, <code>cayla-bulk-import</code></td><td>Bulk add and file import</td></tr>
+<tr><td><code>cayla-dl-json</code>, <code>cayla-dl-txt</code>, <code>cayla-dl-sql</code></td><td>Export links</td></tr>
+</table>
+<h3>Browser storage keys (this browser only)</h3>
+<p><code>cayla.name</code>, <code>cayla.photo</code>, <code>cayla.theme</code>, <code>cayla.showUtc</code>, <code>cayla.sound</code>, <code>cayla.speak</code>, <code>cayla.notify</code>, <code>cayla.accent</code>. Clearing the browser cache removes them all.</p>
+</section>
+
+<section id="deploy">
+<h2>Deploy</h2>
+<ol>
+<li>Upload the <code>cayla</code> folder to <code>/ai/cayla</code> on your host (the zip unpacks to a <code>cayla</code> folder).</li>
+<li>Open <code>config.php</code>: set <code>$MetaDescription</code>, <code>$LogoDay</code>, <code>$LogoNight</code>, and a strong <code>$Password</code>.</li>
+<li>Make sure <code>storage/</code> is writable by PHP (usually 755 or 775).</li>
+<li>Open <code>/ai/cayla/training/</code>, log in, and teach Cayla.</li>
+<li>Open <code>/ai/cayla/</code> and chat.</li>
+</ol>
+<p><b>Local test:</b> set <code>$Server = "http://localhost:8000/ai/cayla"</code>, put the folder at <code>ai/cayla</code> inside a web root and run <code>php -S localhost:8000</code> from that root.</p>
+<p><b>Requirements:</b> PHP 7.4+ with <code>mbstring</code> and <code>json</code>. <code>curl</code> is optional (read.php falls back to <code>file_get_contents</code>). <code>pdo_mysql</code> only when <code>USE_DB</code> is on.</p>
+</section>
+
+<section id="db">
+<h2>Switch from JSON to the database (manual)</h2>
+<ol>
+<li>Admin, <b>Bulk / Export</b>, <b>Download SQL</b>.</li>
+<li>Open phpMyAdmin, select the database, and <b>Import</b> the .sql file. It creates the <code>training</code> table and fills it.</li>
+<li>In <code>config.php</code>, fill <code>DB_PASS</code> (on the server only) and set <code>USE_DB</code> to <code>true</code>.</li>
+</ol>
+<p>The switch is never automatic. If the database is unreachable, Cayla answers with the fallback sentence instead of crashing. To go back, set <code>USE_DB</code> to <code>false</code>; the old JSON file is untouched.</p>
+<p class="note">DB mode rewrites the table on each admin save, which is fine for training-size data (a few thousand rows). Reads are one simple query.</p>
+</section>
+
+<section id="security">
+<h2>Security notes</h2>
+<ul>
+<li>Change the default password. A banner appears on every admin page until you do.</li>
+<li>Admin forms use CSRF tokens; the session cookie is HttpOnly and SameSite=Lax; a failed login waits one second.</li>
+<li>All output is HTML-escaped. Chat text is inserted as plain text, never as HTML.</li>
+<li><code>storage/</code>, <code>config.php</code> and <code>lib.php</code> are blocked from direct web access in <code>.htaccess</code> (Apache). On Nginx, add equivalent deny rules.</li>
+<li>Names and photos never leave the visitor's browser. The server does not log chat text.</li>
+<li>read.php only fetches http/https links that you list in <code>links.json</code>; users cannot supply links.</li>
+</ul>
+</section>
+
+<section id="faq">
+<h2>Troubleshooting</h2>
+<table>
+<tr><th>Problem</th><th>Fix</th></tr>
+<tr><td>Header shows only the site name, no logo</td><td>Fill <code>$LogoDay</code> / <code>$LogoNight</code> with image URLs.</td></tr>
+<tr><td>"Could not write storage"</td><td>Make <code>storage/</code> writable.</td></tr>
+<tr><td>"JSON limit reached"</td><td>Follow "Switch from JSON to the database".</td></tr>
+<tr><td>Chat says "Connection problem"</td><td>Check <code>$Server</code> in config.php matches where the site really lives.</td></tr>
+<tr><td>Cayla says she has not learned something</td><td>Use Live Test, press Wrong, and teach the answer.</td></tr>
+<tr><td>No notification</td><td>Allow notifications for the site in the browser; the tab must be in the background.</td></tr>
+<tr><td>No mic button</td><td>Browser has no speech recognition. Use Chrome, Edge or Safari.</td></tr>
+</table>
+</section>
+
+<footer id="cayla-about-footer">Cayla Can Make Mistake</footer>
+</div>
+</body>
+</html>

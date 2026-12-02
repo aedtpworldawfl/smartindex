@@ -5,14 +5,21 @@
   <link>https://aedtpworld.com/wikiworld/</link>
   <description>A free, open World&apos;s Knowledge (Wiki) Encyclopedia, Works Similar to Wikipedia.org Wiki Pages, Discover And Connect. AEDTP WORLD AWFLUNIVERSE</description>
   <language>en</language>
-  <lastBuildDate>Mon, 30 Nov 2026 20:01:13 -0500</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 22:22:46 -0500</lastBuildDate>
   <atom:link href="https://aedtpworld.com/wikiworld/feed.xml" rel="self" type="application/rss+xml"/>
   <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
+  <item>
+    <title>Cayla AI</title>
+    <link>https://aedtpworld.com/wikiworld/Cayla_AI</link>
+    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Cayla_AI</guid>
+    <pubDate>Tue, 01 Dec 2026 22:22:46 -0500</pubDate>
+    <description>Cayla AI is an educational artificial intelligence developed by AEDTP WORLD. It is designed to help learners, professionals, creators and organizations with intelligent guidance, personalized learning</description>
+  </item>
   <item>
     <title>MUSINLAB</title>
     <link>https://aedtpworld.com/wikiworld/MUSINLAB</link>
     <guid isPermaLink="true">https://aedtpworld.com/wikiworld/MUSINLAB</guid>
-    <pubDate>Mon, 30 Nov 2026 20:01:13 -0500</pubDate>
+    <pubDate>Tue, 01 Dec 2026 20:39:13 -0500</pubDate>
     <description>MUSINLAB is an open source audio editor for creators and artists to produce and improve their audio and sounds. It is an open source project from AEDTP WORLD, and its tagline is Cut. Bridge. Build. MU</description>
   </item>
   <item>
