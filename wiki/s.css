@@ -1,0 +1,389 @@
+/* AWFLWIKIWORLD — assets/site.css */
+
+:root {
+    --awfl-header-bg: #202122;
+    --awfl-header-text: #ffffff;
+    --awfl-button-bg: #36c;
+    --awfl-button-text: #ffffff;
+    --awfl-page-text: #202122;
+    --awfl-link: #0645ad;
+    --awfl-link-visited: #0b0080;
+    --awfl-border: #a2a9b1;
+    --awfl-bg: #ffffff;
+    --awfl-content-bg: #ffffff;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; color: var(--awfl-page-text); background: var(--awfl-bg); line-height: 1.6; }
+a { color: var(--awfl-link); text-decoration: none; }
+a:visited { color: var(--awfl-link-visited); }
+a:hover { text-decoration: underline; }
+.awfl-wrapper { min-height: 100vh; display: flex; flex-direction: column; }
+
+.awfl-header { background: var(--awfl-header-bg); color: var(--awfl-header-text); }
+.awfl-header-inner { max-width: 1200px; margin: 0 auto; padding: 8px 16px; display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+.awfl-logo-link { display: flex; align-items: center; gap: 8px; color: var(--awfl-header-text); }
+.awfl-logo { width: 40px !important; height: 40px !important; object-fit: contain; }
+.awfl-sitename { font-weight: 700; font-size: 1.15rem; color: var(--awfl-header-text); }
+.awfl-searchform { flex: 1; display: flex; min-width: 180px; max-width: 420px; }
+.awfl-searchform input { flex: 1; padding: 6px 10px; border: 1px solid var(--awfl-border); border-radius: 2px 0 0 2px; }
+.awfl-searchform button { padding: 6px 12px; border: none; border-radius: 0 2px 2px 0; background: var(--awfl-button-bg); color: var(--awfl-button-text); cursor: pointer; }
+.awfl-usernav { display: flex; gap: 12px; align-items: center; font-size: 0.9rem; flex-wrap: wrap; }
+.awfl-usernav a { color: var(--awfl-header-text); opacity: 0.9; }
+.awfl-usernav a:hover { opacity: 1; }
+.awfl-username { color: var(--awfl-header-text); font-weight: 600; }
+
+.awfl-body { flex: 1; max-width: 1200px; margin: 0 auto; width: 100%; padding: 24px 16px; }
+.awfl-main { background: var(--awfl-content-bg); }
+.awfl-narrow { max-width: 480px; margin: 0 auto; }
+
+.awfl-page-titlebar { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; border-bottom: 1px solid var(--awfl-border); padding-bottom: 8px; margin-bottom: 16px; gap: 8px; }
+.awfl-page-titlebar h1 { margin: 0; }
+.awfl-space-tag { font-size: 0.55em; vertical-align: middle; margin-left: 8px; padding: 2px 8px; background: #eaecf0; border-radius: 10px; color: #54595d; font-weight: normal; }
+.awfl-protected-tag { background: #fef1d7; color: #8a6100; }
+.awfl-page-actions { display: flex; gap: 14px; font-size: 0.9rem; flex-wrap: wrap; align-items: center; }
+.awfl-danger-link { color: #d33; }
+
+.awfl-article a.wiki-link, .awfl-visual-preview a.wiki-link { color: var(--awfl-link); }
+.awfl-article a.wiki-link:visited, .awfl-visual-preview a.wiki-link:visited { color: var(--awfl-link-visited); }
+.awfl-article a.wiki-link.new, .awfl-visual-preview a.wiki-link.new, .awfl-article a.wiki-link.new:visited, .awfl-visual-preview a.wiki-link.new:visited { color: #ba0000; }
+
+.awfl-download-menu { position: relative; display: inline-block; }
+.awfl-download-toggle { cursor: pointer; }
+.awfl-download-list { display: none; position: absolute; top: 100%; left: 0; z-index: 20; margin-top: 4px; background: var(--awfl-content-bg, #fff); border: 1px solid var(--awfl-border, #a2a9b1); border-radius: 4px; box-shadow: 0 2px 6px rgba(0,0,0,0.15); min-width: 100px; padding: 4px 0; }
+.awfl-download-menu.open .awfl-download-list { display: block; }
+.awfl-download-list a { display: block; padding: 6px 14px; white-space: nowrap; text-decoration: none; }
+.awfl-download-list a:hover { background: #eaecf0; }
+
+.awfl-article { font-size: 1rem; }
+.awfl-article h1, .awfl-article h2 { border-bottom: 1px solid var(--awfl-border); padding-bottom: 4px; }
+.awfl-article ul, .awfl-article ol { padding-left: 1.6em; }
+.awfl-article code, .awfl-visual-preview code { background: #f3f3f3; border: 1px solid var(--awfl-border); border-radius: 3px; padding: 0 4px; font-family: monospace; font-size: 0.9em; }
+.awfl-article pre, .awfl-visual-preview pre { background: #f3f3f3; border: 1px solid var(--awfl-border); border-radius: 4px; padding: 10px 12px; overflow-x: auto; }
+.awfl-article pre code, .awfl-visual-preview pre code { background: none; border: none; padding: 0; }
+.awfl-article blockquote, .awfl-visual-preview blockquote { margin: 1em 0; padding: 4px 14px; border-left: 4px solid var(--awfl-border); color: #54595d; font-style: italic; }
+.awfl-article mark, .awfl-visual-preview mark { background: #fff2a8; padding: 0 2px; }
+.awfl-article hr, .awfl-visual-preview hr { border: none; border-top: 1px solid var(--awfl-border); margin: 1.5em 0; }
+.awfl-article del, .awfl-article s, .awfl-visual-preview del, .awfl-visual-preview s { opacity: 0.75; }
+.awfl-article .awfl-nowiki, .awfl-visual-preview .awfl-nowiki { background: #f3f3f3; border: 1px solid var(--awfl-border); border-radius: 3px; padding: 0 4px; font-family: monospace; font-size: 0.9em; white-space: pre-wrap; }
+.awfl-missing { font-style: italic; color: #54595d; }
+
+/* Citations (footnotes) and the automatic table of contents */
+.awfl-article h1, .awfl-article h2, .awfl-article h3, .awfl-article h4, .awfl-article h5, .awfl-article h6,
+.awfl-visual-preview h1, .awfl-visual-preview h2, .awfl-visual-preview h3, .awfl-visual-preview h4, .awfl-visual-preview h5, .awfl-visual-preview h6 { scroll-margin-top: 70px; }
+.awfl-article sup.awfl-ref, .awfl-visual-preview sup.awfl-ref { font-size: 0.75em; line-height: 0; white-space: nowrap; }
+.awfl-article sup.awfl-ref a, .awfl-visual-preview sup.awfl-ref a { text-decoration: none; }
+.awfl-article sup.awfl-ref:target, .awfl-article ol.awfl-references li:target,
+.awfl-visual-preview sup.awfl-ref:target, .awfl-visual-preview ol.awfl-references li:target { background: rgba(255, 213, 0, 0.35); }
+.awfl-article ol.awfl-references, .awfl-visual-preview ol.awfl-references { font-size: 0.9em; }
+.awfl-article ol.awfl-references li, .awfl-visual-preview ol.awfl-references li { margin-bottom: 0.25em; }
+.awfl-ref-backlinks { margin-right: 2px; }
+.awfl-ref-backlinks a { text-decoration: none; font-weight: bold; }
+.awfl-ref-missing { font-style: italic; opacity: 0.7; }
+.awfl-toc { display: table; max-width: 100%; box-sizing: border-box; margin: 1em 0; padding: 8px 14px; border: 1px solid var(--awfl-border); background: rgba(127, 127, 127, 0.09); font-size: 0.9em; }
+.awfl-toc summary { cursor: pointer; font-weight: bold; text-align: center; }
+.awfl-toc ul { list-style: none; margin: 0.3em 0 0; padding-left: 1.1em !important; }
+.awfl-toc > details > ul { padding-left: 0 !important; }
+.awfl-toc li { margin: 2px 0; }
+.awfl-toc-num { opacity: 0.7; margin-right: 4px; }
+.awfl-notoc { display: inline-block; margin-bottom: 8px; padding: 0 6px; border: 1px dashed var(--awfl-border); font: 0.8em monospace; opacity: 0.7; }
+
+.infobox { float: right; margin: 0 0 1em 1em; width: 280px; border: 1px solid var(--awfl-border); border-collapse: collapse; background: #f8f9fa; font-size: 0.875rem; }
+.infobox th, .infobox td { border: 1px solid var(--awfl-border); padding: 6px 8px; text-align: left; vertical-align: top; }
+.infobox th { font-weight: bold; background: #eaecf0; width: 38%; }
+.infobox-title { background: #ccdcf0 !important; text-align: center !important; font-size: 1.1em; }
+.infobox td.infobox-image { text-align: center; }
+.infobox-image img { width: 250px !important; height: auto; display: inline-block; }
+.infobox-caption { font-size: 0.85em; color: #54595d; margin-top: 4px; text-align: center; }
+
+.awfl-form { display: flex; flex-direction: column; gap: 12px; margin: 16px 0; }
+.awfl-form label { display: flex; flex-direction: column; gap: 4px; font-size: 0.9rem; }
+.awfl-form input, .awfl-form select, .awfl-form textarea { padding: 8px; border: 1px solid var(--awfl-border); border-radius: 3px; font: inherit; }
+.awfl-form button, button, .awfl-editor-actions button, .awfl-danger { background: var(--awfl-button-bg); color: var(--awfl-button-text); border: none; padding: 8px 16px; border-radius: 3px; cursor: pointer; font: inherit; }
+.awfl-danger { background: #d33; }
+.awfl-error { color: #d33; }
+.awfl-success { color: #14866d; }
+
+.awfl-editing-label { font-size: 0.5em; color: #54595d; margin-left: 10px; }
+.awfl-editor-toolbar { display: flex; gap: 6px; margin-bottom: 8px; flex-wrap: wrap; align-items: center; }
+.awfl-editor-toolbar button { background: #f8f9fa; color: #202122; border: 1px solid var(--awfl-border); padding: 6px 10px; border-radius: 3px; cursor: pointer; }
+.awfl-editor-toolbar .awfl-tab.active { background: var(--awfl-button-bg); color: #fff; }
+.awfl-toolbar-sep { width: 1px; height: 20px; background: var(--awfl-border); margin: 0 6px; }
+#awfl-wikitext { width: 100%; font-family: monospace; font-size: 0.95rem; padding: 10px; border: 1px solid var(--awfl-border); border-radius: 3px; }
+.awfl-visual-preview { border: 1px solid var(--awfl-border); border-radius: 3px; padding: 14px; min-height: 300px; background: #fff; cursor: default; }
+.awfl-visual-preview:focus { outline: 2px solid var(--awfl-button-bg); outline-offset: -1px; }
+.awfl-visual-preview img { max-width: 100%; }
+.awfl-editor-actions { margin-top: 10px; display: flex; gap: 10px; }
+.awfl-editor-actions button:disabled, .awfl-editor-actions button.awfl-disabled { opacity: 0.45; cursor: not-allowed; }
+
+.awfl-pagelist { columns: 3; column-gap: 24px; }
+table.awfl-datatable { border-collapse: collapse; width: 100%; margin: 12px 0; }
+table.awfl-datatable th, table.awfl-datatable td { border: 1px solid var(--awfl-border); padding: 8px; text-align: left; }
+table.awfl-datatable th { background: #eaecf0; }
+
+.awfl-image-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 12px; }
+.awfl-image-cell { border: 1px solid var(--awfl-border); border-radius: 4px; padding: 6px; display: flex; flex-direction: column; align-items: center; text-align: center; background: #fff; }
+.awfl-image-cell img { width: 100%; aspect-ratio: 1/1; object-fit: cover; border-radius: 2px; }
+.awfl-image-name { font-size: 0.75rem; margin: 6px 0 4px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; width: 100%; }
+.awfl-image-cell-actions { display: flex; flex-direction: column; gap: 4px; width: 100%; }
+.awfl-image-cell-actions button { font-size: 0.7rem; padding: 4px 6px; }
+
+.awfl-footer { border-top: 1px solid var(--awfl-border); background: #f8f9fa; margin-top: 24px; }
+.awfl-footer-inner { max-width: 1200px; margin: 0 auto; padding: 16px; font-size: 0.85rem; color: #54595d; }
+.awfl-powered { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; color: #54595d; }
+.awfl-powered img { width: 40px !important; height: 40px !important; object-fit: contain; }
+.awfl-footer-links { margin-bottom: 6px; }
+
+.awfl-color-row { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+.awfl-color-row label { min-width: 160px; }
+.awfl-color-row input[type=text] { width: 100px; font-family: monospace; }
+
+@media (max-width: 1000px) { .awfl-image-grid { grid-template-columns: repeat(4, 1fr) !important; } }
+@media (max-width: 600px) { .awfl-image-grid { grid-template-columns: repeat(2, 1fr) !important; } }
+
+@media (max-width: 720px) {
+    .awfl-pagelist { columns: 1 !important; }
+    .infobox { float: none !important; width: 100% !important; margin: 1em 0 !important; }
+    .awfl-header-inner { flex-direction: column !important; align-items: stretch !important; }
+    .awfl-searchform { max-width: none !important; width: 100% !important; }
+}
+
+/* ---- MOBILE LAYOUT IMPORTANT ONLY — COLORS LEFT FREE FOR SKINS ---- */
+@media (max-width: 768px) {
+    html, body { overflow-x: hidden !important; max-width: 100vw !important; }
+    .awfl-wrapper { width: 100% !important; max-width: 100% !important; }
+    .awfl-body { max-width: 100% !important; width: 100% !important; margin: 0 !important; padding: 12px 12px !important; }
+    .awfl-main { width: 100% !important; max-width: 100% !important; }
+
+    .awfl-page-titlebar {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: flex-start !important;
+        gap: 8px !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        overflow: visible !important;
+    }
+
+    .awfl-page-titlebar h1 {
+        display: block !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        font-size: 1.45rem !important;
+        line-height: 1.3 !important;
+        white-space: normal !important;
+        word-break: break-word !important;
+        overflow-wrap: anywhere !important;
+    }
+
+    /* layout important, colors NOT important */
+    .awfl-space-tag {
+        display: inline-flex !important;
+        max-width: 100% !important;
+        white-space: normal !important;
+        word-break: break-word !important;
+        margin: 0 !important;
+        float: none !important;
+        clear: none !important;
+    }
+
+    .awfl-protected-tag {
+        display: inline-flex !important;
+        width: fit-content !important;
+        max-width: 100% !important;
+        white-space: normal !important;
+        word-break: break-word !important;
+        flex-basis: 100% !important;
+        margin: 6px 0 0 0 !important;
+        float: none !important;
+        clear: both !important;
+    }
+
+    .awfl-page-actions {
+        width: 100% !important;
+        flex-wrap: wrap !important;
+        gap: 10px !important;
+    }
+
+    /* Fix the purple arrow gap + infobox cut */
+    .infobox {
+        float: none !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        margin: 12px 0 !important;
+        display: table !important;
+    }
+
+    .awfl-article table:not(.infobox):not(.awfl-wikitable),
+    table.awfl-datatable {
+        display: block !important;
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+    .awfl-article table:not(.infobox):not(.awfl-wikitable) tbody,
+    table.awfl-datatable tbody { display: block !important; width: 100% !important; }
+    .awfl-article table:not(.infobox):not(.awfl-wikitable) tr,
+    table.awfl-datatable tr {
+        display: flex !important;
+        flex-direction: column !important;
+        width: 100% !important;
+    }
+    .awfl-article table:not(.infobox):not(.awfl-wikitable) td,
+    .awfl-article table:not(.infobox):not(.awfl-wikitable) th,
+    table.awfl-datatable td,
+    table.awfl-datatable th {
+        display: block !important;
+        width: 100% !important;
+        white-space: normal !important;
+        word-break: break-word !important;
+    }
+
+    img, pre, code, video, iframe { max-width: 100% !important; }
+    pre, code, .awfl-nowiki { white-space: pre-wrap !important; word-break: break-all !important; }
+}
+
+@media print {
+    .awfl-header, .awfl-footer, .awfl-page-actions, .awfl-usernav { display: none !important; }
+    .infobox { float: none !important; width: 100% !important; }
+}
+
+
+
+
+
+
+
+
+
+/* Q links [[Q:123]] — always green for identification */
+a.wiki-q, a.wiki-q:visited, a.wiki-q:hover, .awfl-article a.wiki-q, .awfl-visual-preview a.wiki-q, span.wiki-q { color: #0a8a2a !important; }
+
+/* Revision history / diff (history, diff and revert screens) — translucent colours work on every skin */
+.awfl-history-nav { margin: 4px 0 14px; font-size: 0.9rem; }
+.awfl-history-links a { margin-right: 8px; }
+.awfl-history-table td:first-child { white-space: nowrap; }
+table.awfl-diff-head { width: 100%; border-collapse: collapse; margin: 8px 0; }
+table.awfl-diff-head td { width: 50%; vertical-align: top; padding: 8px; border: 1px solid var(--awfl-border); font-size: 0.9rem; }
+table.awfl-diff { width: 100%; border-collapse: collapse; margin: 8px 0 16px; table-layout: fixed; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.82rem; }
+table.awfl-diff td { padding: 1px 6px; vertical-align: top; border: 0; }
+table.awfl-diff col.awfl-diff-no { width: 46px; }
+table.awfl-diff col.awfl-diff-sign { width: 22px; }
+table.awfl-diff td.awfl-diff-no { text-align: right; opacity: 0.55; user-select: none; }
+table.awfl-diff td.awfl-diff-sign { text-align: center; font-weight: bold; }
+table.awfl-diff td.awfl-diff-text { white-space: pre-wrap; word-break: break-word; overflow-wrap: anywhere; }
+table.awfl-diff tr.awfl-diff-add td { background: rgba(20, 134, 109, 0.20); }
+table.awfl-diff tr.awfl-diff-del td { background: rgba(221, 51, 51, 0.20); }
+table.awfl-diff tr.awfl-diff-gap td { text-align: center; opacity: 0.6; background: rgba(128, 128, 128, 0.12); }
+
+/* Nested lists, and tables written as {| ... |} (class awfl-wikitable). Translucent colours so every skin works. */
+.awfl-article ul ul, .awfl-article ul ol, .awfl-article ol ul, .awfl-article ol ol,
+.awfl-visual-preview ul ul, .awfl-visual-preview ul ol, .awfl-visual-preview ol ul, .awfl-visual-preview ol ol { margin: 0.2em 0; padding-left: 1.5em; }
+.awfl-table-wrap { max-width: 100%; overflow-x: auto; margin: 1em 0; }
+table.awfl-wikitable { border-collapse: collapse; font-size: 0.95em; }
+table.awfl-wikitable th, table.awfl-wikitable td { border: 1px solid var(--awfl-border); padding: 6px 10px; text-align: left; vertical-align: top; }
+table.awfl-wikitable thead th { background: rgba(127, 127, 127, 0.20); }
+table.awfl-wikitable tbody th { background: rgba(127, 127, 127, 0.12); }
+table.awfl-wikitable caption { caption-side: top; text-align: left; font-weight: bold; padding: 4px 0 6px; }
+table.awfl-wikitable.striped tbody tr:nth-child(even) { background: rgba(127, 127, 127, 0.09); }
+table.awfl-wikitable.center { margin-left: auto; margin-right: auto; }
+table.awfl-wikitable ul, table.awfl-wikitable ol { margin: 0; padding-left: 1.3em; }
+table.awfl-wikitable .awfl-al-left { text-align: left; }
+table.awfl-wikitable .awfl-al-center { text-align: center; }
+table.awfl-wikitable .awfl-al-right { text-align: right; }
+table.awfl-wikitable th.awfl-sort-btn { cursor: pointer; user-select: none; padding-right: 1.6em; position: relative; }
+table.awfl-wikitable th.awfl-sort-btn::after { content: "\2195"; position: absolute; right: 0.45em; opacity: 0.35; }
+table.awfl-wikitable th[aria-sort="ascending"]::after { content: "\25B2"; opacity: 0.9; }
+table.awfl-wikitable th[aria-sort="descending"]::after { content: "\25BC"; opacity: 0.9; }
+@media print { .awfl-table-wrap { overflow: visible; } }
+
+/* Light/Dark theme toggle (assets/theme.js) */
+.awfl-theme-toggle { font: inherit; font-size: 0.85rem; cursor: pointer; padding: 3px 10px; border-radius: 4px;
+    color: var(--awfl-header-text); background: transparent; border: 1px solid var(--awfl-header-text); opacity: 0.9; }
+.awfl-theme-toggle:hover, .awfl-theme-toggle:focus-visible { opacity: 1; }
+.awfl-theme-static { color: var(--awfl-page-text); border-color: var(--awfl-border); margin-left: 8px; }
+
+/* Category autocomplete (editor) */
+.awfl-cat-suggest { position: absolute; z-index: 10000; min-width: 220px; max-width: 320px; max-height: 240px; overflow-y: auto; background: #fff; color: #202122; border: 1px solid #a2a9b1; border-radius: 4px; box-shadow: 0 4px 14px rgba(0,0,0,.2); font: 14px/1.3 system-ui, sans-serif; }
+.awfl-cat-item { padding: 6px 10px; cursor: pointer; }
+.awfl-cat-item.active, .awfl-cat-item:hover { background: #36c; color: #fff; }
+.awfl-cat-empty { padding: 8px 10px; color: #54595d; font-size: 13px; }
+
+/* "Add Category" toolbar dropdown: 5 rows visible, scrolls for the rest */
+.awfl-cat-wrap { position: relative; display: inline-block; }
+.awfl-cat-panel { position: absolute; left: 0; top: 100%; z-index: 10000; min-width: 220px; background: #fff; color: #202122; border: 1px solid #a2a9b1; border-radius: 4px; box-shadow: 0 4px 14px rgba(0,0,0,.2); font: 14px/1.3 system-ui, sans-serif; }
+.awfl-cat-list { max-height: 170px; overflow-y: scroll; }   /* 5 rows x 34px */
+.awfl-cat-list .awfl-cat-item { height: 34px; box-sizing: border-box; display: flex; align-items: center; }
+.awfl-cat-msg { padding: 10px 12px; white-space: nowrap; }
+
+/* Add Category feedback toast: fades up over ~2.6s */
+.awfl-cat-toast { position: fixed; z-index: 10001; padding: 8px 14px; border-radius: 4px; font: 600 14px/1.3 system-ui, sans-serif; pointer-events: none; opacity: 0; animation: awflCatFadeUp 2.6s ease-out forwards; box-shadow: 0 3px 10px rgba(0,0,0,.15); }
+.awfl-cat-toast.ok { color: #0a7a2f; background: #e6f6ec; border: 1px solid #0a7a2f; }
+.awfl-cat-toast.fail { color: #c00; background: #fdeaea; border: 1px solid #c00; }
+@keyframes awflCatFadeUp { 0% { opacity: 0; transform: translateY(14px); } 15% { opacity: 1; transform: translateY(0); } 70% { opacity: 1; transform: translateY(-4px); } 100% { opacity: 0; transform: translateY(-22px); } }
+
+/* Phones & touch screens: panel and toast stay inside the screen, bigger tap targets */
+.awfl-cat-suggest { max-width: calc(100vw - 16px); }
+@media (max-width: 700px) {
+    .awfl-cat-panel { position: fixed; left: 12px; right: 12px; top: 30%; min-width: 0; max-width: none; }
+    .awfl-cat-msg { white-space: normal; }
+    .awfl-cat-toast { left: 12px !important; right: 12px; top: auto !important; bottom: 24px; text-align: center; }
+}
+@media (pointer: coarse) {
+    .awfl-cat-list { max-height: 220px; }                      /* still 5 rows */
+    .awfl-cat-list .awfl-cat-item { height: 44px; }
+    .awfl-cat-suggest .awfl-cat-item { padding: 11px 12px; }
+    .awfl-confirm-btns button { padding: 10px 22px; min-height: 44px; }
+}
+
+/* Extra-categories save warning */
+.awfl-confirm-overlay { position: fixed; inset: 0; z-index: 10002; background: rgba(0,0,0,.4); display: flex; align-items: center; justify-content: center; padding: 16px; }
+.awfl-confirm { background: #fff; color: #202122; border-radius: 6px; padding: 18px 20px; max-width: 340px; box-shadow: 0 8px 30px rgba(0,0,0,.35); font: 15px/1.4 system-ui, sans-serif; }
+.awfl-confirm p { margin: 0 0 14px; }
+.awfl-confirm-btns { display: flex; gap: 10px; justify-content: flex-end; }
+.awfl-confirm-btns button { padding: 6px 18px; cursor: pointer; border-radius: 4px; border: 1px solid #a2a9b1; background: #f8f9fa; color: #202122; font: inherit; }
+.awfl-confirm-yes { background: #36c !important; color: #fff !important; border-color: #36c !important; }
+
+/* Live page: "Check This Page's Category" button */
+.awfl-category-check { margin: 24px 0 0; padding-top: 10px; border-top: 1px solid var(--awfl-border, #a2a9b1); }
+.awfl-article a.awfl-category-btn { display: inline-block; padding: 5px 12px; border: 1px solid #36c; border-radius: 4px; color: #36c; background: transparent; font-weight: 600; text-decoration: none; }
+.awfl-article a.awfl-category-btn:hover { background: #36c; color: #fff; }
+
+/* Preview tab is read-only */
+.awfl-preview-readonly { cursor: default; user-select: text; }
+.awfl-preview-readonly:focus { outline: none; }
+.awfl-editor-toolbar button:disabled, .awfl-editor-toolbar button.awfl-disabled { opacity: 0.45; cursor: not-allowed; }
+.awfl-preview-readonly .awfl-category-btn { cursor: default; }
+
+/* Editor tool section (Add Category / Table / References) */
+.awfl-tool-panel { margin: 0 0 10px; padding: 10px 12px; border: 1px solid var(--awfl-border, #a2a9b1); border-radius: 4px; background: var(--awfl-content-bg, var(--awfl-bg, #fff)); color: var(--awfl-page-text, inherit); }
+.awfl-tool-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 6px; }
+.awfl-tool-hint { margin: 4px 0 8px; font-size: 14px; }
+.awfl-tool-code { width: 100%; box-sizing: border-box; font: 13px/1.4 monospace; padding: 8px; border: 1px solid var(--awfl-border, #a2a9b1); border-radius: 3px; background: rgba(127,127,127,.08); color: inherit; resize: vertical; }
+.awfl-tool-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 8px; }
+.awfl-tool-select { min-height: 40px; max-width: 100%; padding: 6px 8px; font: inherit; border: 1px solid var(--awfl-border, #a2a9b1); border-radius: 3px; }
+.awfl-tool-panel button { min-height: 40px; padding: 6px 14px; cursor: pointer; }
+.awfl-tool-status { font-size: 14px; }
+
+/* Infobox audio: one speaker button LEFT of the title; echo rings only while .is-playing */
+.infobox td.infobox-audio { text-align: left; overflow: visible; }
+.awfl-audio { --awfl-echo: #2f80ed; display: flex; flex-wrap: nowrap; align-items: center; gap: 12px; padding: 8px 6px 8px 10px; max-width: 100%; box-sizing: border-box; background: transparent; color: inherit; overflow: visible; }
+[data-theme="dark"] .awfl-audio { --awfl-echo: #62b0ff; }
+.awfl-audio-btn { position: relative; display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; min-width: 44px; padding: 0; margin: 0; border: 2px solid #fff; border-radius: 50%; background: #111; color: #fff; cursor: pointer; flex: none; user-select: none; -webkit-tap-highlight-color: transparent; touch-action: manipulation; -webkit-appearance: none; appearance: none; font: inherit; line-height: 1; box-shadow: 0 0 0 1px rgba(0,0,0,.35); }
+.awfl-audio-btn svg { position: relative; z-index: 1; width: 22px; height: 22px; fill: currentColor; display: block; pointer-events: none; }
+.awfl-audio-btn:hover, .awfl-audio-btn:focus-visible { background: #333; outline: 2px solid var(--awfl-echo); outline-offset: 2px; }
+.awfl-audio-title { flex: 1 1 auto; min-width: 0; font-size: 0.95em; font-weight: 600; line-height: 1.3; text-align: left; overflow-wrap: anywhere; word-break: break-word; color: inherit; }
+.awfl-audio-title a { color: inherit; }
+/* echo rings: decoration only (not tied to the sound). Idle = nothing drawn. */
+.awfl-audio-btn::before, .awfl-audio-btn::after, .awfl-audio-btn .awfl-echo { content: ""; position: absolute; top: -2px; left: -2px; right: -2px; bottom: -2px; border: 2px solid var(--awfl-echo); border-radius: 50%; opacity: 0; transform: scale(1); pointer-events: none; z-index: 0; box-sizing: border-box; }
+.awfl-audio.is-playing .awfl-audio-btn::before, .awfl-audio.is-playing .awfl-audio-btn::after, .awfl-audio.is-playing .awfl-audio-btn .awfl-echo { animation: awfl-echo 2.1s ease-out infinite; }
+.awfl-audio.is-playing .awfl-audio-btn::after { animation-delay: .7s; }
+.awfl-audio.is-playing .awfl-audio-btn .awfl-echo { animation-delay: 1.4s; }
+@keyframes awfl-echo { 0% { transform: scale(1); opacity: .85; } 100% { transform: scale(1.9); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .awfl-audio.is-playing .awfl-audio-btn::before { animation: none; opacity: .8; transform: scale(1.25); } .awfl-audio.is-playing .awfl-audio-btn::after, .awfl-audio.is-playing .awfl-audio-btn .awfl-echo { animation: none; opacity: 0; } }
+.awfl-audio audio { display: none; }
+
+/* Infobox video: same fixed width as infobox images */
+.infobox td.infobox-video { text-align: center; }
+.infobox-video video { width: 250px !important; height: auto; display: inline-block; background: #000; }
+
+.infobox-video iframe { width: 250px !important; max-width: 100%; aspect-ratio: 16/9; border: 0; display: inline-block; background: #000; }
