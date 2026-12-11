@@ -25,3 +25,4 @@ Every item is a static page at https://aedtpworld.com/wikidata/Q{number}. Full s
 - [MUSINLAB (Q17)](https://aedtpworld.com/wikidata/Q17): an open source audio editor for creators and artists to produce and improve their audio and sounds
 - [Cayla AI (Q18)](https://aedtpworld.com/wikidata/Q18): an educational artificial intelligence developed by AEDTP WORLD
 - [AEDTP WORLD Music (Q19)](https://aedtpworld.com/wikidata/Q19): Music division and record label of AEDTP WORLD
+- [Jasland (Q20)](https://aedtpworld.com/wikidata/Q20): Professional landscaping, flooring, pool construction and water feature business in Accra, Ghana

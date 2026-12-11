@@ -5,9 +5,30 @@
   <link>https://aedtpworld.com/wikiworld/</link>
   <description>A free, open World&apos;s Knowledge (Wiki) Encyclopedia, Works Similar to Wikipedia.org Wiki Pages, Discover And Connect. AEDTP WORLD AWFLUNIVERSE</description>
   <language>en</language>
-  <lastBuildDate>Tue, 08 Dec 2026 20:01:14 -0500</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 21:54:39 -0500</lastBuildDate>
   <atom:link href="https://aedtpworld.com/wikiworld/feed.xml" rel="self" type="application/rss+xml"/>
   <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
+  <item>
+    <title>CaylaAIBrainx Memory API</title>
+    <link>https://aedtpworld.com/wikiworld/CaylaAIBrainx_Memory_API</link>
+    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/CaylaAIBrainx_Memory_API</guid>
+    <pubDate>Thu, 10 Dec 2026 21:54:39 -0500</pubDate>
+    <description>The Memory API is the part of CaylaAIBrainx that answers questions. Cayla AI opens it the way a person would, with a plain question, and the answer goes straight back to the user. It reads the data fo</description>
+  </item>
+  <item>
+    <title>CaylaAIBrainx</title>
+    <link>https://aedtpworld.com/wikiworld/CaylaAIBrainx</link>
+    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/CaylaAIBrainx</guid>
+    <pubDate>Thu, 10 Dec 2026 21:53:53 -0500</pubDate>
+    <description>CAYLAAIBRAINX WIKI - written in AWFLWIKITEXT Each page starts after a line of &quot; PAGE: Title &quot; (that line is a separator, not part of the page). Copy the text under it into a new page with that exact t</description>
+  </item>
+  <item>
+    <title>Music/Buddy DML</title>
+    <link>https://aedtpworld.com/wikiworld/Music/Buddy_DML</link>
+    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Music/Buddy_DML</guid>
+    <pubDate>Thu, 10 Dec 2026 02:46:40 -0500</pubDate>
+    <description>Singles Me Again Trenchkid Love Yansh Na Yansh Unlock Me Vision Poinsettia Thinking Mapopo WEWE I Want You What A World What A Journey No No Moves Sad Me What To Do Blue Melody Trenchkid Forever Befor</description>
+  </item>
   <item>
     <title>Cayla AI</title>
     <link>https://aedtpworld.com/wikiworld/Cayla_AI</link>
@@ -35,13 +56,6 @@
     <guid isPermaLink="true">https://aedtpworld.com/wikiworld/AEDTP_WORLD_Music</guid>
     <pubDate>Sun, 06 Dec 2026 22:22:05 -0500</pubDate>
     <description>AEDTP WORLD Music is the music division and record label of AEDTP WORLD , a Ghanaian technology company and conglomerate.Official site, https://aedtpworld.com AEDTP WORLD . It operates as part of AEDT</description>
-  </item>
-  <item>
-    <title>Music/Buddy DML</title>
-    <link>https://aedtpworld.com/wikiworld/Music/Buddy_DML</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Music/Buddy_DML</guid>
-    <pubDate>Sat, 05 Dec 2026 19:25:18 -0500</pubDate>
-    <description>Singles Me Again Trenchkid Love Yansh Na Yansh Unlock Me Vision Poinsettia Thinking Mapopo WEWE I Want You What A World What A Journey No No Moves Sad Me What To Do Blue Melody Trenchkid Forever Befor</description>
   </item>
   <item>
     <title>AWFL</title>
