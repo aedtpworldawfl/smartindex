@@ -27,63 +27,131 @@
 <meta name="twitter:image" content="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg">
 <link rel="icon" href="https://aedtpworld.com/icons/aedtpworld.png">
 <link rel="apple-touch-icon" href="https://aedtpworld.com/icons/aedtpworld.png">
-<script type="application/ld+json" id="awfl-jsonld-page-google">
+<script type="application/ld+json" id="awfl-jsonld-page">
 {
     "@context": "https://schema.org",
-    "@type": "Organization",
-    "@id": "https://aedtpworld.com/wikiworld/Google#organization",
-    "name": "Google",
-    "description": "Google is an American technology company that provides internet services and products. It is one of the largest technology companies in the world. Google",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg",
-    "url": "https://aedtpworld.com/wikiworld/Google",
-    "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://aedtpworld.com/wikiworld/Google"
-    },
-    "inLanguage": "en",
-    "isPartOf": {
-        "@id": "https://aedtpworld.com/wikiworld/#website"
-    },
-    "foundingDate": "September 4, 1998",
-    "founder": [
+    "@graph": [
         {
-            "@type": "Person",
-            "name": "Larry Page"
+            "@type": "Article",
+            "@id": "https://aedtpworld.com/wikiworld/Google#article",
+            "headline": "Google",
+            "description": "Google is an American technology company that provides internet services and products. It is one of the largest technology companies in the world. Google Search",
+            "image": [
+                "https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg"
+            ],
+            "datePublished": "2026-09-29T18:15:05-04:00",
+            "dateModified": "2026-12-12T21:46:57-05:00",
+            "author": {
+                "@type": "Organization",
+                "name": "AEDTP WORLD"
+            },
+            "publisher": {
+                "@type": "Organization",
+                "name": "AEDTP WORLD",
+                "url": "https://aedtpworld.com/wikiworld/",
+                "logo": {
+                    "@type": "ImageObject",
+                    "url": "https://aedtpworld.com/icons/aedtpworld.png"
+                },
+                "alternateName": "AWFLWIKIWORLD"
+            },
+            "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://aedtpworld.com/wikiworld/Google"
+            },
+            "url": "https://aedtpworld.com/wikiworld/Google",
+            "inLanguage": "en",
+            "articleSection": "Business",
+            "isPartOf": {
+                "@id": "https://aedtpworld.com/wikiworld/#website"
+            },
+            "about": {
+                "@id": "https://aedtpworld.com/wikiworld/Google#organization"
+            }
         },
         {
-            "@type": "Person",
-            "name": "Sergey Brin"
-        }
-    ],
-    "location": {
-        "@type": "Place",
-        "name": "Mountain View, California, United States"
-    },
-    "parentOrganization": {
-        "@type": "Organization",
-        "name": "Alphabet Inc."
-    },
-    "sameAs": [
-        "https://google.com"
-    ]
-}
-</script>
-<script type="application/ld+json" id="awfl-jsonld-breadcrumb-google">
-{
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
-        {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "AWFLWIKIWORLD",
-            "item": "https://aedtpworld.com/wikiworld/"
-        },
-        {
-            "@type": "ListItem",
-            "position": 2,
+            "@type": "Organization",
+            "@id": "https://aedtpworld.com/wikiworld/Google#organization",
             "name": "Google",
-            "item": "https://aedtpworld.com/wikiworld/Google"
+            "description": "Google is an American technology company that provides internet services and products. It is one of the largest technology companies in the world.",
+            "image": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg",
+            "url": "https://aedtpworld.com/wikiworld/Google",
+            "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://aedtpworld.com/wikiworld/Google"
+            },
+            "foundingDate": "1998-09-04",
+            "founder": [
+                {
+                    "@type": "Person",
+                    "name": "Larry Page"
+                },
+                {
+                    "@type": "Person",
+                    "name": "Sergey Brin"
+                }
+            ],
+            "location": {
+                "@type": "Place",
+                "name": "Mountain View, California, United States"
+            },
+            "parentOrganization": {
+                "@type": "Organization",
+                "name": "Alphabet Inc."
+            },
+            "employee": {
+                "@type": "Person",
+                "name": "Sundar Pichai",
+                "jobTitle": "CEO"
+            },
+            "sameAs": [
+                "https://google.com"
+            ]
+        },
+        {
+            "@type": "CreativeWork",
+            "@id": "https://aedtpworld.com/wikiworld/Google#google-search",
+            "name": "Google Search",
+            "inLanguage": "en",
+            "isPartOf": {
+                "@id": "https://aedtpworld.com/wikiworld/#website"
+            },
+            "applicationCategory": "Search engine",
+            "datePublished": "1997"
+        },
+        {
+            "@type": "CreativeWork",
+            "@id": "https://aedtpworld.com/wikiworld/Google#google-ads",
+            "name": "Google Ads",
+            "inLanguage": "en",
+            "isPartOf": {
+                "@id": "https://aedtpworld.com/wikiworld/#website"
+            },
+            "applicationCategory": "Advertising platform",
+            "datePublished": "2000"
+        },
+        {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://aedtpworld.com/wikiworld/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Business",
+                    "item": "https://aedtpworld.com/wikiworld/Category%3ABusiness"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Google",
+                    "item": "https://aedtpworld.com/wikiworld/Google"
+                }
+            ]
         }
     ]
 }

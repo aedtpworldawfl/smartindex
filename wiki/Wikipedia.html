@@ -27,55 +27,103 @@
 <meta name="twitter:image" content="https://upload.wikimedia.org/wikipedia/commons/6/63/Wikipedia-logo.png">
 <link rel="icon" href="https://aedtpworld.com/icons/aedtpworld.png">
 <link rel="apple-touch-icon" href="https://aedtpworld.com/icons/aedtpworld.png">
-<script type="application/ld+json" id="awfl-jsonld-page-wikipedia">
+<script type="application/ld+json" id="awfl-jsonld-page">
 {
     "@context": "https://schema.org",
-    "@type": "Article",
-    "@id": "https://aedtpworld.com/wikiworld/Wikipedia#article",
-    "name": "Wikipedia",
-    "description": "Wikipedia Wikipedia is an encyclopedia. Data type Wiki content model Articles language Multilingual article count 60,000,000+ website",
-    "image": "https://upload.wikimedia.org/wikipedia/commons/6/63/Wikipedia-logo.png",
-    "url": "https://aedtpworld.com/wikiworld/Wikipedia",
-    "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://aedtpworld.com/wikiworld/Wikipedia"
-    },
-    "inLanguage": "en",
-    "isPartOf": {
-        "@id": "https://aedtpworld.com/wikiworld/#website"
-    },
-    "headline": "Wikipedia",
-    "author": {
-        "@type": "Organization",
-        "name": "AEDTP WORLD"
-    },
-    "publisher": {
-        "@type": "Organization",
-        "name": "AEDTP WORLD",
-        "url": "https://aedtpworld.com/wikiworld/",
-        "logo": {
-            "@type": "ImageObject",
-            "url": "https://aedtpworld.com/icons/aedtpworld.png"
-        }
-    }
-}
-</script>
-<script type="application/ld+json" id="awfl-jsonld-breadcrumb-wikipedia">
-{
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
+    "@graph": [
         {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "AWFLWIKIWORLD",
-            "item": "https://aedtpworld.com/wikiworld/"
+            "@type": "Article",
+            "@id": "https://aedtpworld.com/wikiworld/Wikipedia#article",
+            "headline": "Wikipedia",
+            "description": "Wikipedia Wikipedia is an encyclopedia. Data type Wiki content model Articles language Multilingual article count 60,000,000+ website https://www.wikipedia.org",
+            "image": [
+                "https://upload.wikimedia.org/wikipedia/commons/6/63/Wikipedia-logo.png"
+            ],
+            "datePublished": "2026-10-06T11:19:33-04:00",
+            "dateModified": "2026-12-12T21:46:57-05:00",
+            "author": {
+                "@type": "Organization",
+                "name": "AEDTP WORLD"
+            },
+            "publisher": {
+                "@type": "Organization",
+                "name": "AEDTP WORLD",
+                "url": "https://aedtpworld.com/wikiworld/",
+                "logo": {
+                    "@type": "ImageObject",
+                    "url": "https://aedtpworld.com/icons/aedtpworld.png"
+                },
+                "alternateName": "AWFLWIKIWORLD"
+            },
+            "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://aedtpworld.com/wikiworld/Wikipedia"
+            },
+            "url": "https://aedtpworld.com/wikiworld/Wikipedia",
+            "inLanguage": "en",
+            "articleSection": "Technology",
+            "isPartOf": {
+                "@id": "https://aedtpworld.com/wikiworld/#website"
+            },
+            "about": {
+                "@id": "https://aedtpworld.com/wikiworld/Wikipedia#webapplication"
+            }
         },
         {
-            "@type": "ListItem",
-            "position": 2,
+            "@type": "CreativeWork",
+            "@id": "https://aedtpworld.com/wikiworld/Wikipedia#webapplication",
             "name": "Wikipedia",
-            "item": "https://aedtpworld.com/wikiworld/Wikipedia"
+            "description": "Wikipedia is an encyclopedia.",
+            "image": "https://upload.wikimedia.org/wikipedia/commons/6/63/Wikipedia-logo.png",
+            "url": "https://aedtpworld.com/wikiworld/Wikipedia",
+            "mainEntityOfPage": {
+                "@type": "WebPage",
+                "@id": "https://aedtpworld.com/wikiworld/Wikipedia"
+            },
+            "inLanguage": "en",
+            "isPartOf": {
+                "@id": "https://aedtpworld.com/wikiworld/#website"
+            },
+            "applicationCategory": "Encyclopedia",
+            "creator": [
+                {
+                    "@type": "Person",
+                    "name": "Jimmy Wales"
+                },
+                {
+                    "@type": "Person",
+                    "name": "Larry Sanger"
+                }
+            ],
+            "publisher": {
+                "@type": "Organization",
+                "name": "Wikimedia Foundation"
+            },
+            "datePublished": "2001-01-15",
+            "license": "CC BY-SA"
+        },
+        {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": "https://aedtpworld.com/wikiworld/"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "Technology",
+                    "item": "https://aedtpworld.com/wikiworld/Category%3ATechnology"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "Wikipedia",
+                    "item": "https://aedtpworld.com/wikiworld/Wikipedia"
+                }
+            ]
         }
     ]
 }

@@ -5,29 +5,57 @@
   <link>https://aedtpworld.com/wikiworld/</link>
   <description>A free, open World&apos;s Knowledge (Wiki) Encyclopedia, Works Similar to Wikipedia.org Wiki Pages, Discover And Connect. AEDTP WORLD AWFLUNIVERSE</description>
   <language>en</language>
-  <lastBuildDate>Thu, 10 Dec 2026 21:54:39 -0500</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 11:32:59 -0500</lastBuildDate>
   <atom:link href="https://aedtpworld.com/wikiworld/feed.xml" rel="self" type="application/rss+xml"/>
   <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
+  <item>
+    <title>Books/WILL</title>
+    <link>https://aedtpworld.com/wikiworld/Books/WILL</link>
+    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Books/WILL</guid>
+    <pubDate>Sun, 13 Dec 2026 11:32:59 -0500</pubDate>
+    <description>WILL is a memoir by American actor and musician Will Smith , written with Mark Manson .Penguin Press, https://www.penguinrandomhouse.com/books/606827/will-by-will-smith-with-mark-manson/ WILL by Will </description>
+  </item>
+  <item>
+    <title>Main Page</title>
+    <link>https://aedtpworld.com/wikiworld/Main_Page</link>
+    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Main_Page</guid>
+    <pubDate>Sun, 13 Dec 2026 10:09:43 -0500</pubDate>
+    <description>Welcome to AWFLWIKIWORLD AWFLWIKIWORLD is the free encyclopedia that anyone can edit. AWFLWIKIWORLD is a free knowledge base for Ghana, Africa and the world. Anyone can read. Anyone with an account ca</description>
+  </item>
+  <item>
+    <title>Emmanuel Deliver Amable</title>
+    <link>https://aedtpworld.com/wikiworld/Emmanuel_Deliver_Amable</link>
+    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Emmanuel_Deliver_Amable</guid>
+    <pubDate>Sun, 13 Dec 2026 09:32:28 -0500</pubDate>
+    <description>Emmanuel Deliver Amable (born 14 April 2008 in Anloga, Volta Region, Ghana) is a Ghanaian developer and musical artist. Emmanuel Deliver Amable is the founder of AEDTP WORLD and records music professi</description>
+  </item>
+  <item>
+    <title>AEDTP WORLD</title>
+    <link>https://aedtpworld.com/wikiworld/AEDTP_WORLD</link>
+    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/AEDTP_WORLD</guid>
+    <pubDate>Sun, 13 Dec 2026 09:29:26 -0500</pubDate>
+    <description>AEDTP WORLD is a technology company and conglomerate, also recognized under its condensed name form, its free license identity, its universe identity, and its discover and connect motto. History AEDTP</description>
+  </item>
+  <item>
+    <title>Music/Buddy DML</title>
+    <link>https://aedtpworld.com/wikiworld/Music/Buddy_DML</link>
+    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Music/Buddy_DML</guid>
+    <pubDate>Sat, 12 Dec 2026 21:57:49 -0500</pubDate>
+    <description>Singles Me Again Trenchkid Love Yansh Na Yansh Unlock Me Vision Poinsettia Thinking Mapopo WEWE I Want You What A World What A Journey No No Moves Sad Me What To Do Blue Melody Trenchkid Forever Befor</description>
+  </item>
+  <item>
+    <title>CaylaAIBrainx</title>
+    <link>https://aedtpworld.com/wikiworld/CaylaAIBrainx</link>
+    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/CaylaAIBrainx</guid>
+    <pubDate>Fri, 11 Dec 2026 07:39:13 -0500</pubDate>
+    <description>CaylaAIBrainx is an artificial intelligence memory for Cayla AI, developed by AEDTP WORLD and powered by AWFL. It stores words, their meanings and examples as plain JSON files. It does not use a datab</description>
+  </item>
   <item>
     <title>CaylaAIBrainx Memory API</title>
     <link>https://aedtpworld.com/wikiworld/CaylaAIBrainx_Memory_API</link>
     <guid isPermaLink="true">https://aedtpworld.com/wikiworld/CaylaAIBrainx_Memory_API</guid>
     <pubDate>Thu, 10 Dec 2026 21:54:39 -0500</pubDate>
     <description>The Memory API is the part of CaylaAIBrainx that answers questions. Cayla AI opens it the way a person would, with a plain question, and the answer goes straight back to the user. It reads the data fo</description>
-  </item>
-  <item>
-    <title>CaylaAIBrainx</title>
-    <link>https://aedtpworld.com/wikiworld/CaylaAIBrainx</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/CaylaAIBrainx</guid>
-    <pubDate>Thu, 10 Dec 2026 21:53:53 -0500</pubDate>
-    <description>CAYLAAIBRAINX WIKI - written in AWFLWIKITEXT Each page starts after a line of &quot; PAGE: Title &quot; (that line is a separator, not part of the page). Copy the text under it into a new page with that exact t</description>
-  </item>
-  <item>
-    <title>Music/Buddy DML</title>
-    <link>https://aedtpworld.com/wikiworld/Music/Buddy_DML</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Music/Buddy_DML</guid>
-    <pubDate>Thu, 10 Dec 2026 02:46:40 -0500</pubDate>
-    <description>Singles Me Again Trenchkid Love Yansh Na Yansh Unlock Me Vision Poinsettia Thinking Mapopo WEWE I Want You What A World What A Journey No No Moves Sad Me What To Do Blue Melody Trenchkid Forever Befor</description>
   </item>
   <item>
     <title>Cayla AI</title>
@@ -63,13 +91,6 @@
     <guid isPermaLink="true">https://aedtpworld.com/wikiworld/AWFL</guid>
     <pubDate>Sat, 05 Dec 2026 12:26:46 -0500</pubDate>
     <description>AWFL (full name AEDTP WORLD FREE LICENSE ) is a global search engine. Search everything across the web, images, audio, videos, news and knowledge. AWFL means AEDTP WORLD FREE LICENSE. https://en.every</description>
-  </item>
-  <item>
-    <title>Main Page</title>
-    <link>https://aedtpworld.com/wikiworld/Main_Page</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Main_Page</guid>
-    <pubDate>Fri, 04 Dec 2026 20:20:36 -0500</pubDate>
-    <description>Welcome to AWFLWIKIWORLD AWFLWIKIWORLD is the free encyclopedia that anyone can edit. AWFLWIKIWORLD is a free knowledge base for Ghana, Africa and the world. Anyone can read. Anyone with an account ca</description>
   </item>
   <item>
     <title>Videos/Jigyasa Singh</title>
@@ -119,20 +140,6 @@
     <guid isPermaLink="true">https://aedtpworld.com/wikiworld/How_To_Use_AWFLWIKITEXT</guid>
     <pubDate>Wed, 25 Nov 2026 10:15:37 -0500</pubDate>
     <description>AWFLWIKITEXT is the markup language every AWFLWIKIWORLD page is written in. This page teaches you how to use it. Each entry shows the raw syntax first, in a code box, followed by what it looks like on</description>
-  </item>
-  <item>
-    <title>Emmanuel Deliver Amable</title>
-    <link>https://aedtpworld.com/wikiworld/Emmanuel_Deliver_Amable</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Emmanuel_Deliver_Amable</guid>
-    <pubDate>Wed, 25 Nov 2026 02:34:03 -0500</pubDate>
-    <description>Emmanuel Deliver Amable (born 14 April 2008 in Anloga, Volta Region, Ghana) is a Ghanaian developer and musical artist. Emmanuel Deliver Amable is the founder of AEDTP WORLD and records music professi</description>
-  </item>
-  <item>
-    <title>Books/WILL</title>
-    <link>https://aedtpworld.com/wikiworld/Books/WILL</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Books/WILL</guid>
-    <pubDate>Wed, 25 Nov 2026 02:30:10 -0500</pubDate>
-    <description>Category:Book</description>
   </item>
   <item>
     <title>AWFLWIKIWORLD/AWFLWIKITEXT</title>
@@ -217,13 +224,6 @@
     <guid isPermaLink="true">https://aedtpworld.com/wikiworld/AWFLWIKIDATAWORLD</guid>
     <pubDate>Tue, 24 Nov 2026 10:22:17 -0500</pubDate>
     <description>AWFLWIKIDATAWORLD AWFLWIKIDATAWORLD is the full documentation of AWFLWIKIWORLD WIKIDATA v25.4 , a free, open, flat-file &quot;wikidata&quot; (structured knowledge base) published by AEDTP WORLD under the AEDTP </description>
-  </item>
-  <item>
-    <title>AEDTP WORLD</title>
-    <link>https://aedtpworld.com/wikiworld/AEDTP_WORLD</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/AEDTP_WORLD</guid>
-    <pubDate>Tue, 24 Nov 2026 10:22:17 -0500</pubDate>
-    <description>AEDTP WORLD is a technology company and conglomerate, also recognized under its condensed name form, its free license identity, its universe identity, and its discover and connect motto. History AEDTP</description>
   </item>
   <item>
     <title>Harvard University</title>
