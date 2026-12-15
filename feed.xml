@@ -1,558 +1,842 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-<channel>
-  <title>AWFLWIKIWORLD</title>
-  <link>https://aedtpworld.com/wikiworld/</link>
-  <description>A free, open World&apos;s Knowledge (Wiki) Encyclopedia, Works Similar to Wikipedia.org Wiki Pages, Discover And Connect. AEDTP WORLD AWFLUNIVERSE</description>
-  <language>en</language>
-  <lastBuildDate>Sun, 13 Dec 2026 11:32:59 -0500</lastBuildDate>
-  <atom:link href="https://aedtpworld.com/wikiworld/feed.xml" rel="self" type="application/rss+xml"/>
-  <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-  <item>
-    <title>Books/WILL</title>
-    <link>https://aedtpworld.com/wikiworld/Books/WILL</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Books/WILL</guid>
-    <pubDate>Sun, 13 Dec 2026 11:32:59 -0500</pubDate>
-    <description>WILL is a memoir by American actor and musician Will Smith , written with Mark Manson .Penguin Press, https://www.penguinrandomhouse.com/books/606827/will-by-will-smith-with-mark-manson/ WILL by Will </description>
-  </item>
-  <item>
-    <title>Main Page</title>
-    <link>https://aedtpworld.com/wikiworld/Main_Page</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Main_Page</guid>
-    <pubDate>Sun, 13 Dec 2026 10:09:43 -0500</pubDate>
-    <description>Welcome to AWFLWIKIWORLD AWFLWIKIWORLD is the free encyclopedia that anyone can edit. AWFLWIKIWORLD is a free knowledge base for Ghana, Africa and the world. Anyone can read. Anyone with an account ca</description>
-  </item>
-  <item>
-    <title>Emmanuel Deliver Amable</title>
-    <link>https://aedtpworld.com/wikiworld/Emmanuel_Deliver_Amable</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Emmanuel_Deliver_Amable</guid>
-    <pubDate>Sun, 13 Dec 2026 09:32:28 -0500</pubDate>
-    <description>Emmanuel Deliver Amable (born 14 April 2008 in Anloga, Volta Region, Ghana) is a Ghanaian developer and musical artist. Emmanuel Deliver Amable is the founder of AEDTP WORLD and records music professi</description>
-  </item>
-  <item>
-    <title>AEDTP WORLD</title>
-    <link>https://aedtpworld.com/wikiworld/AEDTP_WORLD</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/AEDTP_WORLD</guid>
-    <pubDate>Sun, 13 Dec 2026 09:29:26 -0500</pubDate>
-    <description>AEDTP WORLD is a technology company and conglomerate, also recognized under its condensed name form, its free license identity, its universe identity, and its discover and connect motto. History AEDTP</description>
-  </item>
-  <item>
-    <title>Music/Buddy DML</title>
-    <link>https://aedtpworld.com/wikiworld/Music/Buddy_DML</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Music/Buddy_DML</guid>
-    <pubDate>Sat, 12 Dec 2026 21:57:49 -0500</pubDate>
-    <description>Singles Me Again Trenchkid Love Yansh Na Yansh Unlock Me Vision Poinsettia Thinking Mapopo WEWE I Want You What A World What A Journey No No Moves Sad Me What To Do Blue Melody Trenchkid Forever Befor</description>
-  </item>
-  <item>
-    <title>CaylaAIBrainx</title>
-    <link>https://aedtpworld.com/wikiworld/CaylaAIBrainx</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/CaylaAIBrainx</guid>
-    <pubDate>Fri, 11 Dec 2026 07:39:13 -0500</pubDate>
-    <description>CaylaAIBrainx is an artificial intelligence memory for Cayla AI, developed by AEDTP WORLD and powered by AWFL. It stores words, their meanings and examples as plain JSON files. It does not use a datab</description>
-  </item>
-  <item>
-    <title>CaylaAIBrainx Memory API</title>
-    <link>https://aedtpworld.com/wikiworld/CaylaAIBrainx_Memory_API</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/CaylaAIBrainx_Memory_API</guid>
-    <pubDate>Thu, 10 Dec 2026 21:54:39 -0500</pubDate>
-    <description>The Memory API is the part of CaylaAIBrainx that answers questions. Cayla AI opens it the way a person would, with a plain question, and the answer goes straight back to the user. It reads the data fo</description>
-  </item>
-  <item>
-    <title>Cayla AI</title>
-    <link>https://aedtpworld.com/wikiworld/Cayla_AI</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Cayla_AI</guid>
-    <pubDate>Tue, 08 Dec 2026 20:01:14 -0500</pubDate>
-    <description>Cayla AI is a chat assistant made by AEDTP WORLD. It is described as an educational AI for learners, professionals and creators, with personalized learning, research help and 24/7 support.Cayla AI sit</description>
-  </item>
-  <item>
-    <title>Buddy DML</title>
-    <link>https://aedtpworld.com/wikiworld/Buddy_DML</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Buddy_DML</guid>
-    <pubDate>Tue, 08 Dec 2026 15:12:44 -0500</pubDate>
-    <description>Buddy DML (born Emmanuel Deliver Amable on April 14, 2008), also known professionally as The Trenchkid TM , is a Ghanaian musical artist, singer, rapper, songwriter, and record producer. He is the fou</description>
-  </item>
-  <item>
-    <title>AEDTP WORLD/AI</title>
-    <link>https://aedtpworld.com/wikiworld/AEDTP_WORLD/AI</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/AEDTP_WORLD/AI</guid>
-    <pubDate>Mon, 07 Dec 2026 01:15:19 -0500</pubDate>
-    <description>AI AI is AI Networks AEDTP WORLD — a curated directory of the world s leading AI platforms, tools, and networks by AEDTP WORLD . Overview AI provides quick access to ChatGPT, Claude, Gemini, Cayla AI,</description>
-  </item>
-  <item>
-    <title>AEDTP WORLD Music</title>
-    <link>https://aedtpworld.com/wikiworld/AEDTP_WORLD_Music</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/AEDTP_WORLD_Music</guid>
-    <pubDate>Sun, 06 Dec 2026 22:22:05 -0500</pubDate>
-    <description>AEDTP WORLD Music is the music division and record label of AEDTP WORLD , a Ghanaian technology company and conglomerate.Official site, https://aedtpworld.com AEDTP WORLD . It operates as part of AEDT</description>
-  </item>
-  <item>
-    <title>AWFL</title>
-    <link>https://aedtpworld.com/wikiworld/AWFL</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/AWFL</guid>
-    <pubDate>Sat, 05 Dec 2026 12:26:46 -0500</pubDate>
-    <description>AWFL (full name AEDTP WORLD FREE LICENSE ) is a global search engine. Search everything across the web, images, audio, videos, news and knowledge. AWFL means AEDTP WORLD FREE LICENSE. https://en.every</description>
-  </item>
-  <item>
-    <title>Videos/Jigyasa Singh</title>
-    <link>https://aedtpworld.com/wikiworld/Videos/Jigyasa_Singh</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Videos/Jigyasa_Singh</guid>
-    <pubDate>Thu, 03 Dec 2026 11:05:06 -0500</pubDate>
-    <description>This page lists notable Videos works of Jigyasa Singh . Per rule, Videos visual-first. Television (Notable) 2015-2017 - Thapki Pyar Ki as Vaani Chaturvedi Thapki (Lead, breakthrough) 2018 - Dev 2 as D</description>
-  </item>
-  <item>
-    <title>Lion</title>
-    <link>https://aedtpworld.com/wikiworld/Lion</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Lion</guid>
-    <pubDate>Thu, 03 Dec 2026 10:58:41 -0500</pubDate>
-    <description>Lion is a wild animal known as the king of the jungle. Overview Lion is a large wild animal built for hunting and living in groups and available in Africa and Asia in savannas and forests. Features Is</description>
-  </item>
-  <item>
-    <title>MUSINLAB</title>
-    <link>https://aedtpworld.com/wikiworld/MUSINLAB</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/MUSINLAB</guid>
-    <pubDate>Tue, 01 Dec 2026 20:39:13 -0500</pubDate>
-    <description>MUSINLAB is an open source audio editor for creators and artists to produce and improve their audio and sounds. It is an open source project from AEDTP WORLD, and its tagline is Cut. Bridge. Build. MU</description>
-  </item>
-  <item>
-    <title>Google Flow Music</title>
-    <link>https://aedtpworld.com/wikiworld/Google_Flow_Music</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Google_Flow_Music</guid>
-    <pubDate>Sat, 28 Nov 2026 20:40:25 -0500</pubDate>
-    <description>Google Flow Music (formerly known as ProducerAI / Riffusion) is a Google Labs generative AI music studio for creating, remixing, and sharing original songs, lyrics, and music videos. Powered by Google</description>
-  </item>
-  <item>
-    <title>Open Beat</title>
-    <link>https://aedtpworld.com/wikiworld/Open_Beat</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Open_Beat</guid>
-    <pubDate>Sat, 28 Nov 2026 05:34:34 -0500</pubDate>
-    <description>Open Beat Buddy DML - Open Beat Documentation is the official documentation for The Trenckid TM sound, created by Buddy DML . What Is Open Beat? Open Beat is a beat that leaves space for vocals. It do</description>
-  </item>
-  <item>
-    <title>AWFLSKY</title>
-    <link>https://aedtpworld.com/wikiworld/AWFLSKY</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/AWFLSKY</guid>
-    <pubDate>Wed, 25 Nov 2026 22:09:32 -0500</pubDate>
-    <description>AWFLSKY is a sky full of portals: kids movies, learning, developing, news, lyrics, music, Claude and more. Each button shows the logo and the name, and one tap takes you straight to the real source in</description>
-  </item>
-  <item>
-    <title>How To Use AWFLWIKITEXT</title>
-    <link>https://aedtpworld.com/wikiworld/How_To_Use_AWFLWIKITEXT</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/How_To_Use_AWFLWIKITEXT</guid>
-    <pubDate>Wed, 25 Nov 2026 10:15:37 -0500</pubDate>
-    <description>AWFLWIKITEXT is the markup language every AWFLWIKIWORLD page is written in. This page teaches you how to use it. Each entry shows the raw syntax first, in a code box, followed by what it looks like on</description>
-  </item>
-  <item>
-    <title>AWFLWIKIWORLD/AWFLWIKITEXT</title>
-    <link>https://aedtpworld.com/wikiworld/AWFLWIKIWORLD/AWFLWIKITEXT</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/AWFLWIKIWORLD/AWFLWIKITEXT</guid>
-    <pubDate>Wed, 25 Nov 2026 01:25:29 -0500</pubDate>
-    <description>AWFLWIKITEXT is the markup language every AWFLWIKIWORLD page is written in. This page lists every format the parser understands. Each entry shows the raw syntax first, in a code box, followed by what </description>
-  </item>
-  <item>
-    <title>AMAIL</title>
-    <link>https://aedtpworld.com/wikiworld/AMAIL</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/AMAIL</guid>
-    <pubDate>Wed, 25 Nov 2026 01:05:55 -0500</pubDate>
-    <description>AMAIL is an “All Mail” platform by AEDTP WORLD. It was created in November 2026 under AWFL AMAIL DATABASE. AMAIL has been upgraded to have many different platforms apart from Mailing Services . Featur</description>
-  </item>
-  <item>
-    <title>Web search engine</title>
-    <link>https://aedtpworld.com/wikiworld/Web_search_engine</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Web_search_engine</guid>
-    <pubDate>Tue, 24 Nov 2026 11:37:30 -0500</pubDate>
-    <description>A web search engine (or simply search engine ) is a software system that searches the World Wide Web for content matching a user s query and returns a ranked list of web pages, images, videos, news or</description>
-  </item>
-  <item>
-    <title>PHP</title>
-    <link>https://aedtpworld.com/wikiworld/PHP</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/PHP</guid>
-    <pubDate>Tue, 24 Nov 2026 11:34:03 -0500</pubDate>
-    <description>PHP (recursive acronym for PHP: Hypertext Preprocessor ) is a general-purpose, server-side scripting language designed mainly for building dynamic web pages. https://www.php.net/manual/en/intro-whatis</description>
-  </item>
-  <item>
-    <title>Images/image.jpg</title>
-    <link>https://aedtpworld.com/wikiworld/Images/image.jpg</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Images/image.jpg</guid>
-    <pubDate>Tue, 24 Nov 2026 10:27:35 -0500</pubDate>
-    <description>Category:AWFLWIKIWORLD</description>
-  </item>
-  <item>
-    <title>SpotifyWorld</title>
-    <link>https://aedtpworld.com/wikiworld/SpotifyWorld</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/SpotifyWorld</guid>
-    <pubDate>Tue, 24 Nov 2026 10:22:18 -0500</pubDate>
-    <description>SpotifyWorld SpotifyWorld by AEDTP WORLD — Search songs and artists for free. Powered by MusicBrainz. No account needed. Purpose Music discovery via MusicBrainz, open free search, no login, links to L</description>
-  </item>
-  <item>
-    <title>MetaBrainz Foundation</title>
-    <link>https://aedtpworld.com/wikiworld/MetaBrainz_Foundation</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/MetaBrainz_Foundation</guid>
-    <pubDate>Tue, 24 Nov 2026 10:22:17 -0500</pubDate>
-    <description>MetaBrainz Foundation is a non-profit organization that operates MusicBrainz. History MetaBrainz Foundation was founded in 2004 to operate the MusicBrainz project. Purpose The foundation maintains Mus</description>
-  </item>
-  <item>
-    <title>Jigyasa Singh</title>
-    <link>https://aedtpworld.com/wikiworld/Jigyasa_Singh</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Jigyasa_Singh</guid>
-    <pubDate>Tue, 24 Nov 2026 10:22:39 -0500</pubDate>
-    <description>Jigyasa Singh (born 25 June 1994) is an Indian television actress best known for her portrayal of Thapki in Colors TV s Thapki Pyar Ki and Heer Singh in Shakti – Astitva Ke Ehsaas Ki . Early life and </description>
-  </item>
-  <item>
-    <title>Computer</title>
-    <link>https://aedtpworld.com/wikiworld/Computer</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Computer</guid>
-    <pubDate>Tue, 24 Nov 2026 10:22:17 -0500</pubDate>
-    <description>Computer A computer is an electronic device that takes information, processes it, and gives back a result. Computers are used for work, school, games, music, videos, and talking to people around the w</description>
-  </item>
-  <item>
-    <title>AWFLWIKIWORLD/AWFLWIKIWORLD Download And Installation</title>
-    <link>https://aedtpworld.com/wikiworld/AWFLWIKIWORLD/AWFLWIKIWORLD_Download_And_Installation</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/AWFLWIKIWORLD/AWFLWIKIWORLD_Download_And_Installation</guid>
-    <pubDate>Tue, 24 Nov 2026 10:22:17 -0500</pubDate>
-    <description>AWFLWIKIWORLD AWFLWIKIWORLD is a lightweight, database-free, MediaWiki-style wiki engine built in plain PHP. It stores every page as a plain text file, every user as a JSON record, and every visual st</description>
-  </item>
-  <item>
-    <title>AWFLWIKIWORLD/AWFLWIKIWORLD</title>
-    <link>https://aedtpworld.com/wikiworld/AWFLWIKIWORLD/AWFLWIKIWORLD</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/AWFLWIKIWORLD/AWFLWIKIWORLD</guid>
-    <pubDate>Tue, 24 Nov 2026 10:22:17 -0500</pubDate>
-    <description>AWFLWIKIWORLD is a self-contained, MediaWiki-style wiki engine built in plain PHP. It stores every page as a plain text file, every user as a JSON record, and every visual style as a CSS file — no dat</description>
-  </item>
-  <item>
-    <title>AWFLWIKIDATAWORLD</title>
-    <link>https://aedtpworld.com/wikiworld/AWFLWIKIDATAWORLD</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/AWFLWIKIDATAWORLD</guid>
-    <pubDate>Tue, 24 Nov 2026 10:22:17 -0500</pubDate>
-    <description>AWFLWIKIDATAWORLD AWFLWIKIDATAWORLD is the full documentation of AWFLWIKIWORLD WIKIDATA v25.4 , a free, open, flat-file &quot;wikidata&quot; (structured knowledge base) published by AEDTP WORLD under the AEDTP </description>
-  </item>
-  <item>
-    <title>Harvard University</title>
-    <link>https://aedtpworld.com/wikiworld/Harvard_University</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Harvard_University</guid>
-    <pubDate>Tue, 24 Nov 2026 01:05:35 +0000</pubDate>
-    <description>Harvard University is a private university in Cambridge, Massachusetts. Founded in 1636, it is the oldest university in the United States. It is named after John Harvard, who gave his library and mone</description>
-  </item>
-  <item>
-    <title>Antarctica</title>
-    <link>https://aedtpworld.com/wikiworld/Antarctica</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Antarctica</guid>
-    <pubDate>Tue, 24 Nov 2026 01:05:35 +0000</pubDate>
-    <description>Antarctica is the southernmost continent. It lies around the South Pole and is almost completely covered by a thick sheet of ice. It is the coldest, windiest and driest continent. The lowest temperatu</description>
-  </item>
-  <item>
-    <title>United Arab Emirates</title>
-    <link>https://aedtpworld.com/wikiworld/United_Arab_Emirates</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/United_Arab_Emirates</guid>
-    <pubDate>Tue, 24 Nov 2026 01:05:35 +0000</pubDate>
-    <description>United Arab Emirates (UAE) is a country in the Middle East on the Arabian Peninsula. It is a federation of seven emirates: Abu Dhabi, Dubai, Sharjah, Ajman, Umm Al Quwain, Ras Al Khaimah and Fujairah.</description>
-  </item>
-  <item>
-    <title>Falcon 9</title>
-    <link>https://aedtpworld.com/wikiworld/Falcon_9</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Falcon_9</guid>
-    <pubDate>Tue, 24 Nov 2026 01:05:35 +0000</pubDate>
-    <description>Falcon 9 is a two-stage rocket built by SpaceX, the space company founded by Elon Musk in 2002. It carries satellites and people into orbit. Its first stage can fly back and land so it can be used aga</description>
-  </item>
-  <item>
-    <title>iPhone</title>
-    <link>https://aedtpworld.com/wikiworld/iPhone</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/iPhone</guid>
-    <pubDate>Tue, 24 Nov 2026 01:05:35 +0000</pubDate>
-    <description>iPhone is a line of smartphones made by Apple Inc. Steve Jobs announced the first iPhone on 9 January 2007, and it went on sale on 29 June 2007. It combined a phone, a music player and an internet dev</description>
-  </item>
-  <item>
-    <title>Deer</title>
-    <link>https://aedtpworld.com/wikiworld/Deer</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Deer</guid>
-    <pubDate>Tue, 24 Nov 2026 01:05:35 +0000</pubDate>
-    <description>Deer is a graceful plant-eating animal with long legs. Deer belong to the family Cervidae. Male deer usually grow antlers made of bone, which they shed and regrow every year. Reindeer, also called car</description>
-  </item>
-  <item>
-    <title>Rabbit</title>
-    <link>https://aedtpworld.com/wikiworld/Rabbit</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Rabbit</guid>
-    <pubDate>Tue, 24 Nov 2026 01:05:35 +0000</pubDate>
-    <description>Rabbit is a small mammal with long ears, strong back legs and a short fluffy tail. Rabbits belong to the family Leporidae, together with hares. Rabbits eat grass, hay, leaves and vegetables. Their fro</description>
-  </item>
-  <item>
-    <title>Apple Inc</title>
-    <link>https://aedtpworld.com/wikiworld/Apple_Inc</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Apple_Inc</guid>
-    <pubDate>Tue, 24 Nov 2026 01:05:35 +0000</pubDate>
-    <description>Apple Inc is an American technology company that designs phones, computers, tablets and software. It was founded on 1 April 1976 by Steve Jobs, Steve Wozniak and Ronald Wayne. Products iPhone - smartp</description>
-  </item>
-  <item>
-    <title>Amazon Prime</title>
-    <link>https://aedtpworld.com/wikiworld/Amazon_Prime</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Amazon_Prime</guid>
-    <pubDate>Tue, 24 Nov 2026 01:05:35 +0000</pubDate>
-    <description>Amazon Prime is a paid membership service from Amazon. It began in the United States in 2005 with fast, free delivery for a yearly fee. Over time more benefits were added, such as Prime Video for film</description>
-  </item>
-  <item>
-    <title>Louvre Abu Dhabi</title>
-    <link>https://aedtpworld.com/wikiworld/Louvre_Abu_Dhabi</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Louvre_Abu_Dhabi</guid>
-    <pubDate>Tue, 24 Nov 2026 01:05:35 +0000</pubDate>
-    <description>Louvre Abu Dhabi is an art museum on Saadiyat Island in Abu Dhabi, in the United Arab Emirates. It opened on 11 November 2017 after an agreement between the UAE and France. The building was designed b</description>
-  </item>
-  <item>
-    <title>DuckDuckGo</title>
-    <link>https://aedtpworld.com/wikiworld/DuckDuckGo</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/DuckDuckGo</guid>
-    <pubDate>Tue, 24 Nov 2026 01:05:35 +0000</pubDate>
-    <description>DuckDuckGo is a search engine that focuses on privacy. It was founded in 2008 by Gabriel Weinberg and is based in Pennsylvania, USA. It says it does not track what people search for or build a profile</description>
-  </item>
-  <item>
-    <title>Amazon Web Services</title>
-    <link>https://aedtpworld.com/wikiworld/Amazon_Web_Services</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Amazon_Web_Services</guid>
-    <pubDate>Tue, 24 Nov 2026 01:05:35 +0000</pubDate>
-    <description>Amazon Web Services (AWS) is the cloud computing business of Amazon. It lets companies, schools and governments rent computing power, storage and software over the internet instead of buying their own</description>
-  </item>
-  <item>
-    <title>Moon</title>
-    <link>https://aedtpworld.com/wikiworld/Moon</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Moon</guid>
-    <pubDate>Tue, 24 Nov 2026 01:05:35 +0000</pubDate>
-    <description>Moon is Earth s only natural satellite. It travels around the Earth and shines because it reflects light from the Sun. The Moon takes about 27 days to go once around the Earth. The shape we see change</description>
-  </item>
-  <item>
-    <title>Stanford University</title>
-    <link>https://aedtpworld.com/wikiworld/Stanford_University</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Stanford_University</guid>
-    <pubDate>Tue, 24 Nov 2026 01:05:35 +0000</pubDate>
-    <description>Stanford University is a private research university in California, close to Silicon Valley. It was founded in 1885 by Leland Stanford and his wife Jane Stanford in memory of their son, and it opened </description>
-  </item>
-  <item>
-    <title>Lizard</title>
-    <link>https://aedtpworld.com/wikiworld/Lizard</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Lizard</guid>
-    <pubDate>Tue, 24 Nov 2026 01:05:35 +0000</pubDate>
-    <description>Lizard is a reptile with a long body, a tail, scaly skin and, in most kinds, four legs. Lizards belong to the group called Squamata, together with snakes. There are thousands of kinds. Geckos can clim</description>
-  </item>
-  <item>
-    <title>Cat</title>
-    <link>https://aedtpworld.com/wikiworld/Cat</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Cat</guid>
-    <pubDate>Tue, 24 Nov 2026 01:05:35 +0000</pubDate>
-    <description>Cat is a domestic animal kept by Human. Overview Cat is a small domestic animal built for companionship and hunting mice and available worldwide in homes and farms. Features Is independent and playful</description>
-  </item>
-  <item>
-    <title>Dog</title>
-    <link>https://aedtpworld.com/wikiworld/Dog</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Dog</guid>
-    <pubDate>Tue, 24 Nov 2026 01:05:35 +0000</pubDate>
-    <description>Dog is a domestic animal kept by Human. Overview Dog is a loyal domestic animal built for companionship, protection and work and available worldwide in homes and farms. Features Is loyal and friendly </description>
-  </item>
-  <item>
-    <title>Google Search</title>
-    <link>https://aedtpworld.com/wikiworld/Google_Search</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Google_Search</guid>
-    <pubDate>Tue, 24 Nov 2026 01:05:35 +0000</pubDate>
-    <description>Google Search is the web search engine from Google. People type a word or question and get a list of web pages, images, videos and other answers. It started from research by Larry Page and Sergey Brin</description>
-  </item>
-  <item>
-    <title>iPad</title>
-    <link>https://aedtpworld.com/wikiworld/iPad</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/iPad</guid>
-    <pubDate>Tue, 24 Nov 2026 01:05:35 +0000</pubDate>
-    <description>iPad is a line of tablet computers made by Apple Inc. Steve Jobs introduced the first iPad on 27 January 2010, and it went on sale in April 2010. An iPad has a large touch screen and is used for readi</description>
-  </item>
-  <item>
-    <title>Bear</title>
-    <link>https://aedtpworld.com/wikiworld/Bear</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Bear</guid>
-    <pubDate>Tue, 24 Nov 2026 01:05:35 +0000</pubDate>
-    <description>Bear is a large, strong mammal with thick fur, a short tail and powerful claws. Bears belong to the family Ursidae, which has eight species. The eight kinds of bear are the polar bear, brown bear, Ame</description>
-  </item>
-  <item>
-    <title>Fox</title>
-    <link>https://aedtpworld.com/wikiworld/Fox</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Fox</guid>
-    <pubDate>Tue, 24 Nov 2026 01:05:35 +0000</pubDate>
-    <description>Fox is a small to medium wild animal of the dog family with a pointed face, upright ears and a bushy tail. The red fox is the most widespread kind and lives across much of the Northern Hemisphere. Oth</description>
-  </item>
-  <item>
-    <title>Crocodile</title>
-    <link>https://aedtpworld.com/wikiworld/Crocodile</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Crocodile</guid>
-    <pubDate>Tue, 24 Nov 2026 01:05:35 +0000</pubDate>
-    <description>Crocodile is a large reptile with a long body, a strong tail, a powerful jaw and tough scaly skin. Crocodiles belong to the family Crocodylidae. They spend much of their time in or near water, with th</description>
-  </item>
-  <item>
-    <title>Wolf</title>
-    <link>https://aedtpworld.com/wikiworld/Wolf</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Wolf</guid>
-    <pubDate>Tue, 24 Nov 2026 01:05:35 +0000</pubDate>
-    <description>Wolf is the largest wild member of the dog family. Its scientific name is Canis lupus. Wolves live and hunt in groups called packs. A pack is usually a family led by a breeding pair. They hunt deer an</description>
-  </item>
-  <item>
-    <title>Pig</title>
-    <link>https://aedtpworld.com/wikiworld/Pig</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Pig</guid>
-    <pubDate>Tue, 24 Nov 2026 01:05:35 +0000</pubDate>
-    <description>Pig is a farm animal with a round body, short legs and a flat nose called a snout. The domestic pig comes from the wild boar. Pigs eat plants, roots and small animals, and farm pigs are usually fed gr</description>
-  </item>
-  <item>
-    <title>Gates Foundation</title>
-    <link>https://aedtpworld.com/wikiworld/Gates_Foundation</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Gates_Foundation</guid>
-    <pubDate>Tue, 24 Nov 2026 01:05:35 +0000</pubDate>
-    <description>Gates Foundation is a large charity, formerly called the Bill &amp; Melinda Gates Foundation. Bill Gates and Melinda French Gates began it in 2000, and it is based in Seattle. It works on global health, f</description>
-  </item>
-  <item>
-    <title>Berkshire Hathaway</title>
-    <link>https://aedtpworld.com/wikiworld/Berkshire_Hathaway</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Berkshire_Hathaway</guid>
-    <pubDate>Tue, 24 Nov 2026 01:05:35 +0000</pubDate>
-    <description>Berkshire Hathaway is an American holding company based in Omaha, Nebraska. It began as a textile maker, and Warren Buffett took control of it in 1965 and turned it into a company that owns and invest</description>
-  </item>
-  <item>
-    <title>Spotify</title>
-    <link>https://aedtpworld.com/wikiworld/Spotify</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Spotify</guid>
-    <pubDate>Mon, 23 Nov 2026 19:10:32 +0000</pubDate>
-    <description>Spotify is a Swedish audio streaming and media service. History Spotify was founded in 2006 by Daniel Ek and Martin Lorentzon. It launched in 2008. Features Music streaming Podcasts Playlists Artist p</description>
-  </item>
-  <item>
-    <title>MusicBrainz</title>
-    <link>https://aedtpworld.com/wikiworld/MusicBrainz</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/MusicBrainz</guid>
-    <pubDate>Mon, 23 Nov 2026 19:10:32 +0000</pubDate>
-    <description>MusicBrainz is an open music encyclopedia that collects information about artists, releases and recordings. Notability MusicBrainz is notable because it is used by Spotify, BBC, Google , SpotifyWorld </description>
-  </item>
-  <item>
-    <title>Penguins</title>
-    <link>https://aedtpworld.com/wikiworld/Penguins</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Penguins</guid>
-    <pubDate>Mon, 23 Nov 2026 19:10:32 +0000</pubDate>
-    <description>Penguins are birds that cannot fly, but are very good swimmers. Most penguins live in cold places like Antarctica, but some live in warmer places like South Africa and South America. Food Penguins eat</description>
-  </item>
-  <item>
-    <title>Windows</title>
-    <link>https://aedtpworld.com/wikiworld/Windows</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Windows</guid>
-    <pubDate>Mon, 23 Nov 2026 19:10:32 +0000</pubDate>
-    <description>Windows is an operating system developed by Microsoft. Overview Windows is a computer operating system built for PCs, laptops and tablets and available on desktops and devices worldwide. Features Runs</description>
-  </item>
-  <item>
-    <title>Music/Sarkodie</title>
-    <link>https://aedtpworld.com/wikiworld/Music/Sarkodie</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Music/Sarkodie</guid>
-    <pubDate>Mon, 23 Nov 2026 19:10:32 +0000</pubDate>
-    <description>Studio Albums Makye (2009) Rapperholic (2012) Sarkology (2014) – 30 tracks, includes Adonai ft Castro Highest (2017) Black Love (2019) – 15 tracks No Pressure (2021) Jamz (2022) Live Albums Mary (2015</description>
-  </item>
-  <item>
-    <title>Music/Stonebwoy</title>
-    <link>https://aedtpworld.com/wikiworld/Music/Stonebwoy</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Music/Stonebwoy</guid>
-    <pubDate>Mon, 23 Nov 2026 19:10:32 +0000</pubDate>
-    <description>Studio Albums Grade 1 (2012) Necessary Evil (2014) Epistles of Mama (2017) – 24 tracks, tribute to mother, ranked among top reggae albums globally Anloga Junction (2020) – 15 tracks, features Alicia K</description>
-  </item>
-  <item>
-    <title>Music/Shatta Wale</title>
-    <link>https://aedtpworld.com/wikiworld/Music/Shatta_Wale</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Music/Shatta_Wale</guid>
-    <pubDate>Mon, 23 Nov 2026 19:10:32 +0000</pubDate>
-    <description>Studio Albums Green Times Mixtape (2014) Answers (The Hybrid) (2014) After the Storm (2016) Reign (2018) Wonder Boy (2019) Manacles of a Shatta (2020) Maali (2023) Konekt (2024) Shatta and Fans Album </description>
-  </item>
-  <item>
-    <title>Warren Buffett</title>
-    <link>https://aedtpworld.com/wikiworld/Warren_Buffett</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Warren_Buffett</guid>
-    <pubDate>Mon, 23 Nov 2026 19:10:32 +0000</pubDate>
-    <description>Who is Warren Buffett Warren Edward Buffett is an American investor, business founder and philanthropist. He is the chairman and CEO of Berkshire Hathaway and one of the most successful investors in h</description>
-  </item>
-  <item>
-    <title>YouTube</title>
-    <link>https://aedtpworld.com/wikiworld/YouTube</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/YouTube</guid>
-    <pubDate>Mon, 23 Nov 2026 19:10:32 +0000</pubDate>
-    <description>YouTube is an American video sharing platform that allows users to upload, watch and share videos. It is the second most visited website in the world. YouTube Shorts YouTube Shorts is the short form v</description>
-  </item>
-  <item>
-    <title>Vevo</title>
-    <link>https://aedtpworld.com/wikiworld/Vevo</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Vevo</guid>
-    <pubDate>Mon, 23 Nov 2026 19:10:32 +0000</pubDate>
-    <description>Vevo is a music video hosting service founded as a joint venture by Universal Music Group and Sony Music Entertainment. It was launched on December 8, 2009 and syndicates music videos on YouTube. Vevo</description>
-  </item>
-  <item>
-    <title>Wikidata</title>
-    <link>https://aedtpworld.com/wikiworld/Wikidata</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Wikidata</guid>
-    <pubDate>Mon, 23 Nov 2026 19:10:32 +0000</pubDate>
-    <description>Wikidata Wikidata is a knowledge base. Statements Wikidata instance of Knowledge base Wikidata operator Wikimedia Foundation Wikidata stores Q-items Wikidata uses P-properties Category:Technology</description>
-  </item>
-  <item>
-    <title>Wikipedia</title>
-    <link>https://aedtpworld.com/wikiworld/Wikipedia</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Wikipedia</guid>
-    <pubDate>Mon, 23 Nov 2026 19:10:32 +0000</pubDate>
-    <description>Wikipedia Wikipedia is an encyclopedia. Wikidata Statements Wikipedia instance of Encyclopedia Wikipedia instance of Wiki Wikipedia operated by Wikimedia Foundation Wikipedia uses Wikidata for structu</description>
-  </item>
-  <item>
-    <title>Steve Jobs</title>
-    <link>https://aedtpworld.com/wikiworld/Steve_Jobs</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Steve_Jobs</guid>
-    <pubDate>Mon, 23 Nov 2026 19:10:32 +0000</pubDate>
-    <description>Who is Steve Jobs Steven Paul Jobs was an American business founder, inventor and industrial designer. He was the co-founder, chairman and CEO of Apple Inc and a major figure in the technology industr</description>
-  </item>
-  <item>
-    <title>Videos/IShowSpeed</title>
-    <link>https://aedtpworld.com/wikiworld/Videos/IShowSpeed</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Videos/IShowSpeed</guid>
-    <pubDate>Mon, 23 Nov 2026 19:10:32 +0000</pubDate>
-    <description>Introduction Videos of IShowSpeed is the full videography of IShowSpeed (Darren Jason Watkins Jr.). It includes music videos, WWE appearances, films, TV, and his record-breaking IRL tour livestreams. </description>
-  </item>
-  <item>
-    <title>PROJECT BOOT</title>
-    <link>https://aedtpworld.com/wikiworld/PROJECT_BOOT</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/PROJECT_BOOT</guid>
-    <pubDate>Mon, 23 Nov 2026 19:10:32 +0000</pubDate>
-    <description>PROJECT BOOT PROJECT BOOT (stylized PROJECT BOOT DEV ) is an advanced web-based Integrated Development Environment (IDE) , Integrated Development and Learning Environment (IDLE) , Artificial Intellige</description>
-  </item>
-  <item>
-    <title>Sarkodie</title>
-    <link>https://aedtpworld.com/wikiworld/Sarkodie</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Sarkodie</guid>
-    <pubDate>Mon, 23 Nov 2026 19:10:32 +0000</pubDate>
-    <description>Michael Owusu Addo (born 10 July 1985), known professionally as Sarkodie , is a Ghanaian rapper, songwriter and entrepreneur from Tema. Early life Fourth of five children, raised in Koforidua and Tema</description>
-  </item>
-  <item>
-    <title>Solar System</title>
-    <link>https://aedtpworld.com/wikiworld/Solar_System</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Solar_System</guid>
-    <pubDate>Mon, 23 Nov 2026 19:10:32 +0000</pubDate>
-    <description>Solar System is the Sun and everything that moves around it, including planets, moons, asteroids, and comets. The Sun is the star at the center. Everything else orbits around it because of gravity. Pl</description>
-  </item>
-  <item>
-    <title>Universal Music Group</title>
-    <link>https://aedtpworld.com/wikiworld/Universal_Music_Group</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Universal_Music_Group</guid>
-    <pubDate>Mon, 23 Nov 2026 19:10:32 +0000</pubDate>
-    <description>Universal Music Group is a global music corporation and one of the three major record labels. It was founded in September 1995 and owns major labels and music publishing. Universal Music Publishing Gr</description>
-  </item>
-  <item>
-    <title>Sergey Brin</title>
-    <link>https://aedtpworld.com/wikiworld/Sergey_Brin</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Sergey_Brin</guid>
-    <pubDate>Mon, 23 Nov 2026 19:10:32 +0000</pubDate>
-    <description>Who is Sergey Brin Sergey Mikhaylovich Brin is an American business founder and computer scientist. He is the co-founder of Google and co-founder of Alphabet Inc with Larry Page. He co-developed the P</description>
-  </item>
-  <item>
-    <title>Snake</title>
-    <link>https://aedtpworld.com/wikiworld/Snake</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Snake</guid>
-    <pubDate>Mon, 23 Nov 2026 19:10:32 +0000</pubDate>
-    <description>Snake is a long animal with no legs that crawls on the ground. Overview Snake is a reptile built for crawling and hunting and available worldwide in forests, deserts and grasslands. Features Has no le</description>
-  </item>
-  <item>
-    <title>WhatsApp</title>
-    <link>https://aedtpworld.com/wikiworld/WhatsApp</link>
-    <guid isPermaLink="true">https://aedtpworld.com/wikiworld/WhatsApp</guid>
-    <pubDate>Mon, 23 Nov 2026 19:10:32 +0000</pubDate>
-    <description>WhatsApp is a messaging app developed by Meta Platforms. Overview WhatsApp is a free messaging and calling app available on WhatsApp, Web and Desktop and inside Meta apps. Features Sends text messages</description>
-  </item>
-</channel>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>AWFLWIKIWORLD</title>
+    <link>https://aedtpworld.com/wikiworld/</link>
+    <description>A free, open World's Knowledge Encyclopedia - AEDTP WORLD</description>
+    <language>en</language>
+    <lastBuildDate>Mon, 14 Dec 2026 21:32:58 -0500</lastBuildDate>
+    <atom:link href="https://aedtpworld.com/wikiworld/feed.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+    <item>
+      <title>Claude AI</title>
+      <link>https://aedtpworld.com/wikiworld/Claude_AI</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Claude_AI</guid>
+      <pubDate>Sun, 13 Dec 2026 15:45:54 -0500</pubDate>
+      <description>Claude AI is an Artificial Intelligence chatbot built by Anthropic. It is known for reasoning, coding, and long conversations. Claude AI is a large language model made to be helpful, harmless, and honest. It can answer questions, write code, and explain things. Claude AI was created by Anthropic, a company founded by ex-OpenAI workers.</description>
+      <enclosure url="https://upload.wikimedia.org/wikipedia/commons/8/8a/Claude_AI_logo.svg" type="image/svg+xml" length="0" />
+      <media:content url="https://upload.wikimedia.org/wikipedia/commons/8/8a/Claude_AI_logo.svg" medium="image" type="image/svg+xml" />
+      <media:thumbnail url="https://upload.wikimedia.org/wikipedia/commons/8/8a/Claude_AI_logo.svg" width="800" height="450" />
+    </item>
+    <item>
+      <title>OpenAI</title>
+      <link>https://aedtpworld.com/wikiworld/OpenAI</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/OpenAI</guid>
+      <pubDate>Sun, 13 Dec 2026 15:42:42 -0500</pubDate>
+      <description>OpenAI is an artificial intelligence company founded in 2015. OpenAI is an AI company built for creating safe and useful AI and available on Web, Android and iOS with ChatGPT and other tools. Launched December 2015, launched ChatGPT in November 2022, became a major AI company with GPT-4 and GPT-5.</description>
+      <enclosure url="https://upload.wikimedia.org/wikipedia/commons/e/ef/ChatGPT-Logo.svg" type="image/svg+xml" length="0" />
+      <media:content url="https://upload.wikimedia.org/wikipedia/commons/e/ef/ChatGPT-Logo.svg" medium="image" type="image/svg+xml" />
+      <media:thumbnail url="https://upload.wikimedia.org/wikipedia/commons/e/ef/ChatGPT-Logo.svg" width="800" height="450" />
+    </item>
+    <item>
+      <title>META AI</title>
+      <link>https://aedtpworld.com/wikiworld/META_AI</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/META_AI</guid>
+      <pubDate>Sun, 13 Dec 2026 15:37:48 -0500</pubDate>
+      <description>META AI is an Artificial Intelligence assistant developed by Meta Platforms. Meta AI is a generative AI assistant built on Meta&apos;s Llama models and available at meta.ai and inside WhatsApp, Instagram, Facebook and Messenger. Launched September 2023, major update with Llama 3 in April 2024.</description>
+      <enclosure url="https://upload.wikimedia.org/wikipedia/commons/2/2f/Meta_AI_Logo_%282026%29.svg" type="image/svg+xml" length="0" />
+      <media:content url="https://upload.wikimedia.org/wikipedia/commons/2/2f/Meta_AI_Logo_%282026%29.svg" medium="image" type="image/svg+xml" />
+      <media:thumbnail url="https://upload.wikimedia.org/wikipedia/commons/2/2f/Meta_AI_Logo_%282026%29.svg" width="800" height="450" />
+    </item>
+    <item>
+      <title>Cayla AI</title>
+      <link>https://aedtpworld.com/wikiworld/Cayla_AI</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Cayla_AI</guid>
+      <pubDate>Sun, 13 Dec 2026 15:25:12 -0500</pubDate>
+      <description>Cayla AI is a chat assistant made by AEDTP WORLD. It is described as an educational AI for learners, professionals and creators, with personalized learning, research help and 24/7 support. Cayla can make mistakes, so answers should be checked. Cayla answers short text messages in a chat page...</description>
+      <enclosure url="https://aedtpworld.com/icons/caylaai.png" type="image/png" length="0" />
+      <media:content url="https://aedtpworld.com/icons/caylaai.png" medium="image" type="image/png" />
+      <media:thumbnail url="https://aedtpworld.com/icons/caylaai.png" width="800" height="450" />
+    </item>
+    <item>
+      <title>AWFL</title>
+      <link>https://aedtpworld.com/wikiworld/AWFL</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/AWFL</guid>
+      <pubDate>Sun, 13 Dec 2026 15:24:15 -0500</pubDate>
+      <description>AWFL (full name AEDTP WORLD FREE LICENSE) is a global search engine. Search everything across the web, images, audio, videos, news and knowledge. AWFL means AEDTP WORLD FREE LICENSE. On Wikidata it is described as a &quot;search engine by AEDTP WORLD&quot; and recorded as item Q142142987...</description>
+      <enclosure url="https://aedtpworld.com/icons/awfl.png" type="image/png" length="0" />
+      <media:content url="https://aedtpworld.com/icons/awfl.png" medium="image" type="image/png" />
+      <media:thumbnail url="https://aedtpworld.com/icons/awfl.png" width="800" height="450" />
+    </item>
+    <item>
+      <title>AEDTP WORLD</title>
+      <link>https://aedtpworld.com/wikiworld/AEDTP_WORLD</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/AEDTP_WORLD</guid>
+      <pubDate>Sun, 13 Dec 2026 15:23:08 -0500</pubDate>
+      <description>AEDTP WORLD is a technology company and conglomerate, also recognized under its condensed name form, its free license identity, its universe identity, and its discover and connect motto. AEDTP WORLD was founded on April 14, 2021 by Emmanuel Deliver Amable and launched globally on April 14, 2024...</description>
+      <enclosure url="https://aedtpworld.com/wikiworld/logo/aedtpworld.svg" type="image/svg+xml" length="0" />
+      <media:content url="https://aedtpworld.com/wikiworld/logo/aedtpworld.svg" medium="image" type="image/svg+xml" />
+      <media:thumbnail url="https://aedtpworld.com/wikiworld/logo/aedtpworld.svg" width="800" height="450" />
+    </item>
+    <item>
+      <title>Emmanuel Deliver Amable</title>
+      <link>https://aedtpworld.com/wikiworld/Emmanuel_Deliver_Amable</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Emmanuel_Deliver_Amable</guid>
+      <pubDate>Sun, 13 Dec 2026 15:20:42 -0500</pubDate>
+      <description>Emmanuel Deliver Amable (born 14 April 2008 in Anloga, Volta Region, Ghana) is a Ghanaian developer and musical artist. Emmanuel Deliver Amable is the founder of AEDTP WORLD and records music professionally as Buddy DML, also known as The Trenchkid TM. Emmanuel Deliver Amable began recording...</description>
+      <enclosure url="https://aedtpworld.com/icons/buddydml2.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://aedtpworld.com/icons/buddydml2.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://aedtpworld.com/icons/buddydml2.jpg" width="800" height="450" />
+    </item>
+    <item>
+      <title>Books/WILL</title>
+      <link>https://aedtpworld.com/wikiworld/Books/WILL</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Books/WILL</guid>
+      <pubDate>Sun, 13 Dec 2026 15:10:11 -0500</pubDate>
+      <description>WILL is a memoir by American actor and musician Will Smith, written with Mark Manson. It was published on 9 November 2021. The book tells the story of Smith&apos;s life from childhood in Philadelphia to fame in Hollywood. It focuses on ambition, family, fear, and the pressure to be perfect...</description>
+      <enclosure url="https://raw.githubusercontent.com/aedtpworldawfl/images/main/WILL.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://raw.githubusercontent.com/aedtpworldawfl/images/main/WILL.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://raw.githubusercontent.com/aedtpworldawfl/images/main/WILL.jpg" width="800" height="450" />
+    </item>
+    <item>
+      <title>Music/Jigyasa Singh</title>
+      <link>https://aedtpworld.com/wikiworld/Music/Jigyasa_Singh</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Music/Jigyasa_Singh</guid>
+      <pubDate>Sun, 13 Dec 2026 14:55:20 -0500</pubDate>
+      <description>This page lists audio-first works featuring Jigyasa Singh.</description>
+      <enclosure url="https://raw.githubusercontent.com/aedtpworldawfl/images/main/Jigyasa_Singh.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://raw.githubusercontent.com/aedtpworldawfl/images/main/Jigyasa_Singh.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://raw.githubusercontent.com/aedtpworldawfl/images/main/Jigyasa_Singh.jpg" width="800" height="450" />
+    </item>
+    <item>
+      <title>Music/Buddy DML</title>
+      <link>https://aedtpworld.com/wikiworld/Music/Buddy_DML</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Music/Buddy_DML</guid>
+      <pubDate>Sun, 13 Dec 2026 14:50:30 -0500</pubDate>
+      <description>Music/Buddy DML Official Encyclopedia is on AWFLWIKIWORLD</description>
+      <enclosure url="https://aedtpworld.com/icons/buddydml2.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://aedtpworld.com/icons/buddydml2.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://aedtpworld.com/icons/buddydml2.jpg" width="800" height="450" />
+    </item>
+    <item>
+      <title>Music/Burna Boy</title>
+      <link>https://aedtpworld.com/wikiworld/Music/Burna_Boy</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Music/Burna_Boy</guid>
+      <pubDate>Sun, 13 Dec 2026 14:47:17 -0500</pubDate>
+      <description>Music/Burna Boy Official Encyclopedia is on AWFLWIKIWORLD</description>
+      <enclosure url="https://upload.wikimedia.org/wikipedia/commons/c/ce/Untold_2024_-Burna_Boy_%2853926047977%29_%28cropped%29.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://upload.wikimedia.org/wikipedia/commons/c/ce/Untold_2024_-Burna_Boy_%2853926047977%29_%28cropped%29.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://upload.wikimedia.org/wikipedia/commons/c/ce/Untold_2024_-Burna_Boy_%2853926047977%29_%28cropped%29.jpg" width="800" height="450" />
+    </item>
+    <item>
+      <title>Main Page</title>
+      <link>https://aedtpworld.com/wikiworld/Main_Page</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Main_Page</guid>
+      <pubDate>Sun, 13 Dec 2026 10:09:43 -0500</pubDate>
+      <description>AWFLWIKIWORLD is the free encyclopedia that anyone can edit. AWFLWIKIWORLD is a free knowledge base for Ghana, Africa and the world. Anyone can read. Anyone with an account can edit. Biographies, music, history, education, technology, culture, Ghana news, African heritage and more...</description>
+      <enclosure url="https://aedtpworld.com/wikiworld/images/default.jpg" type="image/jpeg" length="27599" />
+      <media:content url="https://aedtpworld.com/wikiworld/images/default.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://aedtpworld.com/wikiworld/images/default.jpg" width="800" height="450" />
+    </item>
+    <item>
+      <title>CaylaAIBrainx</title>
+      <link>https://aedtpworld.com/wikiworld/CaylaAIBrainx</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/CaylaAIBrainx</guid>
+      <pubDate>Fri, 11 Dec 2026 07:39:13 -0500</pubDate>
+      <description>CaylaAIBrainx is an artificial intelligence memory for Cayla AI, developed by AEDTP WORLD and powered by AWFL. It stores words, their meanings and examples as plain JSON files. It does not use a database or MySQL, so it runs on simple free hosting such as InfinityFree or ezyro...</description>
+      <enclosure url="https://aedtpworld.com/icons/caylaai.png" type="image/png" length="0" />
+      <media:content url="https://aedtpworld.com/icons/caylaai.png" medium="image" type="image/png" />
+      <media:thumbnail url="https://aedtpworld.com/icons/caylaai.png" width="800" height="450" />
+    </item>
+    <item>
+      <title>CaylaAIBrainx Memory API</title>
+      <link>https://aedtpworld.com/wikiworld/CaylaAIBrainx_Memory_API</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/CaylaAIBrainx_Memory_API</guid>
+      <pubDate>Thu, 10 Dec 2026 21:54:39 -0500</pubDate>
+      <description>The Memory API is the part of CaylaAIBrainx that answers questions. Cayla AI opens it the way a person would, with a plain question, and the answer goes straight back to the user. It reads the data folder only, so it never shows a word that an admin has not marked Right...</description>
+      <enclosure url="https://aedtpworld.com/wikiworld/images/default.jpg" type="image/jpeg" length="27599" />
+      <media:content url="https://aedtpworld.com/wikiworld/images/default.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://aedtpworld.com/wikiworld/images/default.jpg" width="800" height="450" />
+    </item>
+    <item>
+      <title>Buddy DML</title>
+      <link>https://aedtpworld.com/wikiworld/Buddy_DML</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Buddy_DML</guid>
+      <pubDate>Tue, 08 Dec 2026 15:12:44 -0500</pubDate>
+      <description>Buddy DML (born Emmanuel Deliver Amable on April 14, 2008), also known professionally as The Trenchkid TM, is a Ghanaian musical artist, singer, rapper, songwriter, and record producer. He is the founder and CEO of AEDTP WORLD. Buddy DML was born on Monday, April 14, 2008, in Anloga in the Volta...</description>
+      <enclosure url="https://aedtpworld.com/icons/buddydml2.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://aedtpworld.com/icons/buddydml2.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://aedtpworld.com/icons/buddydml2.jpg" width="800" height="450" />
+    </item>
+    <item>
+      <title>AEDTP WORLD/AI</title>
+      <link>https://aedtpworld.com/wikiworld/AEDTP_WORLD/AI</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/AEDTP_WORLD/AI</guid>
+      <pubDate>Mon, 07 Dec 2026 01:15:19 -0500</pubDate>
+      <description>AI is AI Networks | AEDTP WORLD — a curated directory of the world&apos;s leading AI platforms, tools, and networks by AEDTP WORLD. AI provides quick access to ChatGPT, Claude, Gemini, Cayla AI, Midjourney, Suno, Runway, Leonardo AI, Ideogram, Meta AI, Perplexity, Microsoft Copilot, Poe, and more — all in a single platform.</description>
+      <enclosure url="https://aedtpworld.com/icons/aedtpworld.png" type="image/png" length="0" />
+      <media:content url="https://aedtpworld.com/icons/aedtpworld.png" medium="image" type="image/png" />
+      <media:thumbnail url="https://aedtpworld.com/icons/aedtpworld.png" width="800" height="450" />
+    </item>
+    <item>
+      <title>AEDTP WORLD Music</title>
+      <link>https://aedtpworld.com/wikiworld/AEDTP_WORLD_Music</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/AEDTP_WORLD_Music</guid>
+      <pubDate>Sun, 06 Dec 2026 22:22:05 -0500</pubDate>
+      <description>AEDTP WORLD Music is the music division and record label of AEDTP WORLD, a Ghanaian technology company and conglomerate. It operates as part of AEDTP WORLD, with its parent organization based in Accra, Ghana. AEDTP WORLD Music is responsible for music production, artist development, distribution...</description>
+      <enclosure url="https://aedtpworld.com/icons/aedtpworld.png" type="image/png" length="0" />
+      <media:content url="https://aedtpworld.com/icons/aedtpworld.png" medium="image" type="image/png" />
+      <media:thumbnail url="https://aedtpworld.com/icons/aedtpworld.png" width="800" height="450" />
+    </item>
+    <item>
+      <title>Videos/Jigyasa Singh</title>
+      <link>https://aedtpworld.com/wikiworld/Videos/Jigyasa_Singh</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Videos/Jigyasa_Singh</guid>
+      <pubDate>Thu, 03 Dec 2026 11:05:06 -0500</pubDate>
+      <description>This page lists notable Videos works of Jigyasa Singh. Per rule, Videos = visual-first.</description>
+      <enclosure url="https://raw.githubusercontent.com/aedtpworldawfl/images/main/Jigyasa_Singh.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://raw.githubusercontent.com/aedtpworldawfl/images/main/Jigyasa_Singh.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://raw.githubusercontent.com/aedtpworldawfl/images/main/Jigyasa_Singh.jpg" width="800" height="450" />
+    </item>
+    <item>
+      <title>Lion</title>
+      <link>https://aedtpworld.com/wikiworld/Lion</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Lion</guid>
+      <pubDate>Thu, 03 Dec 2026 10:58:41 -0500</pubDate>
+      <description>Lion is a wild animal known as the king of the jungle. Lion is a large wild animal built for hunting and living in groups and available in Africa and Asia in savannas and forests. Lived in Africa and Asia for thousands of years, known as king of animals, now protected in national parks.</description>
+      <enclosure url="https://upload.wikimedia.org/wikipedia/commons/7/73/Lion_waiting_in_Namibia.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://upload.wikimedia.org/wikipedia/commons/7/73/Lion_waiting_in_Namibia.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://upload.wikimedia.org/wikipedia/commons/7/73/Lion_waiting_in_Namibia.jpg" width="800" height="450" />
+    </item>
+    <item>
+      <title>MUSINLAB</title>
+      <link>https://aedtpworld.com/wikiworld/MUSINLAB</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/MUSINLAB</guid>
+      <pubDate>Tue, 01 Dec 2026 20:39:13 -0500</pubDate>
+      <description>MUSINLAB is an open source audio editor for creators and artists to produce and improve their audio and sounds. It is an open source project from AEDTP WORLD, and its tagline is Cut. Bridge. Build. It runs entirely in a web browser, so sound is edited on the user&apos;s own device and nothing is...</description>
+      <enclosure url="https://aedtpworld.com/icons/aedtpworld.png" type="image/png" length="0" />
+      <media:content url="https://aedtpworld.com/icons/aedtpworld.png" medium="image" type="image/png" />
+      <media:thumbnail url="https://aedtpworld.com/icons/aedtpworld.png" width="800" height="450" />
+    </item>
+    <item>
+      <title>Google Flow Music</title>
+      <link>https://aedtpworld.com/wikiworld/Google_Flow_Music</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Google_Flow_Music</guid>
+      <pubDate>Sat, 28 Nov 2026 20:40:25 -0500</pubDate>
+      <description>Google Flow Music (formerly known as ProducerAI / Riffusion) is a Google Labs generative AI music studio for creating, remixing, and sharing original songs, lyrics, and music videos. Powered by Google&apos;s Lyria music models (including Lyria 3.5), it lets you generate tracks from text prompts...</description>
+      <enclosure url="https://aedtpworld.com/wikiworld/images/default.jpg" type="image/jpeg" length="27599" />
+      <media:content url="https://aedtpworld.com/wikiworld/images/default.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://aedtpworld.com/wikiworld/images/default.jpg" width="800" height="450" />
+    </item>
+    <item>
+      <title>Open Beat</title>
+      <link>https://aedtpworld.com/wikiworld/Open_Beat</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Open_Beat</guid>
+      <pubDate>Sat, 28 Nov 2026 05:34:34 -0500</pubDate>
+      <description>Buddy DML - Open Beat Documentation is the official documentation for The Trenckid TM sound, created by Buddy DML. Open Beat is a beat that leaves space for vocals. It does NOT sound like a finished song. It does NOT sing for the artist. One Key At A Time. Use ONLY ONE melodic instrument per...</description>
+      <enclosure url="https://aedtpworld.com/icons/buddydml.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://aedtpworld.com/icons/buddydml.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://aedtpworld.com/icons/buddydml.jpg" width="800" height="450" />
+    </item>
+    <item>
+      <title>AWFLSKY</title>
+      <link>https://aedtpworld.com/wikiworld/AWFLSKY</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/AWFLSKY</guid>
+      <pubDate>Wed, 25 Nov 2026 22:09:32 -0500</pubDate>
+      <description>AWFLSKY is a sky full of portals: kids movies, learning, developing, news, lyrics, music, Claude and more. Each button shows the logo and the name, and one tap takes you straight to the real source in a new tab. No blog, no rumors, no long text. Just the solution...</description>
+      <enclosure url="https://aedtpworld.com/icons/aedtpworld.png" type="image/png" length="0" />
+      <media:content url="https://aedtpworld.com/icons/aedtpworld.png" medium="image" type="image/png" />
+      <media:thumbnail url="https://aedtpworld.com/icons/aedtpworld.png" width="800" height="450" />
+    </item>
+    <item>
+      <title>How To Use AWFLWIKITEXT</title>
+      <link>https://aedtpworld.com/wikiworld/How_To_Use_AWFLWIKITEXT</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/How_To_Use_AWFLWIKITEXT</guid>
+      <pubDate>Wed, 25 Nov 2026 10:15:37 -0500</pubDate>
+      <description>AWFLWIKITEXT is the markup language every AWFLWIKIWORLD page is written in. This page teaches you how to use it. Each entry shows the raw syntax first, in a code box, followed by what it looks like once rendered. Follow these steps to write a page: Follow these rules on every AWFLWIKIWORLD page...</description>
+      <enclosure url="https://raw.githubusercontent.com/aedtpworldawfl/images/main/AWFLWIKIWORLD1.png" type="image/png" length="0" />
+      <media:content url="https://raw.githubusercontent.com/aedtpworldawfl/images/main/AWFLWIKIWORLD1.png" medium="image" type="image/png" />
+      <media:thumbnail url="https://raw.githubusercontent.com/aedtpworldawfl/images/main/AWFLWIKIWORLD1.png" width="800" height="450" />
+    </item>
+    <item>
+      <title>AWFLWIKIWORLD/AWFLWIKITEXT</title>
+      <link>https://aedtpworld.com/wikiworld/AWFLWIKIWORLD/AWFLWIKITEXT</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/AWFLWIKIWORLD/AWFLWIKITEXT</guid>
+      <pubDate>Wed, 25 Nov 2026 01:25:29 -0500</pubDate>
+      <description>AWFLWIKITEXT is the markup language every AWFLWIKIWORLD page is written in. This page lists every format the parser understands. Each entry shows the raw syntax first, in a code box, followed by what it looks like once rendered. Wrap text in three apostrophes to make it bold...</description>
+      <enclosure url="https://aedtpworld.com/wikiworld/logo/aedtpworld.svg" type="image/svg+xml" length="0" />
+      <media:content url="https://aedtpworld.com/wikiworld/logo/aedtpworld.svg" medium="image" type="image/svg+xml" />
+      <media:thumbnail url="https://aedtpworld.com/wikiworld/logo/aedtpworld.svg" width="800" height="450" />
+    </item>
+    <item>
+      <title>AMAIL</title>
+      <link>https://aedtpworld.com/wikiworld/AMAIL</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/AMAIL</guid>
+      <pubDate>Wed, 25 Nov 2026 01:05:55 -0500</pubDate>
+      <description>AMAIL is an “All Mail” platform by AEDTP WORLD. It was created in November 2026 under AWFL. AMAIL has been upgraded to have many different platforms apart from Mailing Services. AMAIL has:</description>
+      <enclosure url="https://aedtpworld.com/icons/amail.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://aedtpworld.com/icons/amail.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://aedtpworld.com/icons/amail.jpg" width="800" height="450" />
+    </item>
+    <item>
+      <title>Web search engine</title>
+      <link>https://aedtpworld.com/wikiworld/Web_search_engine</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Web_search_engine</guid>
+      <pubDate>Tue, 24 Nov 2026 11:37:30 -0500</pubDate>
+      <description>A web search engine (or simply search engine) is a software system that searches the World Wide Web for content matching a user&apos;s query and returns a ranked list of web pages, images, videos, news or other items. Search engines are among the most-used services on the internet; as of 2024, Google...</description>
+      <enclosure url="https://upload.wikimedia.org/wikipedia/commons/0/06/Google_search_result_for_Magic_Flute_opera.png" type="image/png" length="0" />
+      <media:content url="https://upload.wikimedia.org/wikipedia/commons/0/06/Google_search_result_for_Magic_Flute_opera.png" medium="image" type="image/png" />
+      <media:thumbnail url="https://upload.wikimedia.org/wikipedia/commons/0/06/Google_search_result_for_Magic_Flute_opera.png" width="800" height="450" />
+    </item>
+    <item>
+      <title>PHP</title>
+      <link>https://aedtpworld.com/wikiworld/PHP</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/PHP</guid>
+      <pubDate>Tue, 24 Nov 2026 11:34:03 -0500</pubDate>
+      <description>PHP (recursive acronym for PHP: Hypertext Preprocessor) is a general-purpose, server-side scripting language designed mainly for building dynamic web pages. It was created by Rasmus Lerdorf in 1994 and released publicly in 1995. PHP code is usually executed on a web server by the PHP interpreter...</description>
+      <enclosure url="https://upload.wikimedia.org/wikipedia/commons/2/27/PHP-logo.svg" type="image/svg+xml" length="0" />
+      <media:content url="https://upload.wikimedia.org/wikipedia/commons/2/27/PHP-logo.svg" medium="image" type="image/svg+xml" />
+      <media:thumbnail url="https://upload.wikimedia.org/wikipedia/commons/2/27/PHP-logo.svg" width="800" height="450" />
+    </item>
+    <item>
+      <title>Images/image.jpg</title>
+      <link>https://aedtpworld.com/wikiworld/Images/image.jpg</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Images/image.jpg</guid>
+      <pubDate>Tue, 24 Nov 2026 10:27:35 -0500</pubDate>
+      <description>Images/image.jpg Official Encyclopedia is on AWFLWIKIWORLD</description>
+      <enclosure url="https://aedtpworld.com/wikiworld/logo/aedtpworld.svg" type="image/svg+xml" length="0" />
+      <media:content url="https://aedtpworld.com/wikiworld/logo/aedtpworld.svg" medium="image" type="image/svg+xml" />
+      <media:thumbnail url="https://aedtpworld.com/wikiworld/logo/aedtpworld.svg" width="800" height="450" />
+    </item>
+    <item>
+      <title>SpotifyWorld</title>
+      <link>https://aedtpworld.com/wikiworld/SpotifyWorld</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/SpotifyWorld</guid>
+      <pubDate>Tue, 24 Nov 2026 10:22:18 -0500</pubDate>
+      <description>SpotifyWorld by AEDTP WORLD — Search songs and artists for free. Powered by MusicBrainz. No account needed. Music discovery via MusicBrainz, open free search, no login, links to LyricsWorld. SpotifyWorld is a free online music search engine developed by AEDTP WORLD...</description>
+      <enclosure url="https://aedtpworld.com/icons/spotifyworld.png" type="image/png" length="0" />
+      <media:content url="https://aedtpworld.com/icons/spotifyworld.png" medium="image" type="image/png" />
+      <media:thumbnail url="https://aedtpworld.com/icons/spotifyworld.png" width="800" height="450" />
+    </item>
+    <item>
+      <title>MetaBrainz Foundation</title>
+      <link>https://aedtpworld.com/wikiworld/MetaBrainz_Foundation</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/MetaBrainz_Foundation</guid>
+      <pubDate>Tue, 24 Nov 2026 10:22:17 -0500</pubDate>
+      <description>MetaBrainz Foundation is a non-profit organization that operates MusicBrainz. MetaBrainz Foundation was founded in 2004 to operate the MusicBrainz project. The foundation maintains MusicBrainz as an open music encyclopedia. MetaBrainz is notable because its data is used by Spotify, BBC, SpotifyWorld and Google.</description>
+      <enclosure url="https://upload.wikimedia.org/wikipedia/commons/0/0d/MusicBrainzLogo.svg" type="image/svg+xml" length="0" />
+      <media:content url="https://upload.wikimedia.org/wikipedia/commons/0/0d/MusicBrainzLogo.svg" medium="image" type="image/svg+xml" />
+      <media:thumbnail url="https://upload.wikimedia.org/wikipedia/commons/0/0d/MusicBrainzLogo.svg" width="800" height="450" />
+    </item>
+    <item>
+      <title>Jigyasa Singh</title>
+      <link>https://aedtpworld.com/wikiworld/Jigyasa_Singh</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Jigyasa_Singh</guid>
+      <pubDate>Tue, 24 Nov 2026 10:22:39 -0500</pubDate>
+      <description>Jigyasa Singh (born 25 June 1994) is an Indian television actress best known for her portrayal of Thapki in Colors TV&apos;s Thapki Pyar Ki and Heer Singh in Shakti – Astitva Ke Ehsaas Ki. Jigyasa Singh was born in Dehradun, Uttarakhand, India. She completed her schooling in Jaipur, Rajasthan...</description>
+      <enclosure url="https://raw.githubusercontent.com/aedtpworldawfl/images/main/Jigyasa_Singh.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://raw.githubusercontent.com/aedtpworldawfl/images/main/Jigyasa_Singh.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://raw.githubusercontent.com/aedtpworldawfl/images/main/Jigyasa_Singh.jpg" width="800" height="450" />
+    </item>
+    <item>
+      <title>Computer</title>
+      <link>https://aedtpworld.com/wikiworld/Computer</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Computer</guid>
+      <pubDate>Tue, 24 Nov 2026 10:22:17 -0500</pubDate>
+      <description>A computer is an electronic device that takes information, processes it, and gives back a result. Computers are used for work, school, games, music, videos, and talking to people around the world. Every computer follows the same basic idea: input, process, output...</description>
+      <enclosure url="https://upload.wikimedia.org/wikipedia/commons/0/0c/ENIAC-changing_a_tube_%28cropped%29.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://upload.wikimedia.org/wikipedia/commons/0/0c/ENIAC-changing_a_tube_%28cropped%29.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://upload.wikimedia.org/wikipedia/commons/0/0c/ENIAC-changing_a_tube_%28cropped%29.jpg" width="800" height="450" />
+    </item>
+    <item>
+      <title>AWFLWIKIWORLD/AWFLWIKIWORLD Download And Installation</title>
+      <link>https://aedtpworld.com/wikiworld/AWFLWIKIWORLD/AWFLWIKIWORLD_Download_And_Installation</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/AWFLWIKIWORLD/AWFLWIKIWORLD_Download_And_Installation</guid>
+      <pubDate>Tue, 24 Nov 2026 10:22:17 -0500</pubDate>
+      <description>AWFLWIKIWORLD is a lightweight, database-free, MediaWiki-style wiki engine built in plain PHP. It stores every page as a plain text file, every user as a JSON record, and every visual style as a CSS file—no database, no build step, and no external dependencies. Copy the folder onto any PHP 8.3...</description>
+      <enclosure url="https://aedtpworld.com/wikiworld/logo/aedtpworld.svg" type="image/svg+xml" length="0" />
+      <media:content url="https://aedtpworld.com/wikiworld/logo/aedtpworld.svg" medium="image" type="image/svg+xml" />
+      <media:thumbnail url="https://aedtpworld.com/wikiworld/logo/aedtpworld.svg" width="800" height="450" />
+    </item>
+    <item>
+      <title>AWFLWIKIWORLD/AWFLWIKIWORLD</title>
+      <link>https://aedtpworld.com/wikiworld/AWFLWIKIWORLD/AWFLWIKIWORLD</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/AWFLWIKIWORLD/AWFLWIKIWORLD</guid>
+      <pubDate>Tue, 24 Nov 2026 10:22:17 -0500</pubDate>
+      <description>AWFLWIKIWORLD is a self-contained, MediaWiki-style wiki engine built in plain PHP. It stores every page as a plain text file, every user as a JSON record, and every visual style as a CSS file — no database, no build step, no external dependencies. Copy the folder onto any PHP 8.3 server (or run...</description>
+      <enclosure url="https://aedtpworld.com/wikiworld/logo/aedtpworld.svg" type="image/svg+xml" length="0" />
+      <media:content url="https://aedtpworld.com/wikiworld/logo/aedtpworld.svg" medium="image" type="image/svg+xml" />
+      <media:thumbnail url="https://aedtpworld.com/wikiworld/logo/aedtpworld.svg" width="800" height="450" />
+    </item>
+    <item>
+      <title>AWFLWIKIDATAWORLD</title>
+      <link>https://aedtpworld.com/wikiworld/AWFLWIKIDATAWORLD</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/AWFLWIKIDATAWORLD</guid>
+      <pubDate>Tue, 24 Nov 2026 10:22:17 -0500</pubDate>
+      <description>AWFLWIKIDATAWORLD is the full documentation of AWFLWIKIWORLD WIKIDATA v25.4, a free, open, flat-file &quot;wikidata&quot; (structured knowledge base) published by AEDTP WORLD under the AEDTP WORLD FREE LICENSE (AWFL). Tagline: Discover And Connect. This page is written in AWFLWIKITEXT, the markup language...</description>
+      <enclosure url="https://aedtpworld.com/wikiworld/logo/aedtpworld.svg" type="image/svg+xml" length="0" />
+      <media:content url="https://aedtpworld.com/wikiworld/logo/aedtpworld.svg" medium="image" type="image/svg+xml" />
+      <media:thumbnail url="https://aedtpworld.com/wikiworld/logo/aedtpworld.svg" width="800" height="450" />
+    </item>
+    <item>
+      <title>Harvard University</title>
+      <link>https://aedtpworld.com/wikiworld/Harvard_University</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Harvard_University</guid>
+      <pubDate>Mon, 23 Nov 2026 20:05:35 -0500</pubDate>
+      <description>Harvard University is a private university in Cambridge, Massachusetts. Founded in 1636, it is the oldest university in the United States. It is named after John Harvard, who gave his library and money to the school. Harvard belongs to the Ivy League, a group of old and respected universities in...</description>
+      <enclosure url="https://aedtpworld.com/wikiworld/images/default.jpg" type="image/jpeg" length="27599" />
+      <media:content url="https://aedtpworld.com/wikiworld/images/default.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://aedtpworld.com/wikiworld/images/default.jpg" width="800" height="450" />
+    </item>
+    <item>
+      <title>Antarctica</title>
+      <link>https://aedtpworld.com/wikiworld/Antarctica</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Antarctica</guid>
+      <pubDate>Mon, 23 Nov 2026 20:05:35 -0500</pubDate>
+      <description>Antarctica is the southernmost continent. It lies around the South Pole and is almost completely covered by a thick sheet of ice. It is the coldest, windiest and driest continent. The lowest temperature ever recorded on Earth, about -89.2 degrees Celsius, was measured at Vostok Station in...</description>
+      <enclosure url="https://aedtpworld.com/wikiworld/images/default.jpg" type="image/jpeg" length="27599" />
+      <media:content url="https://aedtpworld.com/wikiworld/images/default.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://aedtpworld.com/wikiworld/images/default.jpg" width="800" height="450" />
+    </item>
+    <item>
+      <title>United Arab Emirates</title>
+      <link>https://aedtpworld.com/wikiworld/United_Arab_Emirates</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/United_Arab_Emirates</guid>
+      <pubDate>Mon, 23 Nov 2026 20:05:35 -0500</pubDate>
+      <description>United Arab Emirates (UAE) is a country in the Middle East on the Arabian Peninsula. It is a federation of seven emirates: Abu Dhabi, Dubai, Sharjah, Ajman, Umm Al Quwain, Ras Al Khaimah and Fujairah. The UAE was formed on 2 December 1971. The capital is Abu Dhabi, which is also the largest...</description>
+      <enclosure url="https://aedtpworld.com/wikiworld/images/default.jpg" type="image/jpeg" length="27599" />
+      <media:content url="https://aedtpworld.com/wikiworld/images/default.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://aedtpworld.com/wikiworld/images/default.jpg" width="800" height="450" />
+    </item>
+    <item>
+      <title>Falcon 9</title>
+      <link>https://aedtpworld.com/wikiworld/Falcon_9</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Falcon_9</guid>
+      <pubDate>Mon, 23 Nov 2026 20:05:35 -0500</pubDate>
+      <description>Falcon 9 is a two-stage rocket built by SpaceX, the space company founded by Elon Musk in 2002. It carries satellites and people into orbit. Its first stage can fly back and land so it can be used again. The first successful landing of a Falcon 9 first stage was on 21 December 2015...</description>
+      <enclosure url="https://aedtpworld.com/wikiworld/images/default.jpg" type="image/jpeg" length="27599" />
+      <media:content url="https://aedtpworld.com/wikiworld/images/default.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://aedtpworld.com/wikiworld/images/default.jpg" width="800" height="450" />
+    </item>
+    <item>
+      <title>iPhone</title>
+      <link>https://aedtpworld.com/wikiworld/iPhone</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/iPhone</guid>
+      <pubDate>Mon, 23 Nov 2026 20:05:35 -0500</pubDate>
+      <description>iPhone is a line of smartphones made by Apple Inc. Steve Jobs announced the first iPhone on 9 January 2007, and it went on sale on 29 June 2007. It combined a phone, a music player and an internet device in one, controlled mainly by touching the screen. The App Store opened in 2008 and let people...</description>
+      <enclosure url="https://aedtpworld.com/wikiworld/images/default.jpg" type="image/jpeg" length="27599" />
+      <media:content url="https://aedtpworld.com/wikiworld/images/default.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://aedtpworld.com/wikiworld/images/default.jpg" width="800" height="450" />
+    </item>
+    <item>
+      <title>Deer</title>
+      <link>https://aedtpworld.com/wikiworld/Deer</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Deer</guid>
+      <pubDate>Mon, 23 Nov 2026 20:05:35 -0500</pubDate>
+      <description>Deer is a graceful plant-eating animal with long legs. Deer belong to the family Cervidae. Male deer usually grow antlers made of bone, which they shed and regrow every year. Reindeer, also called caribou, are unusual because females grow antlers too. Well-known kinds are the red deer, the...</description>
+      <enclosure url="https://aedtpworld.com/wikiworld/images/default.jpg" type="image/jpeg" length="27599" />
+      <media:content url="https://aedtpworld.com/wikiworld/images/default.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://aedtpworld.com/wikiworld/images/default.jpg" width="800" height="450" />
+    </item>
+    <item>
+      <title>Rabbit</title>
+      <link>https://aedtpworld.com/wikiworld/Rabbit</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Rabbit</guid>
+      <pubDate>Mon, 23 Nov 2026 20:05:35 -0500</pubDate>
+      <description>Rabbit is a small mammal with long ears, strong back legs and a short fluffy tail. Rabbits belong to the family Leporidae, together with hares. Rabbits eat grass, hay, leaves and vegetables. Their front teeth never stop growing, so they chew all the time to keep them short...</description>
+      <enclosure url="https://aedtpworld.com/wikiworld/images/default.jpg" type="image/jpeg" length="27599" />
+      <media:content url="https://aedtpworld.com/wikiworld/images/default.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://aedtpworld.com/wikiworld/images/default.jpg" width="800" height="450" />
+    </item>
+    <item>
+      <title>Apple Inc</title>
+      <link>https://aedtpworld.com/wikiworld/Apple_Inc</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Apple_Inc</guid>
+      <pubDate>Mon, 23 Nov 2026 20:05:35 -0500</pubDate>
+      <description>Apple Inc is an American technology company that designs phones, computers, tablets and software. It was founded on 1 April 1976 by Steve Jobs, Steve Wozniak and Ronald Wayne. Apple also runs the App Store, iCloud, Apple Music and other online services.</description>
+      <enclosure url="https://aedtpworld.com/wikiworld/images/default.jpg" type="image/jpeg" length="27599" />
+      <media:content url="https://aedtpworld.com/wikiworld/images/default.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://aedtpworld.com/wikiworld/images/default.jpg" width="800" height="450" />
+    </item>
+    <item>
+      <title>Amazon Prime</title>
+      <link>https://aedtpworld.com/wikiworld/Amazon_Prime</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Amazon_Prime</guid>
+      <pubDate>Mon, 23 Nov 2026 20:05:35 -0500</pubDate>
+      <description>Amazon Prime is a paid membership service from Amazon. It began in the United States in 2005 with fast, free delivery for a yearly fee. Over time more benefits were added, such as Prime Video for films and series, Prime Music, and special deals. The service is offered in many countries, and the benefits depend on where you live.</description>
+      <enclosure url="https://aedtpworld.com/wikiworld/images/default.jpg" type="image/jpeg" length="27599" />
+      <media:content url="https://aedtpworld.com/wikiworld/images/default.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://aedtpworld.com/wikiworld/images/default.jpg" width="800" height="450" />
+    </item>
+    <item>
+      <title>Louvre Abu Dhabi</title>
+      <link>https://aedtpworld.com/wikiworld/Louvre_Abu_Dhabi</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Louvre_Abu_Dhabi</guid>
+      <pubDate>Mon, 23 Nov 2026 20:05:35 -0500</pubDate>
+      <description>Louvre Abu Dhabi is an art museum on Saadiyat Island in Abu Dhabi, in the United Arab Emirates. It opened on 11 November 2017 after an agreement between the UAE and France. The building was designed by the French architect Jean Nouvel. Its best-known feature is a huge silver dome made of many...</description>
+      <enclosure url="https://aedtpworld.com/wikiworld/images/default.jpg" type="image/jpeg" length="27599" />
+      <media:content url="https://aedtpworld.com/wikiworld/images/default.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://aedtpworld.com/wikiworld/images/default.jpg" width="800" height="450" />
+    </item>
+    <item>
+      <title>DuckDuckGo</title>
+      <link>https://aedtpworld.com/wikiworld/DuckDuckGo</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/DuckDuckGo</guid>
+      <pubDate>Mon, 23 Nov 2026 20:05:35 -0500</pubDate>
+      <description>DuckDuckGo is a search engine that focuses on privacy. It was founded in 2008 by Gabriel Weinberg and is based in Pennsylvania, USA. It says it does not track what people search for or build a profile of them. Its results come from many sources, including its own crawler and other search...</description>
+      <enclosure url="https://aedtpworld.com/wikiworld/images/default.jpg" type="image/jpeg" length="27599" />
+      <media:content url="https://aedtpworld.com/wikiworld/images/default.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://aedtpworld.com/wikiworld/images/default.jpg" width="800" height="450" />
+    </item>
+    <item>
+      <title>Amazon Web Services</title>
+      <link>https://aedtpworld.com/wikiworld/Amazon_Web_Services</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Amazon_Web_Services</guid>
+      <pubDate>Mon, 23 Nov 2026 20:05:35 -0500</pubDate>
+      <description>Amazon Web Services (AWS) is the cloud computing business of Amazon. It lets companies, schools and governments rent computing power, storage and software over the internet instead of buying their own servers. AWS started in 2006 with services such as S3 for storage and EC2 for computing...</description>
+      <enclosure url="https://aedtpworld.com/wikiworld/images/default.jpg" type="image/jpeg" length="27599" />
+      <media:content url="https://aedtpworld.com/wikiworld/images/default.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://aedtpworld.com/wikiworld/images/default.jpg" width="800" height="450" />
+    </item>
+    <item>
+      <title>Moon</title>
+      <link>https://aedtpworld.com/wikiworld/Moon</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Moon</guid>
+      <pubDate>Mon, 23 Nov 2026 20:05:35 -0500</pubDate>
+      <description>Moon is Earth&apos;s only natural satellite. It travels around the Earth and shines because it reflects light from the Sun. The Moon takes about 27 days to go once around the Earth. The shape we see changes during the month, from new moon to full moon and back. These changes are called the phases of...</description>
+      <enclosure url="https://aedtpworld.com/wikiworld/images/default.jpg" type="image/jpeg" length="27599" />
+      <media:content url="https://aedtpworld.com/wikiworld/images/default.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://aedtpworld.com/wikiworld/images/default.jpg" width="800" height="450" />
+    </item>
+    <item>
+      <title>Stanford University</title>
+      <link>https://aedtpworld.com/wikiworld/Stanford_University</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Stanford_University</guid>
+      <pubDate>Mon, 23 Nov 2026 20:05:35 -0500</pubDate>
+      <description>Stanford University is a private research university in California, close to Silicon Valley. It was founded in 1885 by Leland Stanford and his wife Jane Stanford in memory of their son, and it opened in 1891. Stanford is known for science, engineering, business and medicine, and many technology...</description>
+      <enclosure url="https://aedtpworld.com/wikiworld/images/default.jpg" type="image/jpeg" length="27599" />
+      <media:content url="https://aedtpworld.com/wikiworld/images/default.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://aedtpworld.com/wikiworld/images/default.jpg" width="800" height="450" />
+    </item>
+    <item>
+      <title>Lizard</title>
+      <link>https://aedtpworld.com/wikiworld/Lizard</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Lizard</guid>
+      <pubDate>Mon, 23 Nov 2026 20:05:35 -0500</pubDate>
+      <description>Lizard is a reptile with a long body, a tail, scaly skin and, in most kinds, four legs. Lizards belong to the group called Squamata, together with snakes. There are thousands of kinds. Geckos can climb walls, chameleons can change color and move their eyes separately, and the Komodo dragon is the...</description>
+      <enclosure url="https://aedtpworld.com/wikiworld/images/default.jpg" type="image/jpeg" length="27599" />
+      <media:content url="https://aedtpworld.com/wikiworld/images/default.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://aedtpworld.com/wikiworld/images/default.jpg" width="800" height="450" />
+    </item>
+    <item>
+      <title>Cat</title>
+      <link>https://aedtpworld.com/wikiworld/Cat</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Cat</guid>
+      <pubDate>Mon, 23 Nov 2026 20:05:35 -0500</pubDate>
+      <description>Cat is a domestic animal kept by Human. Cat is a small domestic animal built for companionship and hunting mice and available worldwide in homes and farms. Domesticated thousands of years ago from wildcats, became a popular pet in Egypt, now lives with humans everywhere.</description>
+      <enclosure url="https://upload.wikimedia.org/wikipedia/commons/3/3a/Cat03.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://upload.wikimedia.org/wikipedia/commons/3/3a/Cat03.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://upload.wikimedia.org/wikipedia/commons/3/3a/Cat03.jpg" width="800" height="450" />
+    </item>
+    <item>
+      <title>Dog</title>
+      <link>https://aedtpworld.com/wikiworld/Dog</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Dog</guid>
+      <pubDate>Mon, 23 Nov 2026 20:05:35 -0500</pubDate>
+      <description>Dog is a domestic animal kept by Human. Dog is a loyal domestic animal built for companionship, protection and work and available worldwide in homes and farms. Domesticated thousands of years ago from wolves, became the first domesticated animal, now lives with humans everywhere.</description>
+      <enclosure url="https://upload.wikimedia.org/wikipedia/commons/a/ae/Wilde_huendin_am_stillen.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://upload.wikimedia.org/wikipedia/commons/a/ae/Wilde_huendin_am_stillen.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://upload.wikimedia.org/wikipedia/commons/a/ae/Wilde_huendin_am_stillen.jpg" width="800" height="450" />
+    </item>
+    <item>
+      <title>Google Search</title>
+      <link>https://aedtpworld.com/wikiworld/Google_Search</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Google_Search</guid>
+      <pubDate>Mon, 23 Nov 2026 20:05:35 -0500</pubDate>
+      <description>Google Search is the web search engine from Google. People type a word or question and get a list of web pages, images, videos and other answers. It started from research by Larry Page and Sergey Brin at Stanford University, where they created a way to rank pages by how many other pages link to...</description>
+      <enclosure url="https://aedtpworld.com/wikiworld/images/default.jpg" type="image/jpeg" length="27599" />
+      <media:content url="https://aedtpworld.com/wikiworld/images/default.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://aedtpworld.com/wikiworld/images/default.jpg" width="800" height="450" />
+    </item>
+    <item>
+      <title>iPad</title>
+      <link>https://aedtpworld.com/wikiworld/iPad</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/iPad</guid>
+      <pubDate>Mon, 23 Nov 2026 20:05:35 -0500</pubDate>
+      <description>iPad is a line of tablet computers made by Apple Inc. Steve Jobs introduced the first iPad on 27 January 2010, and it went on sale in April 2010. An iPad has a large touch screen and is used for reading, drawing, video, games, study and work. It runs software based on iOS, and since 2019 it has used its own system called iPadOS.</description>
+      <enclosure url="https://aedtpworld.com/wikiworld/images/default.jpg" type="image/jpeg" length="27599" />
+      <media:content url="https://aedtpworld.com/wikiworld/images/default.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://aedtpworld.com/wikiworld/images/default.jpg" width="800" height="450" />
+    </item>
+    <item>
+      <title>Bear</title>
+      <link>https://aedtpworld.com/wikiworld/Bear</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Bear</guid>
+      <pubDate>Mon, 23 Nov 2026 20:05:35 -0500</pubDate>
+      <description>Bear is a large, strong mammal with thick fur, a short tail and powerful claws. Bears belong to the family Ursidae, which has eight species. The eight kinds of bear are the polar bear, brown bear, American black bear, Asiatic black bear, sun bear, sloth bear, spectacled bear and giant panda...</description>
+      <enclosure url="https://aedtpworld.com/wikiworld/images/default.jpg" type="image/jpeg" length="27599" />
+      <media:content url="https://aedtpworld.com/wikiworld/images/default.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://aedtpworld.com/wikiworld/images/default.jpg" width="800" height="450" />
+    </item>
+    <item>
+      <title>Fox</title>
+      <link>https://aedtpworld.com/wikiworld/Fox</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Fox</guid>
+      <pubDate>Mon, 23 Nov 2026 20:05:35 -0500</pubDate>
+      <description>Fox is a small to medium wild animal of the dog family with a pointed face, upright ears and a bushy tail. The red fox is the most widespread kind and lives across much of the Northern Hemisphere. Other foxes include the Arctic fox, which has thick white winter fur, and the fennec fox, which has...</description>
+      <enclosure url="https://aedtpworld.com/wikiworld/images/default.jpg" type="image/jpeg" length="27599" />
+      <media:content url="https://aedtpworld.com/wikiworld/images/default.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://aedtpworld.com/wikiworld/images/default.jpg" width="800" height="450" />
+    </item>
+    <item>
+      <title>Crocodile</title>
+      <link>https://aedtpworld.com/wikiworld/Crocodile</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Crocodile</guid>
+      <pubDate>Mon, 23 Nov 2026 20:05:35 -0500</pubDate>
+      <description>Crocodile is a large reptile with a long body, a strong tail, a powerful jaw and tough scaly skin. Crocodiles belong to the family Crocodylidae. They spend much of their time in or near water, with their eyes and nostrils on top of the head so they can watch and breathe while mostly hidden...</description>
+      <enclosure url="https://aedtpworld.com/wikiworld/images/default.jpg" type="image/jpeg" length="27599" />
+      <media:content url="https://aedtpworld.com/wikiworld/images/default.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://aedtpworld.com/wikiworld/images/default.jpg" width="800" height="450" />
+    </item>
+    <item>
+      <title>Wolf</title>
+      <link>https://aedtpworld.com/wikiworld/Wolf</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Wolf</guid>
+      <pubDate>Mon, 23 Nov 2026 20:05:35 -0500</pubDate>
+      <description>Wolf is the largest wild member of the dog family. Its scientific name is Canis lupus. Wolves live and hunt in groups called packs. A pack is usually a family led by a breeding pair. They hunt deer and other large animals, and they communicate with body signals and by howling...</description>
+      <enclosure url="https://aedtpworld.com/wikiworld/images/default.jpg" type="image/jpeg" length="27599" />
+      <media:content url="https://aedtpworld.com/wikiworld/images/default.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://aedtpworld.com/wikiworld/images/default.jpg" width="800" height="450" />
+    </item>
+    <item>
+      <title>Pig</title>
+      <link>https://aedtpworld.com/wikiworld/Pig</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Pig</guid>
+      <pubDate>Mon, 23 Nov 2026 20:05:35 -0500</pubDate>
+      <description>Pig is a farm animal with a round body, short legs and a flat nose called a snout. The domestic pig comes from the wild boar. Pigs eat plants, roots and small animals, and farm pigs are usually fed grain and vegetables. They are clever animals that can learn quickly...</description>
+      <enclosure url="https://aedtpworld.com/wikiworld/images/default.jpg" type="image/jpeg" length="27599" />
+      <media:content url="https://aedtpworld.com/wikiworld/images/default.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://aedtpworld.com/wikiworld/images/default.jpg" width="800" height="450" />
+    </item>
+    <item>
+      <title>Gates Foundation</title>
+      <link>https://aedtpworld.com/wikiworld/Gates_Foundation</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Gates_Foundation</guid>
+      <pubDate>Mon, 23 Nov 2026 20:05:35 -0500</pubDate>
+      <description>Gates Foundation is a large charity, formerly called the Bill &amp; Melinda Gates Foundation. Bill Gates and Melinda French Gates began it in 2000, and it is based in Seattle. It works on global health, fighting poverty, education and development, and has funded vaccines and disease research in many...</description>
+      <enclosure url="https://aedtpworld.com/wikiworld/images/default.jpg" type="image/jpeg" length="27599" />
+      <media:content url="https://aedtpworld.com/wikiworld/images/default.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://aedtpworld.com/wikiworld/images/default.jpg" width="800" height="450" />
+    </item>
+    <item>
+      <title>Berkshire Hathaway</title>
+      <link>https://aedtpworld.com/wikiworld/Berkshire_Hathaway</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Berkshire_Hathaway</guid>
+      <pubDate>Mon, 23 Nov 2026 20:05:35 -0500</pubDate>
+      <description>Berkshire Hathaway is an American holding company based in Omaha, Nebraska. It began as a textile maker, and Warren Buffett took control of it in 1965 and turned it into a company that owns and invests in many other businesses. Berkshire owns companies in insurance, railways, energy and consumer...</description>
+      <enclosure url="https://aedtpworld.com/wikiworld/images/default.jpg" type="image/jpeg" length="27599" />
+      <media:content url="https://aedtpworld.com/wikiworld/images/default.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://aedtpworld.com/wikiworld/images/default.jpg" width="800" height="450" />
+    </item>
+    <item>
+      <title>Spotify</title>
+      <link>https://aedtpworld.com/wikiworld/Spotify</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Spotify</guid>
+      <pubDate>Mon, 23 Nov 2026 14:10:32 -0500</pubDate>
+      <description>Spotify is a Swedish audio streaming and media service. Spotify was founded in 2006 by Daniel Ek and Martin Lorentzon. It launched in 2008. Spotify is notable as one of the largest music streaming platforms with over 600 million users as of 2024. It is referenced by BBC, Google and MusicBrainz.</description>
+      <enclosure url="https://upload.wikimedia.org/wikipedia/commons/2/26/Spotify_logo_with_text.svg" type="image/svg+xml" length="0" />
+      <media:content url="https://upload.wikimedia.org/wikipedia/commons/2/26/Spotify_logo_with_text.svg" medium="image" type="image/svg+xml" />
+      <media:thumbnail url="https://upload.wikimedia.org/wikipedia/commons/2/26/Spotify_logo_with_text.svg" width="800" height="450" />
+    </item>
+    <item>
+      <title>MusicBrainz</title>
+      <link>https://aedtpworld.com/wikiworld/MusicBrainz</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/MusicBrainz</guid>
+      <pubDate>Mon, 23 Nov 2026 14:10:32 -0500</pubDate>
+      <description>MusicBrainz is an open music encyclopedia that collects information about artists, releases and recordings. MusicBrainz is notable because it is used by Spotify, BBC, Google, SpotifyWorld and Last.fm as a source of music metadata. Developed by MetaBrainz Foundation</description>
+      <enclosure url="https://upload.wikimedia.org/wikipedia/commons/f/f2/MusicBrainz_Logo_Mini_%282016%29.svg" type="image/svg+xml" length="0" />
+      <media:content url="https://upload.wikimedia.org/wikipedia/commons/f/f2/MusicBrainz_Logo_Mini_%282016%29.svg" medium="image" type="image/svg+xml" />
+      <media:thumbnail url="https://upload.wikimedia.org/wikipedia/commons/f/f2/MusicBrainz_Logo_Mini_%282016%29.svg" width="800" height="450" />
+    </item>
+    <item>
+      <title>Penguins</title>
+      <link>https://aedtpworld.com/wikiworld/Penguins</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Penguins</guid>
+      <pubDate>Mon, 23 Nov 2026 14:10:32 -0500</pubDate>
+      <description>Penguins are birds that cannot fly, but are very good swimmers. Most penguins live in cold places like Antarctica, but some live in warmer places like South Africa and South America. Penguins eat fish, krill, and squid. Penguins are birds that cannot fly, but are very good swimmers...</description>
+      <enclosure url="https://aedtpworld.com/wikiworld/images/default.jpg" type="image/jpeg" length="27599" />
+      <media:content url="https://aedtpworld.com/wikiworld/images/default.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://aedtpworld.com/wikiworld/images/default.jpg" width="800" height="450" />
+    </item>
+    <item>
+      <title>Windows</title>
+      <link>https://aedtpworld.com/wikiworld/Windows</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Windows</guid>
+      <pubDate>Mon, 23 Nov 2026 14:10:32 -0500</pubDate>
+      <description>Windows is an operating system developed by Microsoft. Windows is a computer operating system built for PCs, laptops and tablets and available on desktops and devices worldwide. Launched November 1985 as Windows 1.0, major updates with Windows 95, Windows XP, Windows 10 and Windows 11.</description>
+      <enclosure url="https://raw.githubusercontent.com/aedtpworldawfl/images/main/windows.webp" type="image/webp" length="0" />
+      <media:content url="https://raw.githubusercontent.com/aedtpworldawfl/images/main/windows.webp" medium="image" type="image/webp" />
+      <media:thumbnail url="https://raw.githubusercontent.com/aedtpworldawfl/images/main/windows.webp" width="800" height="450" />
+    </item>
+    <item>
+      <title>Music/Sarkodie</title>
+      <link>https://aedtpworld.com/wikiworld/Music/Sarkodie</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Music/Sarkodie</guid>
+      <pubDate>Mon, 23 Nov 2026 14:10:32 -0500</pubDate>
+      <description>Music/Sarkodie Official Encyclopedia is on AWFLWIKIWORLD</description>
+      <enclosure url="https://upload.wikimedia.org/wikipedia/commons/9/9f/Sarkodie-1_%28cropped%29.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://upload.wikimedia.org/wikipedia/commons/9/9f/Sarkodie-1_%28cropped%29.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://upload.wikimedia.org/wikipedia/commons/9/9f/Sarkodie-1_%28cropped%29.jpg" width="800" height="450" />
+    </item>
+    <item>
+      <title>Music/Stonebwoy</title>
+      <link>https://aedtpworld.com/wikiworld/Music/Stonebwoy</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Music/Stonebwoy</guid>
+      <pubDate>Mon, 23 Nov 2026 14:10:32 -0500</pubDate>
+      <description>Music/Stonebwoy Official Encyclopedia is on AWFLWIKIWORLD</description>
+      <enclosure url="https://upload.wikimedia.org/wikipedia/commons/e/eb/Stonebwoy_Burniton.JPG" type="image/jpeg" length="0" />
+      <media:content url="https://upload.wikimedia.org/wikipedia/commons/e/eb/Stonebwoy_Burniton.JPG" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://upload.wikimedia.org/wikipedia/commons/e/eb/Stonebwoy_Burniton.JPG" width="800" height="450" />
+    </item>
+    <item>
+      <title>Music/Shatta Wale</title>
+      <link>https://aedtpworld.com/wikiworld/Music/Shatta_Wale</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Music/Shatta_Wale</guid>
+      <pubDate>Mon, 23 Nov 2026 14:10:32 -0500</pubDate>
+      <description>Music/Shatta Wale Official Encyclopedia is on AWFLWIKIWORLD</description>
+      <enclosure url="https://upload.wikimedia.org/wikipedia/commons/c/c0/ShataWale.svg" type="image/svg+xml" length="0" />
+      <media:content url="https://upload.wikimedia.org/wikipedia/commons/c/c0/ShataWale.svg" medium="image" type="image/svg+xml" />
+      <media:thumbnail url="https://upload.wikimedia.org/wikipedia/commons/c/c0/ShataWale.svg" width="800" height="450" />
+    </item>
+    <item>
+      <title>Warren Buffett</title>
+      <link>https://aedtpworld.com/wikiworld/Warren_Buffett</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Warren_Buffett</guid>
+      <pubDate>Mon, 23 Nov 2026 14:10:32 -0500</pubDate>
+      <description>Warren Edward Buffett is an American investor, business founder and philanthropist. He is the chairman and CEO of Berkshire Hathaway and one of the most successful investors in history. He is known as the Oracle of Omaha. Warren Buffett was born on August 30, 1930 in Omaha, Nebraska...</description>
+      <enclosure url="https://upload.wikimedia.org/wikipedia/commons/d/d4/Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_%28cropped%29.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://upload.wikimedia.org/wikipedia/commons/d/d4/Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_%28cropped%29.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://upload.wikimedia.org/wikipedia/commons/d/d4/Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_%28cropped%29.jpg" width="800" height="450" />
+    </item>
+    <item>
+      <title>YouTube</title>
+      <link>https://aedtpworld.com/wikiworld/YouTube</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/YouTube</guid>
+      <pubDate>Mon, 23 Nov 2026 14:10:32 -0500</pubDate>
+      <description>YouTube is an American video sharing platform that allows users to upload, watch and share videos. It is the second most visited website in the world. YouTube Shorts is the short form video section of YouTube for videos up to 3 minutes. YouTube Music is the music streaming service of YouTube that...</description>
+      <enclosure url="https://upload.wikimedia.org/wikipedia/commons/b/b8/YouTube_Logo_2017.svg" type="image/svg+xml" length="0" />
+      <media:content url="https://upload.wikimedia.org/wikipedia/commons/b/b8/YouTube_Logo_2017.svg" medium="image" type="image/svg+xml" />
+      <media:thumbnail url="https://upload.wikimedia.org/wikipedia/commons/b/b8/YouTube_Logo_2017.svg" width="800" height="450" />
+    </item>
+    <item>
+      <title>Vevo</title>
+      <link>https://aedtpworld.com/wikiworld/Vevo</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Vevo</guid>
+      <pubDate>Mon, 23 Nov 2026 14:10:32 -0500</pubDate>
+      <description>Vevo is a music video hosting service founded as a joint venture by Universal Music Group and Sony Music Entertainment. It was launched on December 8, 2009 and syndicates music videos on YouTube. Vevo Certified is an award program launched in June 2012 to honor artists whose music videos reach...</description>
+      <enclosure url="https://upload.wikimedia.org/wikipedia/commons/f/f0/Vevo_2016_Logo.svg" type="image/svg+xml" length="0" />
+      <media:content url="https://upload.wikimedia.org/wikipedia/commons/f/f0/Vevo_2016_Logo.svg" medium="image" type="image/svg+xml" />
+      <media:thumbnail url="https://upload.wikimedia.org/wikipedia/commons/f/f0/Vevo_2016_Logo.svg" width="800" height="450" />
+    </item>
+    <item>
+      <title>Wikidata</title>
+      <link>https://aedtpworld.com/wikiworld/Wikidata</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Wikidata</guid>
+      <pubDate>Mon, 23 Nov 2026 14:10:32 -0500</pubDate>
+      <description>Wikidata is a knowledge base.</description>
+      <enclosure url="https://upload.wikimedia.org/wikipedia/commons/b/be/Wikidata-logo.png" type="image/png" length="0" />
+      <media:content url="https://upload.wikimedia.org/wikipedia/commons/b/be/Wikidata-logo.png" medium="image" type="image/png" />
+      <media:thumbnail url="https://upload.wikimedia.org/wikipedia/commons/b/be/Wikidata-logo.png" width="800" height="450" />
+    </item>
+    <item>
+      <title>Wikipedia</title>
+      <link>https://aedtpworld.com/wikiworld/Wikipedia</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Wikipedia</guid>
+      <pubDate>Mon, 23 Nov 2026 14:10:32 -0500</pubDate>
+      <description>Wikipedia is an encyclopedia. Wikidata</description>
+      <enclosure url="https://upload.wikimedia.org/wikipedia/commons/6/63/Wikipedia-logo.png" type="image/png" length="0" />
+      <media:content url="https://upload.wikimedia.org/wikipedia/commons/6/63/Wikipedia-logo.png" medium="image" type="image/png" />
+      <media:thumbnail url="https://upload.wikimedia.org/wikipedia/commons/6/63/Wikipedia-logo.png" width="800" height="450" />
+    </item>
+    <item>
+      <title>Steve Jobs</title>
+      <link>https://aedtpworld.com/wikiworld/Steve_Jobs</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Steve_Jobs</guid>
+      <pubDate>Mon, 23 Nov 2026 14:10:32 -0500</pubDate>
+      <description>Steven Paul Jobs was an American business founder, inventor and industrial designer. He was the co-founder, chairman and CEO of Apple Inc and a major figure in the technology industry. He is known for transforming personal computing, music, phones and animation industries...</description>
+      <enclosure url="https://upload.wikimedia.org/wikipedia/commons/b/b9/Steve_Jobs_Headshot_2010-CROP.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://upload.wikimedia.org/wikipedia/commons/b/b9/Steve_Jobs_Headshot_2010-CROP.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://upload.wikimedia.org/wikipedia/commons/b/b9/Steve_Jobs_Headshot_2010-CROP.jpg" width="800" height="450" />
+    </item>
+    <item>
+      <title>Videos/IShowSpeed</title>
+      <link>https://aedtpworld.com/wikiworld/Videos/IShowSpeed</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Videos/IShowSpeed</guid>
+      <pubDate>Mon, 23 Nov 2026 14:10:32 -0500</pubDate>
+      <description>Videos of IShowSpeed is the full videography of IShowSpeed (Darren Jason Watkins Jr.). It includes music videos, WWE appearances, films, TV, and his record-breaking IRL tour livestreams.</description>
+      <enclosure url="https://c.ndtvimg.com/2026-06/j09d8uuc_ishowspeed-in-wwe_625x300_27_June_26.png" type="image/png" length="0" />
+      <media:content url="https://c.ndtvimg.com/2026-06/j09d8uuc_ishowspeed-in-wwe_625x300_27_June_26.png" medium="image" type="image/png" />
+      <media:thumbnail url="https://c.ndtvimg.com/2026-06/j09d8uuc_ishowspeed-in-wwe_625x300_27_June_26.png" width="800" height="450" />
+    </item>
+    <item>
+      <title>PROJECT BOOT</title>
+      <link>https://aedtpworld.com/wikiworld/PROJECT_BOOT</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/PROJECT_BOOT</guid>
+      <pubDate>Mon, 23 Nov 2026 14:10:32 -0500</pubDate>
+      <description>PROJECT BOOT (stylized PROJECT BOOT DEV) is an advanced web-based Integrated Development Environment (IDE), Integrated Development and Learning Environment (IDLE), Artificial Intelligence and Compiler and application hub developed by AEDTP WORLD. PROJECT BOOT allows users to develop (Program...</description>
+      <enclosure url="https://aedtpworld.com/icons/projectboot.png" type="image/png" length="0" />
+      <media:content url="https://aedtpworld.com/icons/projectboot.png" medium="image" type="image/png" />
+      <media:thumbnail url="https://aedtpworld.com/icons/projectboot.png" width="800" height="450" />
+    </item>
+    <item>
+      <title>Sarkodie</title>
+      <link>https://aedtpworld.com/wikiworld/Sarkodie</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Sarkodie</guid>
+      <pubDate>Mon, 23 Nov 2026 14:10:32 -0500</pubDate>
+      <description>Michael Owusu Addo (born 10 July 1985), known professionally as Sarkodie, is a Ghanaian rapper, songwriter and entrepreneur from Tema. Fourth of five children, raised in Koforidua and Tema. Attended Tema Methodist Day Senior High School and IPMC College of Technology where he earned a degree in...</description>
+      <enclosure url="https://upload.wikimedia.org/wikipedia/commons/9/9f/Sarkodie-1_%28cropped%29.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://upload.wikimedia.org/wikipedia/commons/9/9f/Sarkodie-1_%28cropped%29.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://upload.wikimedia.org/wikipedia/commons/9/9f/Sarkodie-1_%28cropped%29.jpg" width="800" height="450" />
+    </item>
+    <item>
+      <title>Solar System</title>
+      <link>https://aedtpworld.com/wikiworld/Solar_System</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Solar_System</guid>
+      <pubDate>Mon, 23 Nov 2026 14:10:32 -0500</pubDate>
+      <description>Solar System is the Sun and everything that moves around it, including planets, moons, asteroids, and comets. The Sun is the star at the center. Everything else orbits around it because of gravity. Earth is the third planet from the Sun. It is the only planet we know that has life.</description>
+      <enclosure url="https://aedtpworld.com/wikiworld/images/default.jpg" type="image/jpeg" length="27599" />
+      <media:content url="https://aedtpworld.com/wikiworld/images/default.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://aedtpworld.com/wikiworld/images/default.jpg" width="800" height="450" />
+    </item>
+    <item>
+      <title>Universal Music Group</title>
+      <link>https://aedtpworld.com/wikiworld/Universal_Music_Group</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Universal_Music_Group</guid>
+      <pubDate>Mon, 23 Nov 2026 14:10:32 -0500</pubDate>
+      <description>Universal Music Group is a global music corporation and one of the three major record labels. It was founded in September 1995 and owns major labels and music publishing. Universal Music Publishing Group is the music publishing division of Universal Music Group...</description>
+      <enclosure url="https://upload.wikimedia.org/wikipedia/commons/c/c4/Universal_Music_Group_logo.svg" type="image/svg+xml" length="0" />
+      <media:content url="https://upload.wikimedia.org/wikipedia/commons/c/c4/Universal_Music_Group_logo.svg" medium="image" type="image/svg+xml" />
+      <media:thumbnail url="https://upload.wikimedia.org/wikipedia/commons/c/c4/Universal_Music_Group_logo.svg" width="800" height="450" />
+    </item>
+    <item>
+      <title>Sergey Brin</title>
+      <link>https://aedtpworld.com/wikiworld/Sergey_Brin</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Sergey_Brin</guid>
+      <pubDate>Mon, 23 Nov 2026 14:10:32 -0500</pubDate>
+      <description>Sergey Mikhaylovich Brin is an American business founder and computer scientist. He is the co-founder of Google and co-founder of Alphabet Inc with Larry Page. He co-developed the PageRank search algorithm. Sergey Brin was born on August 21, 1973 in Moscow, Soviet Union...</description>
+      <enclosure url="https://upload.wikimedia.org/wikipedia/commons/d/d3/Sergey_Brin_Ted_2010_%28cropped%29.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://upload.wikimedia.org/wikipedia/commons/d/d3/Sergey_Brin_Ted_2010_%28cropped%29.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://upload.wikimedia.org/wikipedia/commons/d/d3/Sergey_Brin_Ted_2010_%28cropped%29.jpg" width="800" height="450" />
+    </item>
+    <item>
+      <title>Snake</title>
+      <link>https://aedtpworld.com/wikiworld/Snake</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/Snake</guid>
+      <pubDate>Mon, 23 Nov 2026 14:10:32 -0500</pubDate>
+      <description>Snake is a long animal with no legs that crawls on the ground. Snake is a reptile built for crawling and hunting and available worldwide in forests, deserts and grasslands. Lived on earth for millions of years, known for its crawling and shedding skin, now lives in forests and deserts worldwide.</description>
+      <enclosure url="https://raw.githubusercontent.com/aedtpworldawfl/images/main/Snake.jpeg" type="image/jpeg" length="0" />
+      <media:content url="https://raw.githubusercontent.com/aedtpworldawfl/images/main/Snake.jpeg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://raw.githubusercontent.com/aedtpworldawfl/images/main/Snake.jpeg" width="800" height="450" />
+    </item>
+    <item>
+      <title>WhatsApp</title>
+      <link>https://aedtpworld.com/wikiworld/WhatsApp</link>
+      <guid isPermaLink="true">https://aedtpworld.com/wikiworld/WhatsApp</guid>
+      <pubDate>Mon, 23 Nov 2026 14:10:32 -0500</pubDate>
+      <description>WhatsApp is a messaging app developed by Meta Platforms. WhatsApp is a free messaging and calling app available on WhatsApp, Web and Desktop and inside Meta apps. Launched February 2009, bought by Facebook in 2014, became part of Meta Platforms in 2021.</description>
+      <enclosure url="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" type="image/svg+xml" length="0" />
+      <media:content url="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" medium="image" type="image/svg+xml" />
+      <media:thumbnail url="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" width="800" height="450" />
+    </item>
+  </channel>
 </rss>
