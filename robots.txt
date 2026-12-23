@@ -1,77 +1,30 @@
+# robots.txt for https://aedtpworld.com
+# Place at https://aedtpworld.com/robots.txt
+
 User-agent: *
 Allow: /
+Disallow: /admin/
+Disallow: /data/
+Disallow: /api/
+Disallow: /private/
 
-# Allow all major search engines
-User-agent: Googlebot
+# AI crawlers: public content may be read and cited
+User-agent: GPTBot
 Allow: /
 
-User-agent: Bingbot
+User-agent: ChatGPT-User
 Allow: /
 
-User-agent: Slurp
+User-agent: ClaudeBot
 Allow: /
 
-User-agent: DuckDuckBot
+User-agent: Claude-User
 Allow: /
 
-User-agent: Baiduspider
+User-agent: PerplexityBot
 Allow: /
 
-User-agent: YandexBot
+User-agent: Google-Extended
 Allow: /
 
-User-agent: facebookexternalhit
-Allow: /
-
-User-agent: Twitterbot
-Allow: /
-
-# Block admin / private areas - keep Google out of these
-Disallow: /cdn-cgi/
-Disallow: /stats/stats.php
-Disallow: /search/?q=
-Disallow: /*?track=
-
-# ============ AEDTP WORLD SYSTEM SITEMAPS ============
-# Main Sitemap - if you have one
-Sitemap: https://aedtpworld.com/meta.xml
-Sitemap: https://aedtpworld.com/metaphp.xml
-
-# All Section Sitemaps from your homepage
-Sitemap: https://aedtpworld.com/about/engine/sitemap.php
-Sitemap: https://aedtpworld.com/advertise/sitemap.php
-Sitemap: https://aedtpworld.com/aedtpworldwiki/sitemap.php
-Sitemap: https://aedtpworld.com/amail/sitemap.xml
-Sitemap: https://aedtpworld.com/apps/sitemap.php
-Sitemap: https://aedtpworld.com/awfl/sitemap.php
-Sitemap: https://aedtpworld.com/awflwiki/sitemap.php
-Sitemap: https://aedtpworld.com/chat/sitemap.php
-Sitemap: https://aedtpworld.com/help/sitemap.php
-Sitemap: https://aedtpworld.com/images/sitemap/sitemap.php
-Sitemap: https://aedtpworld.com/kids/sitemap/sitemap.php
-Sitemap: https://aedtpworld.com/lyrics/sitemap.php
-Sitemap: https://aedtpworld.com/music/sitemap.php
-Sitemap: https://aedtpworld.com/project/sitemap.php
-Sitemap: https://aedtpworld.com/sky/sitemap/sitemap.xml
-Sitemap: https://aedtpworld.com/social/sitemap.php
-Sitemap: https://aedtpworld.com/spotifyworld/sitemap.php
-Sitemap: https://aedtpworld.com/wiki/sitemap.php
-Sitemap: https://aedtpworld.com/wikiboss/sitemap.php
-Sitemap: https://aedtpworld.com/wikidata/sitemap.php
-Sitemap: https://aedtpworld.com/wikiworld/sitemap/sitemap.php
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Sitemap: https://aedtpworld.com/sitemap.xml

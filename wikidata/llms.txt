@@ -28,3 +28,4 @@ Every item is a static page at https://aedtpworld.com/wikidata/Q{number}. Full s
 - [Jasland (Q20)](https://aedtpworld.com/wikidata/Q20): Professional landscaping, flooring, pool construction and water feature business in Accra, Ghana
 - [WILL (Q21)](https://aedtpworld.com/wikidata/Q21): WILL is a memoir by American actor and musician Will Smith, written with Mark Manson.
 - [Jigyasa Singh (Q22)](https://aedtpworld.com/wikidata/Q22): Indian and television actress
+- [PROJECT BOOT (Q23)](https://aedtpworld.com/wikidata/Q23): Artificial Intelligence and Compiler and application hub developed by AEDTP WORLD
