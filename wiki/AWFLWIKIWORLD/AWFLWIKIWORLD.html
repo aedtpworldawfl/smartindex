@@ -39,8 +39,8 @@
             "image": [
                 "https://aedtpworld.com/wikiworld/logo/aedtpworld.svg"
             ],
-            "datePublished": "2026-12-23T07:11:44-05:00",
-            "dateModified": "2026-12-23T07:11:44-05:00",
+            "datePublished": "2026-12-28T20:19:52-05:00",
+            "dateModified": "2026-12-28T20:19:52-05:00",
             "author": {
                 "@type": "Organization",
                 "name": "AEDTP WORLD"
@@ -217,7 +217,7 @@ If you can read a text file, you can read the entire wiki. If you can write one,
 <ul><li><strong>config.php</strong> — the single file every other script reads. It defines the site name, the site&#039;s own URL (<em>$Server</em>), the admin login, upload rules, and the URL style.
 </li><li><strong>includes/functions.php</strong> — the engine room: user accounts, page storage, the AWFLWIKITEXT parser, image handling, and URL building all live here.
 </li><li><strong>includes/header.php</strong> and <strong>includes/footer.php</strong> — the shared page frame (navigation bar, meta tags, footer) that every page includes.
-</li><li><strong>index.php</strong> — the main controller. Almost every page you visit — viewing an article, logging in, editing, saving, downloading — passes through this one file. It also serves the built-in Special pages, such as <a class="wiki-link new" href="https://aedtpworld.com/wikiworld/index.php/Special%3ASearch">Special:Search</a> and <a class="wiki-link new" href="https://aedtpworld.com/wikiworld/index.php/Special%3AMissing">Special:Missing</a>.
+</li><li><strong>index.php</strong> — the main controller. Almost every page you visit — viewing an article, logging in, editing, saving, downloading — passes through this one file. It also serves the built-in Special pages, such as <a class="wiki-link" href="https://aedtpworld.com/wikiworld/index.php/Special%3ASearch">Special:Search</a> and <a class="wiki-link" href="https://aedtpworld.com/wikiworld/index.php/Special%3AMissing">Special:Missing</a>.
 </li><li><strong>dashboard/index.php</strong> — the admin control panel.
 </li><li><strong>allusers/index.php</strong> and <strong>allimages/index.php</strong> — public directories of accounts and uploaded pictures.
 </li><li><strong>sitemap/sitemap.php</strong> — builds the search-engine sitemap.
@@ -236,7 +236,7 @@ If you can read a text file, you can read the entire wiki. If you can write one,
 </li><li><em>allimages/index.php</em> — public gallery of uploaded images.
 </li><li><em>namespaces/{pagename}.txt</em> — a root-level article.
 </li><li><em>namespaces/{space name}/{pagename}.txt</em> — an article inside a named space.
-</li><li><em><img src="https://aedtpworld.com/wikiworld/images/logo/aedtpworld.svg" style="width:250px !important;height:auto;" alt=""></em> — the default logo, used whenever <em>$Logo</em> is not overridden.
+</li><li><em><code>logo/aedtpworld.svg</code></em> — the default logo, used whenever <em>$Logo</em> is not overridden.
 </li><li><em>dashboard/index.php</em> — the admin panel (skins, colors, pages, images).
 </li><li><em>dashboard/history.json</em>, <em>dashboard/history.php</em> — the admin&#039;s own edit history.
 </li><li><em>dashboard/protected.json</em> — the list of protected page titles.
@@ -267,9 +267,9 @@ $Server = &quot;http://localhost:8099&quot;;</code></pre>
 <h2 id="using-awflwikiworld-as-a-visitor-not-logged-in">Using AWFLWIKIWORLD as a Visitor (not logged in)<!--awfl-sec:8--></h2>
 <p>Anyone can:</p>
 <ul><li>Read any page.
-</li><li>Use the search box in the header: type, and a dropdown offers up to five matching pages, each with its first image — click one to open it. Press Enter to jump straight to a title, or use <a class="wiki-link new" href="https://aedtpworld.com/wikiworld/index.php/Special%3ASearch">Special:Search</a> for full results.
-</li><li>Browse <a class="wiki-link new" href="https://aedtpworld.com/wikiworld/index.php/Special%3AAllPages">Special:AllPages</a> to see every page that exists.
-</li><li>Browse <a class="wiki-link new" href="https://aedtpworld.com/wikiworld/index.php/Special%3AMissing">Special:Missing</a> to see every page that is linked to but doesn&#039;t exist yet.
+</li><li>Use the search box in the header: type, and a dropdown offers up to five matching pages, each with its first image — click one to open it. Press Enter to jump straight to a title, or use <a class="wiki-link" href="https://aedtpworld.com/wikiworld/index.php/Special%3ASearch">Special:Search</a> for full results.
+</li><li>Browse <a class="wiki-link" href="https://aedtpworld.com/wikiworld/index.php/Special%3AAllPages">Special:AllPages</a> to see every page that exists.
+</li><li>Browse <a class="wiki-link" href="https://aedtpworld.com/wikiworld/index.php/Special%3AMissing">Special:Missing</a> to see every page that is linked to but doesn&#039;t exist yet.
 </li><li>Browse the image gallery at <em>allimages/index.php</em> — see every uploaded picture, in a 7-column grid or a sortable detail table, and use the <strong>Copy link</strong> / <strong>Copy name</strong> buttons on any image.
 </li><li>Browse the account directory at <em>allusers/index.php</em>.
 </li><li>Download any page as a <strong>.txt</strong> file (the raw AWFLWIKITEXT) or as a self-contained <strong>.html</strong> file (styled the same as the live page, so it looks right even opened offline).
@@ -278,7 +278,7 @@ $Server = &quot;http://localhost:8099&quot;;</code></pre>
 <p>Visitors cannot create pages, edit pages, or upload images — those require an account.</p>
 <h2 id="using-awflwikiworld-as-a-registered-user">Using AWFLWIKIWORLD as a Registered User<!--awfl-sec:9--></h2>
 <h3 id="creating-an-account">Creating an account<!--awfl-sec:10--></h3>
-<p>Go to <a class="wiki-link new" href="https://aedtpworld.com/wikiworld/index.php/Special%3ARegister">Special:Register</a> and fill in a username, display name, email, password, and a security question and answer (used later for password recovery). Usernames must be 3–32 characters (letters, numbers, <em>-</em>, <em>_</em>, <em>.</em>), and the name <strong>admin</strong> is reserved. Once registered, log in at <a class="wiki-link new" href="https://aedtpworld.com/wikiworld/index.php/Special%3ALogin">Special:Login</a>.</p>
+<p>Go to <a class="wiki-link" href="https://aedtpworld.com/wikiworld/index.php/Special%3ARegister">Special:Register</a> and fill in a username, display name, email, password, and a security question and answer (used later for password recovery). Usernames must be 3–32 characters (letters, numbers, <em>-</em>, <em>_</em>, <em>.</em>), and the name <strong>admin</strong> is reserved. Once registered, log in at <a class="wiki-link" href="https://aedtpworld.com/wikiworld/index.php/Special%3ALogin">Special:Login</a>.</p>
 <h3 id="recovering-a-forgotten-password">Recovering a forgotten password<!--awfl-sec:11--></h3>
 <p>Open <em>users/recover.php</em>. Enter your username and the email you registered with, then answer your security question, and you can set a brand-new password — no email link required. The site never says whether a username exists: unless the username and email both match, you are shown a placeholder question instead of yours, and every wrong answer gets the same message. After 5 failed tries from the same address for the same username, recovery is locked for 15 minutes. An account registered without an email cannot be recovered this way — ask the admin to set a new password. Passwords and security answers are never stored in plain text; only their hashes are kept, so recovery always works by re-checking your answer, never by revealing the old password.</p>
 <h3 id="creating-and-editing-pages">Creating and editing pages<!--awfl-sec:12--></h3>
@@ -333,7 +333,7 @@ $Server = &quot;http://localhost:8099&quot;;</code></pre>
 </li><li>Outside of an infobox, ordinary images placed directly in the page text are also shown at 250 pixels wide by default.
 </li></ul>
 <h3 id="uploading-images">Uploading images<!--awfl-sec:15--></h3>
-<p>If the admin has enabled uploads, any logged-in user can add a picture at <a class="wiki-link new" href="https://aedtpworld.com/wikiworld/index.php/Special%3AUpload">Special:Upload</a>. Only <strong>.jpg</strong> and <strong>.png</strong> files are accepted. Once uploaded, an image can be referenced in any page (bare, or inside an infobox) just by its filename, for example <em><img src="https://aedtpworld.com/wikiworld/images/mypicture.jpg" style="width:250px !important;height:auto;" alt=""></em>.</p>
+<p>If the admin has enabled uploads, any logged-in user can add a picture at <a class="wiki-link" href="https://aedtpworld.com/wikiworld/index.php/Special%3AUpload">Special:Upload</a>. Only <strong>.jpg</strong> and <strong>.png</strong> files are accepted. Once uploaded, an image can be referenced in any page (bare, or inside an infobox) just by its filename, for example <em><code>mypicture.jpg</code></em>.</p>
 <h3 id="downloading-and-printing">Downloading and printing<!--awfl-sec:16--></h3>
 <p>Every page offers:</p>
 <ul><li><strong>Download .txt</strong> — the raw AWFLWIKITEXT, exactly as stored.
@@ -351,7 +351,7 @@ $Server = &quot;http://localhost:8099&quot;;</code></pre>
 </li><li><strong>Security</strong> — a checklist (admin password hashed, HTTPS, session cookie, login throttling, private-file rules) and a tool that turns the admin password you type into a hash to paste into <em>config.php</em>.
 </li></ul>
 <h3 id="managing-users">Managing users<!--awfl-sec:19--></h3>
-<p>The <a class="wiki-link new" href="https://aedtpworld.com/wikiworld/index.php/Special%3AAllPages">All users</a> directory lists every account except the admin&#039;s own. Anyone can view it; only the admin sees extra controls per row to:</p>
+<p>The <a class="wiki-link" href="https://aedtpworld.com/wikiworld/index.php/Special%3AAllPages">All users</a> directory lists every account except the admin&#039;s own. Anyone can view it; only the admin sees extra controls per row to:</p>
 <ul><li><strong>Rename</strong> a user&#039;s username.
 </li><li><strong>Set</strong> a new password for a user directly — no need to know their old one, since passwords are stored hashed.
 </li><li><strong>Remove</strong> a user entirely. Removing a user deletes their account record, but <strong>never</strong> deletes the pages or edits they made — those stay exactly as they are.
@@ -393,16 +393,16 @@ $Server = &quot;http://localhost:8099&quot;;</code></pre>
 <h3 id="the-search-box">The search box<!--awfl-sec:28--></h3>
 <p>Start typing in the search box in the header and a dropdown shows up to <strong>five</strong> likely matches. Each row shows the <strong>first image found on that page</strong> (the infobox picture if the page has one, otherwise the first picture in the body — or a letter tile if the page has no image), a divider, and then the <strong>page name</strong>, like this: <em>[image] | Page Name</em>. Click a row, or use the arrow keys and press Enter, to open that page. Press Esc to close the dropdown.</p>
 <p>Matches are ranked so the best come first: an exact page name, then names that start with what you typed, then names with a word that starts with it, then names that contain it. Near-misses are tolerated (a small typo can still find the right page), and pages whose text contains your words come last. If you press Enter without choosing a row, you are still taken straight to the title you typed, exactly as before.</p>
-<p>The last row of the dropdown, <strong>See all results</strong>, opens <a class="wiki-link new" href="https://aedtpworld.com/wikiworld/index.php/Special%3ASearch">Special:Search</a>. That page shows up to 50 results, each with a thumbnail and a short text snippet, and offers a link to create the page if nothing with that exact name exists yet. You can also open it directly with <em>index.php?title=Special:Search&amp;q=your words</em>.</p>
+<p>The last row of the dropdown, <strong>See all results</strong>, opens <a class="wiki-link" href="https://aedtpworld.com/wikiworld/index.php/Special%3ASearch">Special:Search</a>. That page shows up to 50 results, each with a thumbnail and a short text snippet, and offers a link to create the page if nothing with that exact name exists yet. You can also open it directly with <em>index.php?title=Special:Search&amp;q=your words</em>.</p>
 <h3 id="special-missing-red-links">Special:Missing (red links)<!--awfl-sec:29--></h3>
-<p><a class="wiki-link new" href="https://aedtpworld.com/wikiworld/index.php/Special%3AMissing">Special:Missing</a> lists every <strong>red link</strong> on the wiki — every <span class="awfl-nowiki">[[Page Name]]</span> that appears in some page but whose target page doesn&#039;t exist yet. Each missing page is shown as <span class="awfl-nowiki">[[Page Name]]</span>, with a <strong>Linked from</strong> column naming every page that links to it. Click a missing page and it opens directly, ready to be created. Once the page is created, it drops off the list on its own.</p>
+<p><a class="wiki-link" href="https://aedtpworld.com/wikiworld/index.php/Special%3AMissing">Special:Missing</a> lists every <strong>red link</strong> on the wiki — every <span class="awfl-nowiki">[[Page Name]]</span> that appears in some page but whose target page doesn&#039;t exist yet. Each missing page is shown as <span class="awfl-nowiki">[[Page Name]]</span>, with a <strong>Linked from</strong> column naming every page that links to it. Click a missing page and it opens directly, ready to be created. Once the page is created, it drops off the list on its own.</p>
 <p>It is a ready-made to-do list for growing the wiki. It ignores category and special-page links, links shown inside code blocks, and links into spaces that don&#039;t exist (an admin must create those first). It is also listed in the Special pages directory.</p>
 <h2 id="frequently-asked-questions">Frequently Asked Questions<!--awfl-sec:30--></h2>
 <ul><li><strong>Do I need a database?</strong> No. Everything is stored in plain text and JSON files.
 </li><li><strong>Can I move my wiki to another server?</strong> Yes — copy the whole folder, update <em>$Server</em> in <em>config.php</em> to the new address, and you are done.
 </li><li><strong>Can I change how the wiki looks without touching PHP?</strong> Yes — skins are plain CSS files, created and switched from the Dashboard.
 </li><li><strong>What happens to a user&#039;s pages if their account is removed?</strong> Nothing — page content is never tied to the account being present, so removing a user never deletes what they wrote.
-</li><li><strong>What if I delete an image by mistake?</strong> As admin, open the &quot;Deleted&quot; tab in <a class="wiki-link new" href="https://aedtpworld.com/wikiworld/index.php/Special%3AAllPages">All Images</a> and restore it — deleted images go to a trash folder rather than being erased immediately.
+</li><li><strong>What if I delete an image by mistake?</strong> As admin, open the &quot;Deleted&quot; tab in <a class="wiki-link" href="https://aedtpworld.com/wikiworld/index.php/Special%3AAllPages">All Images</a> and restore it — deleted images go to a trash folder rather than being erased immediately.
 </li><li><strong>Can a regular user undo someone else&#039;s edit?</strong> AWFLWIKIWORLD does not keep a version history for every user — only the admin&#039;s own latest edit to each page is tracked, in the Dashboard&#039;s History section, precisely so an admin can always restore their own last version.
 </li></ul>
 <h2 id="latest-features">Latest features<!--awfl-sec:31--></h2>
@@ -410,12 +410,12 @@ Section links, live information boxes (D, WP, BOOK, MUSIC), the welcome banner a
 <h2 id="references">References<!--awfl-sec:32--></h2>
 <ol class="awfl-references" data-source="heading"><li id="reference-1"><span class="awfl-ref-backlinks"><a href="#reference-back-1">^</a></span> <span class="awfl-ref-text">Like this one. Notes are numbered in the order they appear and listed under the References heading at the bottom of this page, each with a ^ link back to the spot it was cited from.</span></li></ol>
 <h2 id="see-also">See Also<!--awfl-sec:33--></h2>
-<ul><li><a class="wiki-link new" href="https://aedtpworld.com/wikiworld/index.php/Special%3AAllPages">Special:AllPages</a>
-</li><li><a class="wiki-link new" href="https://aedtpworld.com/wikiworld/index.php/Special%3ASearch">Special:Search</a>
-</li><li><a class="wiki-link new" href="https://aedtpworld.com/wikiworld/index.php/Special%3AMissing">Special:Missing</a>
-</li><li><a class="wiki-link new" href="https://aedtpworld.com/wikiworld/index.php/Special%3ARegister">Special:Register</a>
-</li><li><a class="wiki-link new" href="https://aedtpworld.com/wikiworld/index.php/Special%3ALogin">Special:Login</a>
-</li><li><a class="wiki-link new" href="https://aedtpworld.com/wikiworld/index.php/Special%3AUpload">Special:Upload</a>
+<ul><li><a class="wiki-link" href="https://aedtpworld.com/wikiworld/index.php/Special%3AAllPages">Special:AllPages</a>
+</li><li><a class="wiki-link" href="https://aedtpworld.com/wikiworld/index.php/Special%3ASearch">Special:Search</a>
+</li><li><a class="wiki-link" href="https://aedtpworld.com/wikiworld/index.php/Special%3AMissing">Special:Missing</a>
+</li><li><a class="wiki-link" href="https://aedtpworld.com/wikiworld/index.php/Special%3ARegister">Special:Register</a>
+</li><li><a class="wiki-link" href="https://aedtpworld.com/wikiworld/index.php/Special%3ALogin">Special:Login</a>
+</li><li><a class="wiki-link" href="https://aedtpworld.com/wikiworld/index.php/Special%3AUpload">Special:Upload</a>
 </li><li><a class="wiki-link" href="https://aedtpworld.com/wikiworld/index.php/AWFLWIKIWORLD/AWFLWIKITEXT">AWFLWIKITEXT formatting reference</a>
 </li></ul>
 <h2 class="awfl-ref-auto" id="references-2">References</h2><!--AWFL-ARTICLE-END--></article>
